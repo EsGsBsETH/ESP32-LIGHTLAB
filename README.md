@@ -4,7 +4,7 @@ An AI-assisted engineering workspace for an ESP32-based physical LED
 installation: research hardware, analyse tutorials, record exact components,
 design circuits and wiring, write firmware and verify electrical compatibility.
 
-**Project state:** milestone 2 (skills and agents). No LED technology, LED
+**Project state:** milestone 3 (YouTube ingestion). No LED technology, LED
 count, panel size or power supply has been chosen. See
 [`design/requirements.md`](design/requirements.md) for every open question.
 
@@ -20,7 +20,9 @@ CLAUDE.md            rules for Claude working in this repo
 .claude/skills/      nine task procedures
 .claude/hooks/       guardrails (approval protection)     — milestone 6
 knowledge/           curated, sourced engineering notes
-sources/youtube/     ingested tutorials                   — milestone 3
+sources/youtube/     ingested tutorials (tools/youtube/ingest.py)
+sources/web/         reference web pages
+tools/               project scripts and their tests
 sources/amazon/      component database                   — milestone 4
 sources/datasheets/  datasheets and extracted notes
 design/              requirements, ADRs, circuits, wiring, KiCad

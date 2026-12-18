@@ -18,20 +18,24 @@ what someone built, not what is correct.
 
 ## Procedure
 
-1. **Run the pipeline** (milestone 3: `tools/youtube/ingest.py`). Until it
-   exists, stop and tell the user; do not "watch" a video from memory or a
-   search snippet.
+1. **Run the pipeline**: `python tools/youtube/ingest.py --file
+   sources/youtube/videos.txt` (see `tools/youtube/README.md`). If it fails
+   (network, bot check), report the error from `sources/youtube/index.json`
+   and stop; do not "watch" a video from memory or a search snippet.
 2. The pipeline writes one folder per video ID:
    ```
    sources/youtube/<video_id>/
      metadata.json      title, channel, upload date, duration, URL, retrieval date
      captions.<lang>.vtt  original captions (manual preferred over auto)
      transcript.md      cleaned captions with [hh:mm:ss] timestamps
+     findings.json      automatic candidates (PROBABLE / UNKNOWN / UNVERIFIED)
      frames/            extracted frames, named <hh-mm-ss>.jpg
-     notes.md           structured technical notes (below)
+     notes.md           note skeleton marked AUTO-EXTRACTED, NOT REVIEWED
    ```
-3. **Read the transcript and frames** and fill `notes.md` using the template
-   below. Look at frames where the transcript mentions parts, wiring,
+3. **Read the transcript and frames** and complete `notes.md` (the pipeline
+   pre-fills hardware candidates, claims, chapters, links and frames; fill
+   every TODO). When the note is reviewed, delete the first-line
+   auto-generated marker so re-runs never overwrite it. Look at frames where the transcript mentions parts, wiring,
    schematics, pin numbers, power supplies or measurements.
 4. **Classify every hardware item** found:
    - `IDENTIFIED` — exact part number visible or stated (cite timestamp).
