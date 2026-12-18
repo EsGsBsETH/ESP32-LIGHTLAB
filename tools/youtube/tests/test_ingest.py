@@ -178,3 +178,22 @@ def test_main_index_and_exit_code(tmp_path, monkeypatch, capsys):
     assert index["6AtTGjd1bj4"]["status"] == "failed"
     assert "Video unavailable" in index["6AtTGjd1bj4"]["error"]
     assert not (tmp_path / "out" / "6AtTGjd1bj4").exists()
+
+
+def test_js_runtimes_passed_to_every_ytdlp_call(tmp_path):
+    run = FakeRunner(video=None)
+    ingest_one(f"https://youtu.be/{VID}", tmp_path, run=run, js_runtimes="node")
+    ytdlp = [c for c in run.calls if c[0] == "yt-dlp"]
+    assert len(ytdlp) == 2
+    assert all(c[c.index("--js-runtimes") + 1] == "node" for c in ytdlp)
+
+
+def test_no_js_runtimes_by_default_and_429_hint(tmp_path):
+    class Rate429(FakeRunner):
+        def __call__(self, cmd):
+            self.calls.append(list(cmd))
+            return subprocess.CompletedProcess(cmd, 1, "", "ERROR: HTTP Error 429: Too Many Requests")
+    run = Rate429()
+    with pytest.raises(IngestError, match="--js-runtimes node"):
+        ingest_one(f"https://youtu.be/{VID}", tmp_path, run=run)
+    assert "--js-runtimes" not in run.calls[0]

@@ -81,9 +81,16 @@ def default_runner(cmd: Sequence[str]) -> subprocess.CompletedProcess:
     return subprocess.run(list(cmd), capture_output=True, text=True, check=False)
 
 
-def fetch_metadata_and_captions(url: str, work: Path, sub_langs: str, run: Runner) -> dict:
+def ytdlp_base(js_runtimes: str | None) -> list[str]:
+    """yt-dlp command prefix. YouTube answers caption requests with HTTP 429 when
+    yt-dlp has no JavaScript runtime; --js-runtimes picks one (e.g. "node")."""
+    return ["yt-dlp", "--no-playlist"] + (["--js-runtimes", js_runtimes] if js_runtimes else [])
+
+
+def fetch_metadata_and_captions(url: str, work: Path, sub_langs: str, run: Runner,
+                                js_runtimes: str | None = None) -> dict:
     cmd = [
-        "yt-dlp", "--skip-download", "--no-playlist",
+        *ytdlp_base(js_runtimes), "--skip-download",
         "--write-info-json", "--write-subs", "--write-auto-subs",
         "--sub-langs", sub_langs, "--sub-format", "vtt/best", "--convert-subs", "vtt",
         "-o", str(work / "%(id)s.%(ext)s"), url,
@@ -91,7 +98,10 @@ def fetch_metadata_and_captions(url: str, work: Path, sub_langs: str, run: Runne
     result = run(cmd)
     infos = list(work.glob("*.info.json"))
     if not infos:
-        raise IngestError(f"yt-dlp produced no metadata: {result.stderr.strip()[-600:]}")
+        err = result.stderr.strip()[-600:]
+        if "429" in err and not js_runtimes:
+            err += " | hint: retry with --js-runtimes node (or install Deno)"
+        raise IngestError(f"yt-dlp produced no metadata: {err}")
     return json.loads(infos[0].read_text(encoding="utf-8"))
 
 
@@ -121,9 +131,9 @@ def pick_caption(info: dict, work: Path) -> tuple[Path | None, dict]:
     return files[lang], {"kind": "manual" if lang in manual else "auto", "lang": lang}
 
 
-def download_video(url: str, work: Path, run: Runner) -> Path | None:
+def download_video(url: str, work: Path, run: Runner, js_runtimes: str | None = None) -> Path | None:
     cmd = [
-        "yt-dlp", "--no-playlist", "-f", "bv*[height<=720]/b[height<=720]/bv*/b",
+        *ytdlp_base(js_runtimes), "-f", "bv*[height<=720]/b[height<=720]/bv*/b",
         "-o", str(work / "video.%(ext)s"), url,
     ]
     run(cmd)
@@ -134,14 +144,14 @@ def download_video(url: str, work: Path, run: Runner) -> Path | None:
 def ingest_one(
     url: str, out_root: Path, *, sub_langs: str = "en.*,de.*",
     max_frames: int = 40, with_frames: bool = True, run: Runner = default_runner,
-    today: str | None = None,
+    today: str | None = None, js_runtimes: str | None = None,
 ) -> dict:
     vid = video_id(url)
     curl = canonical_url(vid)
     dest = out_root / vid
     with tempfile.TemporaryDirectory(prefix=f"yt-{vid}-") as tmp:
         work = Path(tmp)
-        info = fetch_metadata_and_captions(curl, work, sub_langs, run)
+        info = fetch_metadata_and_captions(curl, work, sub_langs, run, js_runtimes)
         dest.mkdir(parents=True, exist_ok=True)
         meta = {k: info.get(k) for k in KEEP_META}
         meta.update(
@@ -171,7 +181,7 @@ def ingest_one(
         frame_error = None
         if with_frames and max_frames > 0:
             try:
-                video = download_video(curl, work, run)
+                video = download_video(curl, work, run, js_runtimes)
                 if video is None:
                     raise IngestError("video download for frame extraction failed")
                 scenes = frames_mod.detect_scenes(video, run=run)
@@ -233,6 +243,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     ap.add_argument("--sub-langs", default="en.*,de.*", help="yt-dlp --sub-langs value")
     ap.add_argument("--max-frames", type=int, default=40)
     ap.add_argument("--no-frames", action="store_true", help="skip video download and frame extraction")
+    ap.add_argument("--js-runtimes", help='passed to yt-dlp, e.g. "node" when Deno is not installed')
     args = ap.parse_args(argv)
 
     urls = list(args.urls) + (read_url_file(args.file) if args.file else [])
@@ -249,7 +260,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     for url in urls:
         try:
             r = ingest_one(url, args.out, sub_langs=args.sub_langs,
-                           max_frames=args.max_frames, with_frames=not args.no_frames)
+                           max_frames=args.max_frames, with_frames=not args.no_frames,
+                           js_runtimes=args.js_runtimes)
             print(f"ok   {r['id']}  captions={r['captions'].get('kind')}  "
                   f"findings={r['findings']}  frames={r['frames']}"
                   + (f"  frame_error={r['frame_error']}" if r["frame_error"] else ""))

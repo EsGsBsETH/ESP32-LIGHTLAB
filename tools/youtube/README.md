@@ -19,7 +19,13 @@ python tools/youtube/ingest.py --no-frames --file ...         # captions/metadat
 ```
 
 Options: `--out DIR` (default `sources/youtube`), `--sub-langs "en.*,de.*"`,
-`--max-frames 40`.
+`--max-frames 40`, `--js-runtimes node`.
+
+**JavaScript runtime:** YouTube now requires yt-dlp to solve a JavaScript
+challenge. yt-dlp uses Deno automatically if installed; otherwise pass
+`--js-runtimes node` (Node.js on PATH). Without either, caption downloads fail
+with HTTP 429. `pip install "yt-dlp[default]"` adds the official solver
+scripts.
 
 ## What it produces
 
@@ -62,5 +68,4 @@ skipped if FFmpeg is missing.
 Needs access to `www.youtube.com` (metadata, captions) and the
 `*.googlevideo.com` video CDN (frames). YouTube may refuse requests from
 cloud/datacenter IP addresses ("confirm you're not a bot"); running on a home
-machine avoids that. Newer YouTube changes may also require yt-dlp's
-recommended JavaScript runtime (see the yt-dlp README) for video formats.
+machine avoids that. See "JavaScript runtime" above.
