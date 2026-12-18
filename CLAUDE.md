@@ -25,7 +25,8 @@ compatibility. Read this file fully before working here.
    from a video must be confirmed against a datasheet before it is used in a
    design.
 3. **Never approve an electrical design.** Claude may set review status only to
-   `DRAFT`, `READY_FOR_REVIEW` or `CHANGES_REQUESTED`. The status `APPROVED`
+   `DRAFT`, `READY_FOR_REVIEW`, `CHANGES_REQUESTED` or
+   `READY_FOR_HUMAN_SIGNOFF`. The status `APPROVED`
    is set only by a human, by hand, in a review record under
    `verification/reviews/`. Unverified hardware is never `APPROVED`.
 4. **Never claim physical testing.** Simulations (Wokwi), calculations and
@@ -52,9 +53,27 @@ compatibility. Read this file fully before working here.
 | `firmware/` | PlatformIO project. |
 | `simulation/` | Wokwi projects. |
 | `verification/` | Validation scripts, review templates, review records. |
-| `.claude/agents/` | Specialist agents (milestone 2). |
-| `.claude/skills/` | Task skills (milestone 2). |
+| `.claude/agents/` | Specialist agents (roles). |
+| `.claude/skills/` | Task skills (procedures). |
 | `.claude/hooks/` | Guardrail hooks (milestone 6). |
+
+## Agents and skills
+
+Skills say *how* a task is done (inputs, procedure, outputs, validation).
+Agents say *who* does it; each agent preloads the skills it needs.
+
+| Agent | Skills | Writes |
+|---|---|---|
+| `research-agent` | youtube-ingestion, amazon-component-research, datasheet-analysis | `sources/`, new open questions |
+| `hardware-engineer` | esp32-hardware, wiring-diagrams | `knowledge/esp32-*`, `design/pin-map.md`, `design/wiring/` |
+| `led-specialist` | led-engineering, datasheet-analysis | `knowledge/led-*`, `design/led-spec.md` |
+| `electrical-engineer` | electrical-design, wiring-diagrams | `design/power-budget.md`, `design/electrical-design.md` |
+| `firmware-engineer` | firmware-development, esp32-hardware | `firmware/`, `simulation/` |
+| `safety-reviewer` | circuit-verification | nothing (read-only); its record is saved verbatim by the caller to `verification/reviews/` |
+
+Typical flow: research-agent → led-specialist / hardware-engineer →
+electrical-engineer → wiring → firmware-engineer → safety-reviewer → human
+sign-off.
 
 ## Working conventions
 
