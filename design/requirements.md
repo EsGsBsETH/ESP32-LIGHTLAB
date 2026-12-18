@@ -86,7 +86,7 @@ text answers E-01 to E-03.
 |---|---|---|---|
 | G-01 | Operating system of the development computer? | Install instructions for PlatformIO/KiCad/yt-dlp/FFmpeg. | OPEN |
 | G-02 | Are KiCad, PlatformIO (VS Code or CLI) and a Wokwi account already set up? | Integration workflow (milestone 5). | OPEN |
-| G-03 | Should this workspace live in a GitHub repository? | Versioning and review. | OPEN |
+| G-03 | Should this workspace live in a GitHub repository? | Versioning and review. | ANSWERED: yes, github.com/EsGsBsETH/esp32-lightlab (owner, 2026-12-18) |
 | G-04 | What test equipment is available (multimeter, bench supply, oscilloscope)? | What can be verified on the bench by a human. | OPEN |
 
 ### H. Safety and compliance
