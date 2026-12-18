@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# PlatformIO
+firmware/.pio/
+# KiCad backups/caches
+design/kicad/*-backups/
+design/kicad/*.kicad_prl
+design/kicad/fp-info-cache
+# large media from ingestion (frames are kept, videos are not)
+sources/youtube/**/*.mp4
+sources/youtube/**/*.webm
+sources/youtube/**/*.mkv

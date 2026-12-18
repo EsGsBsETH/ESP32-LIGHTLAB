@@ -1,0 +1,111 @@
+# ESP32-LIGHTLAB — requirements and open questions
+
+Status: **DRAFT** — most requirements are still open.
+Rule: an item stays `OPEN` until the owner (Roger) answers it or a cited source
+settles it. No design work may depend on an `OPEN` item; if it must proceed,
+the dependency is written down as an `ASSUMPTION` in that design document.
+
+Legend: `OPEN` unanswered · `PARTIAL` some information, not enough ·
+`ANSWERED` settled (with source or owner's answer) · `N/A` not applicable.
+
+## 1. What is known
+
+| ID | Fact | Source |
+|---|---|---|
+| K-01 | Controller is an ESP32 DevKit-style board with an ESP32-WROOM module. | Owner, 2026-12-18 |
+| K-02 | The output is a physical LED installation or panel. | Owner, 2026-12-18 |
+| K-03 | 1–10 YouTube tutorials will be supplied as references. | Owner, 2026-12-18 |
+| K-04 | Exact components will be supplied as Amazon product listings. | Owner, 2026-12-18 |
+
+Nothing else is assumed.
+
+## 2. Open questions
+
+### A. Purpose and scope
+
+| ID | Question | Why it matters | Status |
+|---|---|---|---|
+| A-01 | What should the installation do (ambient light, sign, pixel display, animation, music-reactive, notification)? | Drives LED type, count, refresh rate and firmware. | OPEN |
+| A-02 | Where is it installed: indoor/outdoor, wall/ceiling/free-standing, near people or children? | IP rating, enclosure, heat, safety margins. | OPEN |
+| A-03 | Is it permanent or temporary/portable? | Connectors vs soldered joints, power source. | OPEN |
+| A-04 | Budget range, and is there a deadline? | Component choices. | OPEN |
+| A-05 | Which of the supplied tutorials (if any) is the closest to the intended result? | Which reference design to analyse first. | OPEN |
+
+### B. LED technology
+
+| ID | Question | Why it matters | Status |
+|---|---|---|---|
+| B-01 | LED technology: addressable (e.g. WS2812B/SK6812/WS2815/APA102/SK9822), analog RGB/RGBW/single-colour strip, matrix panel (HUB75), or undecided? | Determines drive circuit, data signalling and power. | OPEN |
+| B-02 | Colour requirement: single colour, RGB, RGBW, tunable white? | Channel count and current per LED. | OPEN |
+| B-03 | Supply voltage of the LEDs (5 V, 12 V, 24 V)? | Current, voltage drop, level shifting. | OPEN |
+| B-04 | Individual pixel control needed? | Addressable vs PWM-dimmed strip. | OPEN |
+| B-05 | Exact LED product (Amazon listing) and its datasheet? | Electrical specs must come from source. | OPEN |
+
+### C. Size and layout
+
+| ID | Question | Why it matters | Status |
+|---|---|---|---|
+| C-01 | Physical dimensions of the installation/panel? | LED count, wiring lengths. | OPEN |
+| C-02 | LED count, or LED density (LEDs/m) and strip length? | Power budget, ESP32 RAM/refresh rate. | OPEN |
+| C-03 | Layout: single run, multiple segments, serpentine matrix, 3D shape? | Data routing, power injection points. | OPEN |
+| C-04 | Distance from controller to first LED and from PSU to LEDs? | Signal integrity, cable gauge, voltage drop. | OPEN |
+
+### D. Power
+
+| ID | Question | Why it matters | Status |
+|---|---|---|---|
+| D-01 | Power source: mains PSU, USB power, battery? | Safety scope, runtime. | OPEN |
+| D-02 | Exact PSU (Amazon listing): output voltage, rated current, certifications? | Must be validated against the power budget. | OPEN |
+| D-03 | Maximum brightness required, and may firmware cap brightness/current? | Sizing PSU vs current limiting in software. | OPEN |
+| D-04 | Is the ESP32 powered from the same supply as the LEDs or via USB? | Grounding, regulator choice, back-feeding risk. | OPEN |
+| D-05 | Fusing and wire gauges already planned or owned? | Protection design. | OPEN |
+
+### E. Controller (ESP32)
+
+| ID | Question | Why it matters | Status |
+|---|---|---|---|
+| E-01 | Exact DevKit board (e.g. Espressif ESP32-DevKitC V4, or a clone) and its listing/photo? | Pin header layout, on-board regulator, USB-UART chip. | OPEN |
+| E-02 | Exact module marking (ESP32-WROOM-32 / -32D / -32E / -32UE, flash size)? | Usable GPIOs, flash/PSRAM. | OPEN |
+| E-03 | Pin count of the board (30, 36, 38 pins)? | Wiring diagrams must match the physical headers. | OPEN |
+
+Owner action: a clear photo of both sides of the board and the module shield
+text answers E-01 to E-03.
+
+### F. Control, connectivity and peripherals
+
+| ID | Question | Why it matters | Status |
+|---|---|---|---|
+| F-01 | How is it controlled: standalone, Wi-Fi web UI, app, Home Assistant, buttons, sensors, music input? | Firmware architecture, extra GPIO. | OPEN |
+| F-02 | Is existing firmware (e.g. WLED) acceptable, or custom firmware required? | Large difference in firmware scope. | OPEN |
+| F-03 | Any sensors or inputs (microphone, PIR, light sensor, buttons, rotary encoder)? | GPIO plan, ADC constraints. | OPEN |
+| F-04 | Behaviour on power-up and Wi-Fi loss? | Defaults, safe states. | OPEN |
+
+### G. Tools and environment
+
+| ID | Question | Why it matters | Status |
+|---|---|---|---|
+| G-01 | Operating system of the development computer? | Install instructions for PlatformIO/KiCad/yt-dlp/FFmpeg. | OPEN |
+| G-02 | Are KiCad, PlatformIO (VS Code or CLI) and a Wokwi account already set up? | Integration workflow (milestone 5). | OPEN |
+| G-03 | Should this workspace live in a GitHub repository? | Versioning and review. | OPEN |
+| G-04 | What test equipment is available (multimeter, bench supply, oscilloscope)? | What can be verified on the bench by a human. | OPEN |
+
+### H. Safety and compliance
+
+| ID | Question | Why it matters | Status |
+|---|---|---|---|
+| H-01 | Will any mains wiring be done, and by whom? | Out of scope for Claude; needs a qualified person. | OPEN |
+| H-02 | Any regulatory constraint (public space, rental, school/ETH lab rules)? | Certification and approval requirements. | OPEN |
+| H-03 | Mounting surface material (wood, fabric, metal, plastic)? | Heat dissipation and fire risk. | OPEN |
+
+## 3. Requirements (to be filled as questions are answered)
+
+| ID | Requirement | Derived from | Status |
+|---|---|---|---|
+| — | None yet. | — | — |
+
+## 4. Next inputs that unblock the most work
+
+1. The YouTube tutorial URLs (A-05, informs B and C).
+2. Photo of the ESP32 board (E-01..E-03).
+3. Intended purpose, size and location (A-01, A-02, C-01).
+4. Amazon listings for LEDs and PSU once chosen (B-05, D-02).
