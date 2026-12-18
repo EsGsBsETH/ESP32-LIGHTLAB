@@ -22,10 +22,12 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from dataclasses import asdict
 from pathlib import Path
 from typing import Callable, Sequence
@@ -87,48 +89,63 @@ def ytdlp_base(js_runtimes: str | None) -> list[str]:
     return ["yt-dlp", "--no-playlist"] + (["--js-runtimes", js_runtimes] if js_runtimes else [])
 
 
-def fetch_metadata_and_captions(url: str, work: Path, sub_langs: str, run: Runner,
-                                js_runtimes: str | None = None) -> dict:
-    cmd = [
-        *ytdlp_base(js_runtimes), "--skip-download",
-        "--write-info-json", "--write-subs", "--write-auto-subs",
-        "--sub-langs", sub_langs, "--sub-format", "vtt/best", "--convert-subs", "vtt",
-        "-o", str(work / "%(id)s.%(ext)s"), url,
-    ]
+def fetch_metadata(url: str, work: Path, run: Runner, js_runtimes: str | None = None) -> dict:
+    """Metadata only. Captions are fetched separately, one track, so a caption
+    rate limit (HTTP 429) cannot cost us the metadata."""
+    cmd = [*ytdlp_base(js_runtimes), "--skip-download", "--write-info-json",
+           "-o", str(work / "%(id)s.%(ext)s"), url]
     result = run(cmd)
     infos = list(work.glob("*.info.json"))
     if not infos:
-        err = result.stderr.strip()[-600:]
-        if "429" in err and not js_runtimes:
-            err += " | hint: retry with --js-runtimes node (or install Deno)"
-        raise IngestError(f"yt-dlp produced no metadata: {err}")
+        raise IngestError(f"yt-dlp produced no metadata: {_err(result, js_runtimes)}")
     return json.loads(infos[0].read_text(encoding="utf-8"))
 
 
-def pick_caption(info: dict, work: Path) -> tuple[Path | None, dict]:
-    """Prefer manual captions in the video's language, then English, then any;
-    auto-generated captions only if no manual track was downloaded."""
-    files = {}
-    for f in work.glob("*.vtt"):
-        # <id>.<lang>.vtt
-        lang = f.name[len(info["id"]) + 1 : -len(".vtt")]
-        files[lang] = f
-    if not files:
-        return None, {"kind": "none"}
-    manual = set((info.get("subtitles") or {}).keys())
-    orig = (info.get("language") or "").split("-")[0]
+def _err(result: subprocess.CompletedProcess, js_runtimes: str | None) -> str:
+    err = (result.stderr or "").strip()[-600:]
+    if "429" in err and not js_runtimes:
+        err += " | hint: retry with --js-runtimes node (or install Deno)"
+    return err
 
-    def rank(lang: str) -> tuple:
-        base = lang.split("-")[0]
-        return (
-            0 if lang in manual else 1,
-            0 if lang.endswith("-orig") or (orig and base == orig) else 1,
-            0 if base == "en" else 1,
-            lang,
-        )
 
-    lang = sorted(files, key=rank)[0]
-    return files[lang], {"kind": "manual" if lang in manual else "auto", "lang": lang}
+def choose_caption_track(info: dict, prefer: Sequence[str] = ("en", "de")) -> tuple[str, str] | None:
+    """Pick ONE caption track: (lang, "manual" | "auto"), or None.
+
+    Manual captions win. Among auto captions only the original-language track
+    is used, never YouTube's machine translations of it."""
+    orig = (info.get("language") or "").split("-")[0].lower()
+    manual = [k for k in (info.get("subtitles") or {}) if k != "live_chat"]
+    auto = list((info.get("automatic_captions") or {}).keys())
+
+    def pref_rank(lang: str) -> tuple:
+        base = lang.split("-")[0].lower()
+        return (0 if orig and base == orig else 1,
+                prefer.index(base) if base in prefer else len(prefer), lang)
+
+    if manual:
+        return sorted(manual, key=pref_rank)[0], "manual"
+    originals = [k for k in auto if k.endswith("-orig")]
+    if not originals and orig:
+        originals = [k for k in auto if k.lower() == orig]
+    if originals:
+        return sorted(originals, key=pref_rank)[0], "auto"
+    candidates = [k for k in auto if k.split("-")[0].lower() in prefer]
+    if candidates:  # language unknown: fall back to a preferred language
+        return sorted(candidates, key=pref_rank)[0], "auto"
+    return None
+
+
+def download_caption(url: str, work: Path, lang: str, kind: str, run: Runner,
+                     js_runtimes: str | None = None) -> tuple[Path | None, str | None]:
+    cmd = [*ytdlp_base(js_runtimes), "--skip-download",
+           "--write-subs" if kind == "manual" else "--write-auto-subs",
+           "--sub-langs", f"^{re.escape(lang)}$", "--sub-format", "vtt/best", "--convert-subs", "vtt",
+           "-o", str(work / "%(id)s.%(ext)s"), url]
+    result = run(cmd)
+    files = [f for f in work.glob("*.vtt") if f.name.endswith(f".{lang}.vtt")]
+    if files:
+        return files[0], None
+    return None, f"caption download failed: {_err(result, js_runtimes)}"
 
 
 def download_video(url: str, work: Path, run: Runner, js_runtimes: str | None = None) -> Path | None:
@@ -142,7 +159,7 @@ def download_video(url: str, work: Path, run: Runner, js_runtimes: str | None = 
 
 
 def ingest_one(
-    url: str, out_root: Path, *, sub_langs: str = "en.*,de.*",
+    url: str, out_root: Path, *, caption_langs: Sequence[str] = ("en", "de"),
     max_frames: int = 40, with_frames: bool = True, run: Runner = default_runner,
     today: str | None = None, js_runtimes: str | None = None,
 ) -> dict:
@@ -151,7 +168,7 @@ def ingest_one(
     dest = out_root / vid
     with tempfile.TemporaryDirectory(prefix=f"yt-{vid}-") as tmp:
         work = Path(tmp)
-        info = fetch_metadata_and_captions(curl, work, sub_langs, run, js_runtimes)
+        info = fetch_metadata(curl, work, run, js_runtimes)
         dest.mkdir(parents=True, exist_ok=True)
         meta = {k: info.get(k) for k in KEEP_META}
         meta.update(
@@ -164,7 +181,12 @@ def ingest_one(
             d = meta["upload_date"]
             meta["upload_date"] = f"{d[:4]}-{d[4:6]}-{d[6:]}"
 
-        cap_file, cap_info = pick_caption(info, work)
+        track = choose_caption_track(info, caption_langs)
+        cap_file, cap_info = None, {"kind": "none"}
+        if track:
+            cap_file, cap_error = download_caption(curl, work, track[0], track[1], run, js_runtimes)
+            cap_info = {"kind": track[1], "lang": track[0]} if cap_file else {
+                "kind": "none", "error": cap_error, "available": f"{track[1]}:{track[0]}"}
         segments: list[captions.Segment] = []
         for old in dest.glob("captions.*.vtt"):
             old.unlink()
@@ -240,9 +262,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     ap.add_argument("urls", nargs="*", help="YouTube video URLs")
     ap.add_argument("--file", type=Path, help="text file with one URL per line (# comments allowed)")
     ap.add_argument("--out", type=Path, default=DEFAULT_OUT, help="output root (default: sources/youtube)")
-    ap.add_argument("--sub-langs", default="en.*,de.*", help="yt-dlp --sub-langs value")
+    ap.add_argument("--caption-langs", default="en,de",
+                    help="preferred caption languages, in order (default: en,de)")
     ap.add_argument("--max-frames", type=int, default=40)
     ap.add_argument("--no-frames", action="store_true", help="skip video download and frame extraction")
+    ap.add_argument("--pause", type=float, default=5.0,
+                    help="seconds to wait between videos, to avoid YouTube rate limits (default 5)")
     ap.add_argument("--js-runtimes", help='passed to yt-dlp, e.g. "node" when Deno is not installed')
     args = ap.parse_args(argv)
 
@@ -257,12 +282,15 @@ def main(argv: Sequence[str] | None = None) -> int:
         return 2
 
     results, failed = [], 0
-    for url in urls:
+    for n, url in enumerate(urls):
+        if n and args.pause > 0:
+            time.sleep(args.pause)
         try:
-            r = ingest_one(url, args.out, sub_langs=args.sub_langs,
+            r = ingest_one(url, args.out, caption_langs=tuple(args.caption_langs.split(",")),
                            max_frames=args.max_frames, with_frames=not args.no_frames,
                            js_runtimes=args.js_runtimes)
-            print(f"ok   {r['id']}  captions={r['captions'].get('kind')}  "
+            print(f"ok   {r['id']}  captions={r['captions'].get('kind')}"
+                  + (f" ({r['captions']['error'][:80]})" if r["captions"].get("error") else "") + "  "
                   f"findings={r['findings']}  frames={r['frames']}"
                   + (f"  frame_error={r['frame_error']}" if r["frame_error"] else ""))
         except IngestError as exc:

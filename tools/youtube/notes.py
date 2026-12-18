@@ -51,7 +51,11 @@ def render(meta: dict, findings: list[Finding], frames: list[str], caption_info:
             "checked against a datasheet before use (see the youtube-ingestion skill).", ""]
     if caption_info.get("kind") == "auto":
         out += ["> Captions are auto-generated: part numbers and values may be misheard.", ""]
-    if caption_info.get("kind") == "none":
+    if caption_info.get("error"):
+        out += [f"> Captions exist ({caption_info.get('available')}) but the download failed: "
+                f"{caption_info['error'][:200]}. Re-run the pipeline later; findings below come "
+                "from the description only.", ""]
+    elif caption_info.get("kind") == "none":
         out += ["> No captions were available: findings come from the description only. "
                 "Frames must be inspected manually.", ""]
 

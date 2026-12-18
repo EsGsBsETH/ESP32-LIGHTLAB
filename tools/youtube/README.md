@@ -18,8 +18,9 @@ python tools/youtube/ingest.py https://youtu.be/<id>        # single video
 python tools/youtube/ingest.py --no-frames --file ...         # captions/metadata only
 ```
 
-Options: `--out DIR` (default `sources/youtube`), `--sub-langs "en.*,de.*"`,
-`--max-frames 40`, `--js-runtimes node`.
+Options: `--out DIR` (default `sources/youtube`), `--caption-langs en,de`
+(preference order), `--max-frames 40`, `--pause 5` (seconds between videos),
+`--js-runtimes node`.
 
 **JavaScript runtime:** YouTube now requires yt-dlp to solve a JavaScript
 challenge. yt-dlp uses Deno automatically if installed; otherwise pass
@@ -51,6 +52,10 @@ scripts.
   for frame extraction and deleted.
 - **Reviewed notes are safe.** If `notes.md` no longer carries the
   auto-generated marker, a re-run writes `notes.auto.md` instead.
+- **One caption track, fetched separately.** Metadata is fetched first; then
+  exactly one caption track (manual if any, else the original-language
+  auto track, never machine translations). A caption rate limit (HTTP 429)
+  is recorded in the note and metadata is still saved.
 - **One failure doesn't stop the batch.** Failed videos are listed in
   `index.json` with the error; exit code is 1 if any failed.
 

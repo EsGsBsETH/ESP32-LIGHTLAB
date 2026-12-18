@@ -36,22 +36,28 @@ def _out_template(cmd):
 class FakeRunner:
     """Simulates yt-dlp; passes ffmpeg through to the real binary."""
 
-    def __init__(self, info=INFO, subs=None, video=None, fail_meta=False):
+    def __init__(self, info=INFO, subs=None, video=None, fail_meta=False, fail_subs=False):
         self.info = info
         self.subs = {"en": MANUAL, "de": AUTO} if subs is None else subs
         self.video = video
         self.fail_meta = fail_meta
+        self.fail_subs = fail_subs
         self.calls = []
 
     def __call__(self, cmd):
         self.calls.append(list(cmd))
-        if cmd[0] == "yt-dlp" and "--skip-download" in cmd:
+        if cmd[0] == "yt-dlp" and "--write-info-json" in cmd:
             if self.fail_meta:
                 return subprocess.CompletedProcess(cmd, 1, "", "ERROR: Video unavailable")
             work = _out_template(cmd).parent
             (work / f"{self.info['id']}.info.json").write_text(json.dumps(self.info))
-            for lang, text in self.subs.items():
-                (work / f"{self.info['id']}.{lang}.vtt").write_text(text)
+            return subprocess.CompletedProcess(cmd, 0, "", "")
+        if cmd[0] == "yt-dlp" and "--skip-download" in cmd:  # one caption track
+            lang = cmd[cmd.index("--sub-langs") + 1].strip("^$").replace("\\", "")
+            if self.fail_subs or lang not in self.subs:
+                return subprocess.CompletedProcess(cmd, 1, "", "ERROR: HTTP Error 429: Too Many Requests")
+            work = _out_template(cmd).parent
+            (work / f"{self.info['id']}.{lang}.vtt").write_text(self.subs[lang])
             return subprocess.CompletedProcess(cmd, 0, "", "")
         if cmd[0] == "yt-dlp":
             if self.video:
@@ -171,7 +177,7 @@ def test_main_index_and_exit_code(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(ingest, "ingest_one", fake_ingest)
     urls = tmp_path / "videos.txt"
     urls.write_text(f"# my list\nhttps://youtu.be/{VID}\n\nhttps://youtu.be/6AtTGjd1bj4\n")
-    code = main(["--file", str(urls), "--out", str(tmp_path / "out"), "--no-frames"])
+    code = main(["--file", str(urls), "--out", str(tmp_path / "out"), "--no-frames", "--pause", "0"])
     assert code == 1
     index = json.loads((tmp_path / "out" / "index.json").read_text())
     assert index[VID]["status"] == "ingested"
@@ -184,7 +190,7 @@ def test_js_runtimes_passed_to_every_ytdlp_call(tmp_path):
     run = FakeRunner(video=None)
     ingest_one(f"https://youtu.be/{VID}", tmp_path, run=run, js_runtimes="node")
     ytdlp = [c for c in run.calls if c[0] == "yt-dlp"]
-    assert len(ytdlp) == 2
+    assert len(ytdlp) == 3  # metadata, one caption track, video
     assert all(c[c.index("--js-runtimes") + 1] == "node" for c in ytdlp)
 
 
@@ -193,7 +199,38 @@ def test_no_js_runtimes_by_default_and_429_hint(tmp_path):
         def __call__(self, cmd):
             self.calls.append(list(cmd))
             return subprocess.CompletedProcess(cmd, 1, "", "ERROR: HTTP Error 429: Too Many Requests")
+
     run = Rate429()
     with pytest.raises(IngestError, match="--js-runtimes node"):
         ingest_one(f"https://youtu.be/{VID}", tmp_path, run=run)
     assert "--js-runtimes" not in run.calls[0]
+
+
+def test_caption_rate_limit_keeps_metadata(tmp_path):
+    r = ingest_one(f"https://youtu.be/{VID}", tmp_path, with_frames=False, run=FakeRunner(fail_subs=True))
+    d = tmp_path / VID
+    assert r["status"] == "ingested" and r["captions"]["kind"] == "none"
+    assert "429" in r["captions"]["error"] and r["captions"]["available"] == "manual:en"
+    assert json.loads((d / "metadata.json").read_text())["title"] == INFO["title"]
+    assert "download failed" in (d / "notes.md").read_text()
+
+
+def test_only_one_caption_track_requested(tmp_path):
+    run = FakeRunner()
+    ingest_one(f"https://youtu.be/{VID}", tmp_path, with_frames=False, run=run)
+    sub_calls = [c for c in run.calls if "--sub-langs" in c]
+    assert len(sub_calls) == 1 and "--write-subs" in sub_calls[0]
+    assert sub_calls[0][sub_calls[0].index("--sub-langs") + 1] == "^en$"
+
+
+@pytest.mark.parametrize("info, expected", [
+    ({"language": "de", "subtitles": {"en": [], "de": []}}, ("de", "manual")),
+    ({"language": "en", "subtitles": {"live_chat": []},
+      "automatic_captions": {"en-orig": [], "en": [], "de": [], "fr": []}}, ("en-orig", "auto")),
+    ({"language": "de", "automatic_captions": {"de": [], "en": []}}, ("de", "auto")),
+    ({"language": None, "automatic_captions": {"fr": [], "en": []}}, ("en", "auto")),
+    ({"language": "ja", "automatic_captions": {"fr": []}}, None),
+])
+def test_choose_caption_track(info, expected):
+    from ingest import choose_caption_track
+    assert choose_caption_track(info) == expected
