@@ -65,3 +65,5 @@ Sources: Roger's photos and screenshots of the parts and Amazon listings
 ## Open
 
 - Measured mirror PSU output voltage with strip connected, LEDs off.
+
+74AHCT125 quantity: 8 owned (Roger, 2026-12-19); 0.1 µF ceramics and fuses still to buy.
