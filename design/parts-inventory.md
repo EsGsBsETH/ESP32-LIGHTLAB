@@ -15,13 +15,13 @@ Sources: Roger's photos and screenshots of the parts and Amazon listings
 | Resistors | metal film 1/4 W 1 %: 10 kΩ and 1 kΩ (100 pcs each) | — | bag labels |
 | Level shifter | PENGLIN PLDE436, TI SN74AHCT125N (PDIP-14) | VCC 4.5–5.5 V; VIH 2 V min, VIL 0.8 V max; IOH/IOL ±8 mA; OE active low; abs max VCC 7 V | TI datasheet §5.1, §5.2, §7.4; pins 1OE=1, 1A=2, 1Y=3, GND=7, VCC=14 |
 | Level shifter (alt.) | 8-bit TXS0108E-style module | VCCA 1.4–3.6 V ≤ VCCB 1.65–5.5 V; internal pull-ups 4 kΩ/40 kΩ; one-shot ≈30 ns; keep traces short | TI TXS0108E datasheet §5.3, §7.2, §7.3 |
-| MOSFET | GERUI MOS-8, "8 pcs mosfet" | **device UNKNOWN** (marking needed) | listing B0DG8B58PM |
+| MOSFET module | GERUI MOS-8 = "XY-MOS" boards: terminals VIN+/VIN-, OUT+/OUT-, TRIG/PWM + GND; two MOSFETs Q1/Q2 marked "D4184" (AOD4184A, genuineness UNVERIFIED); module resistor values/circuit UNVERIFIED | AOD4184A: VDS 40 V, VGS ±20 V, VGS(th) 1.7/2.1/2.6 V (min/typ/max), RDS(on) max 9.5 mΩ @ VGS 4.5 V, 7 mΩ @ 10 V; **no RDS(on) specified at 3.3 V** | photos; AOS AOD4184A datasheet, Abs. Max and Electrical Characteristics tables (https://www.aosmd.com/res/datasheets/AOD4184A.pdf) |
 | Dining PSU | Mean Well XLG-150-24-A | 24 V, 6.25 A, 150 W, CV+CC; Io adjustable 3.2–6.25 A (A-type) | Mean Well XLG-150 spec (values to re-confirm against the PDF) |
 | Dining strip | 24 V warm white 3000 K, 2835, 1200 LED / 5 m, 120 W / 5 m, cut every 6 LEDs (2.5 cm), IP20, non-addressable | 24 W/m | listing screenshot |
 | Mirror strip | BTF-LIGHTING WS2815, 12 V, GRB, 60 LED/m, 5 m, 0.3 W/LED, 90 W, IP65 | 18 W/m | listing screenshot |
 | Mirror PSU (built in) | LETARON AED15-12VLSTB-IP44 "LED Driver" | 12 V DC, max 1250 mA, 15 W, **max 14 V no load**, SELV, IP44, input 220–240 VAC | label photo |
 | WS2815B IC | WorldSemi WS2815B | VDD abs max 9.5–13.5 V; data input VI 3.7–5.3 V; BIN backup input | WS2815B datasheet V1.0 p2–p3 |
-| Capacitor | — | **UNKNOWN** (marking needed) | — |
+| Capacitors | aluminium electrolytic: 470 µF 25 V, 220 µF 25 V, 22 µF 50 V | — | photos |
 
 ## Findings
 
@@ -43,13 +43,25 @@ Sources: Roger's photos and screenshots of the parts and Amazon listings
 6. **LM2596 output must be set to 5.0 V with a multimeter before any ESP32 is
    connected.** Converter input 24 V (dining) or 12 V (mirror) is within the
    35 V capacitor rating.
-7. **MOSFET** must switch 5.0 A at a 3.3 V gate drive. Cannot be checked
-   until the device marking is known.
+7. **MOSFET gate drive.** AOD4184A RDS(on) is only specified from
+   VGS = 4.5 V; 3.3 V straight from the ESP32 is above VGS(th) max 2.6 V but
+   unspecified for 4.7 A. Drive TRIG/PWM from a spare SN74AHCT125 channel at
+   5 V instead. Conduction loss at 4.72 A split over Q1/Q2 (ASSUMPTION: equal
+   sharing): I = 2.36 A each, P = 2.36² × 0.0095 Ω = 0.053 W each (25 °C max
+   RDS(on)). VDS margin: 40 V vs 24 V.
+8. **Capacitor voltage ratings.** 25 V parts are not used on the 24 V rail
+   (24 V nominal + ripple leaves ~1 V margin). On the 12 V mirror rail
+   (14 V max no load) 25 V parts are fine: 470 µF 25 V across the WS2815
+   supply at the strip input. 22 µF 50 V is the only cap suitable for 24 V.
 
-## Open (asked 2026-12-19)
+## Answered 2026-12-19
 
-- Mirror strip length / LED count.
-- MOSFET module close-up (device marking, board text).
-- Capacitor values (µF, V).
-- Dining strip length actually used.
+- Mirror strip: 2.1 m → 126 LEDs → 126 × 0.3 W = 37.8 W full white vs 15 W
+  driver. Roger keeps the 15 W driver: brightness must be capped (WLED ABL)
+  and a fuse added; ABL is a software limit, not protection.
+- Dining strip used: 472 cm → 4.72 m × 24 W/m = 113.3 W → 4.72 A of 6.25 A
+  (margin 1.53 A, 24 %). Cut only at marked 2.5 cm points.
+
+## Open
+
 - Measured mirror PSU output voltage with strip connected, LEDs off.
