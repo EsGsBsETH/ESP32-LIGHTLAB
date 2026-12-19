@@ -209,7 +209,7 @@ def ingest_one(
                 scenes = frames_mod.detect_scenes(video, run=run)
                 chapters = [float(c.get("start_time", 0)) for c in (meta.get("chapters") or [])]
                 times = frames_mod.choose_times(
-                    [hardware.hardware_timestamps(findings), chapters, scenes],
+                    [chapters, hardware.hardware_timestamps(findings), scenes],
                     duration=meta.get("duration"), max_frames=max_frames,
                 )
                 frame_dir = dest / "frames"
