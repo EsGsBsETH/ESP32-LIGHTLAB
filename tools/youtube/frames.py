@@ -1,8 +1,8 @@
 """Choose and extract still frames from a video with FFmpeg.
 
 Frames are chosen in priority order:
-1. moments where the transcript mentions a part or an electrical value,
-2. chapter starts,
+1. chapter starts (few, and often where a schematic or wiring overview is shown),
+2. moments where the transcript mentions a part or an electrical value,
 3. scene changes detected by FFmpeg,
 4. evenly spaced fill-in frames if the video has none of the above.
 Times closer than `min_gap` seconds to an already chosen frame are skipped.

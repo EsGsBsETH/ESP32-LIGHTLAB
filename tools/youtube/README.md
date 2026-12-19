@@ -45,8 +45,8 @@ scripts.
 - **Candidates, never identifications.** Pattern matching cannot tell a
   WS2812B from a misheard "WS2811". The pipeline never writes `IDENTIFIED`;
   a reviewer upgrades items after checking frames and datasheets.
-- **Frames where they matter.** Priority: moments where a part or a value is
-  mentioned → chapter starts → FFmpeg scene changes → evenly spaced fallback,
+- **Frames where they matter.** Priority: chapter starts → moments where a part
+  or a value is mentioned → FFmpeg scene changes → evenly spaced fallback,
   at least 8 s apart, capped by `--max-frames`.
 - **Videos are not stored.** The video is downloaded (≤720p) to a temp folder
   for frame extraction and deleted.
