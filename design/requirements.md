@@ -16,6 +16,7 @@ Legend: `OPEN` unanswered · `PARTIAL` some information, not enough ·
 | K-02 | The output is a physical LED installation or panel. | Owner, 2026-12-18 |
 | K-03 | 1–10 YouTube tutorials will be supplied as references. | Owner, 2026-12-18 |
 | K-04 | Exact components will be supplied as Amazon product listings. | Owner, 2026-12-18 |
+| K-05 | 7 reference tutorials supplied (`sources/youtube/videos.txt`) and 3 related web pages (`sources/web/`). | Owner, 2026-12-18 |
 
 Nothing else is assumed.
 
@@ -79,6 +80,7 @@ text answers E-01 to E-03.
 | F-02 | Is existing firmware (e.g. WLED) acceptable, or custom firmware required? | Large difference in firmware scope. | OPEN |
 | F-03 | Any sensors or inputs (microphone, PIR, light sensor, buttons, rotary encoder)? | GPIO plan, ADC constraints. | OPEN |
 | F-04 | Behaviour on power-up and Wi-Fi loss? | Defaults, safe states. | OPEN |
+| F-05 | Should it integrate with Home Assistant (e.g. schedules, automations)? Is a Home Assistant server already running? | Owner supplied HA/WLED references (`sources/web/`); WLED integrates natively. | OPEN |
 
 ### G. Tools and environment
 

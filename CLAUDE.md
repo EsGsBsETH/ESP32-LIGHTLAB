@@ -49,6 +49,8 @@ compatibility. Read this file fully before working here.
 | `sources/youtube/` | Ingested tutorials: metadata, captions, frames, notes. |
 | `sources/amazon/` | Exact product records from supplied Amazon listings. |
 | `sources/datasheets/` | Datasheets (PDF) and extracted notes. |
+| `sources/web/` | Reference web pages (related projects, documentation). |
+| `tools/` | Project scripts, e.g. `tools/youtube/ingest.py`. Tests: `python -m pytest tools -q`. |
 | `design/` | Circuits, power budget, pin map, wiring diagrams, KiCad project. |
 | `firmware/` | PlatformIO project. |
 | `simulation/` | Wokwi projects. |

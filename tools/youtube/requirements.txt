@@ -1,0 +1,4 @@
+# Runtime: yt-dlp (Python package or standalone binary). FFmpeg/ffprobe must be on PATH.
+yt-dlp[default]>=2025.1.1
+# Tests
+pytest>=8
