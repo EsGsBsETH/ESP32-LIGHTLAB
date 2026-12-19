@@ -99,3 +99,12 @@ Load at full white: 126 × 0.3 W = 37.8 W → 3.15 A. Driver: 15 W / 1.25 A.
    input maximum is 5.3 V (R16).
 7. Mirror: run a GND wire next to the DI wire, from 74AHCT125 pin 7 to the
    strip GND pad (R15).
+
+## Fuse hardware note (2026-12-19)
+
+Automotive blade fuses were suggested to Roger as cheap holders, using the
+nearest standard values: F1 7.5 A (instead of 6.3 A), F2 2 A (instead of
+1.6 A), F3/F4 1 A. ASSUMPTION (AS-2 style): F1 7.5 A must not exceed the
+ampacity of the strip power wiring (source pending, R6); F2 2 A still sits
+above the 15 W driver's 1.25 A rating. To be checked in the next safety
+review. Roger was told fuses may be left out only for supervised bench tests.
