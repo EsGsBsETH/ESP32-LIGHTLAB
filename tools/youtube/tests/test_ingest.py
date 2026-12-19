@@ -234,3 +234,16 @@ def test_only_one_caption_track_requested(tmp_path):
 def test_choose_caption_track(info, expected):
     from ingest import choose_caption_track
     assert choose_caption_track(info) == expected
+
+
+@pytest.mark.skipif(shutil.which("ffmpeg") is None, reason="ffmpeg not installed")
+def test_chapters_get_frames_before_hardware_mentions(tmp_path):
+    """Regression: with a tight budget, chapter starts must not be crowded out
+    by transcript mentions (a schematic chapter was missed in a real run)."""
+    video = tmp_path / "src.mp4"
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi",
+                    "-i", "color=c=gray:s=160x120:d=12:r=10", "-pix_fmt", "yuv420p", str(video)], check=True)
+    info = dict(INFO, chapters=[{"start_time": 10, "title": "Schematic"}])
+    r = ingest_one(f"https://youtu.be/{VID}", tmp_path / "out", run=FakeRunner(info=info, video=video), max_frames=1)
+    assert r["frames"] == 1
+    assert (tmp_path / "out" / VID / "frames" / "00-00-10.jpg").exists()
