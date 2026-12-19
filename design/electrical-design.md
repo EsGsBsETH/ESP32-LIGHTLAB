@@ -1,7 +1,8 @@
 # Electrical design — dining light and mirror light
 
-Status: READY_FOR_REVIEW (Claude may not approve; a human signs off in
-`verification/reviews/`). Revision 1, 2026-12-19. Nothing here is tested on
+Status: CHANGES_REQUESTED → revision 2 addresses R6–R8, R10–R12, R14–R16 of
+`verification/reviews/2026-12-19-dining-mirror-rev1.md`; sourcing blockers
+R1–R5 remain open. Claude may not approve. Revision 2, 2026-12-19. Nothing here is tested on
 hardware; all figures are calculated.
 
 Parts and sources: `design/parts-inventory.md`. Mains wiring of either PSU is
@@ -21,17 +22,23 @@ certified plug assembly.
 ## 1. Dining light (24 V, non-addressable, PWM dimmed)
 
 Load: 4.72 m × 24 W/m = 113.3 W → I = 113.3 W / 24 V = **4.72 A**.
-PSU: XLG-150-24-A, 6.25 A → margin 6.25 − 4.72 − 0.06 (AS-1) = **1.47 A (23 %)**.
+PSU: XLG-150-24-A, 6.25 A (re-confirm, R5) → margin 6.25 − 4.72 − 0.06 (AS-1) = **1.47 A (23.5 %)**.
 XLG A-type current adjustment: leave the Io potentiometer at its maximum
 (6.25 A) so the driver stays in constant-voltage mode at this load.
 
 - **Fuse F1:** 6.3 A slow-blow (≥ 1.25 × 4.78 A = 5.98 A) in the +24 V line
   directly after the PSU (AS-2). Wire from PSU to strip ≥ 0.75 mm² (XLG
-  output leads; check length-dependent voltage drop, strip copper
-  resistance UNKNOWN).
+  output leads; ampacity source pending, R6). Strip copper resistance
+  UNKNOWN: feed +24 V/GND at both ends of the 4.72 m run if the far end
+  looks dimmer (R14).
+- **Fuse F3 (buck branch):** 1 A in the line to LM2596 IN+, so the thin
+  buck wiring is not protected only by the 6.3 A F1 (R6; AS-2).
+- **PWM frequency:** WLED default; switching loss not calculated (R13).
+  Conduction loss dominates at this current; to be checked by touch/IR
+  thermometer on the bench.
 - **Switching:** XY-MOS board, AOD4184A ×2. VDS 40 V vs 24 V. Conduction
   loss 2.36² × 0.0095 = 0.053 W per FET (AS-3).
-- **Gate drive:** ESP32 GPIO16 (3.3 V) → SN74AHCT125 (VCC 5 V) → TRIG/PWM.
+- **Gate drive:** ESP32 GPIO26 (3.3 V) → SN74AHCT125 (VCC 5 V) → TRIG/PWM.
   Reason: AOD4184A RDS(on) is specified from VGS 4.5 V only.
 - **ESP32 supply:** LM2596 module IN 24 V (caps 35 V) → OUT set to
   **5.0 V before connecting anything** → ESP32 VIN + 74AHCT125 VCC.
@@ -46,21 +53,24 @@ Load at full white: 126 × 0.3 W = 37.8 W → 3.15 A. Driver: 15 W / 1.25 A.
 | Item | Current at 12 V |
 |---|---|
 | Driver rating | 1250 mA |
-| Derating to 80 % (AS-2 style margin) | 1000 mA |
-| WS2815 quiescent: 126 × 2.1 mA (WS2815B datasheet) | −265 mA |
-| ESP32 + buck (AS-1) | −100 mA |
-| **Left for light** | **635 mA ≈ 20 % of full white (3150 mA)** |
+| Derating to 80 % (ASSUMPTION) | 1000 mA |
+| WS2815 quiescent: 126 × 2.1 mA (WS2815B datasheet V1.0; page citation pending, R3 UNVERIFIED) | −265 mA |
+| ESP32 + buck (AS-1: 1.2 W / 0.85 = 1.41 W / 12 V) | −118 mA |
+| **Left for light** | **617 mA ≈ 20 % of full white (3150 mA)** |
 
 - **WLED limiter (software, not protection):** LED current per LED
-  "custom" = 25 mA (0.3 W / 12 V), max current = 600 mA. WLED's ABL
+  "custom" = 25 mA (0.3 W / 12 V), max current = 550 mA (67 mA below the 617 mA budget). WLED's ABL
   model for 12 V strips is UNVERIFIED: confirm by measuring the 12 V line
-  current at full white with the limiter on (must stay ≤ 1000 mA).
+  current at full white, full red, full green and full blue with the
+  limiter on (each must stay ≤ 1000 mA).
 - **Fuse F2:** 1.6 A slow-blow in +12 V after the driver (≥ 1.25 × 1.0 A
   budget; AS-2). Driver's own overload behaviour UNKNOWN (label silent).
 - **Voltage check (blocking):** label says max 14 V at no load; WS2815B
   abs max VDD is 13.5 V. Measure the driver output with the strip connected
-  and all LEDs off. **Do not connect the WS2815 if > 13.5 V.**
-- **Data:** ESP32 GPIO16 (3.3 V) → SN74AHCT125 (VCC 5 V) → strip DI.
+  and all LEDs off. **Accept only ≤ 12.6 V** (ASSUMPTION: ~7 % below the
+  13.5 V absolute maximum; the datasheet's recommended VDD is not yet
+  cited, R10). A multimeter cannot see turn-on overshoot.
+- **Data:** ESP32 GPIO26 (3.3 V) → SN74AHCT125 (VCC 5 V) → strip DI.
   WS2815B data input range 3.7–5.3 V; 3.3 V direct is out of range.
 - **Strip BI (backup input) at the first LED:** connect to GND. Source:
   BTF-LIGHTING/vendor practice (UNVERIFIED against a datasheet; the
@@ -79,5 +89,13 @@ Load at full white: 126 × 0.3 W = 37.8 W → 3.15 A. Driver: 15 W / 1.25 A.
 3. Never power the ESP32 from USB and the buck at the same time (DevKit V1
    USB/VIN path not verified). Flash WLED over USB first, with no buck
    connected.
-4. GPIO16 is used because it is not a strapping pin and is free on
-   ESP32-WROOM-32 (esp32-hardware skill constraint table). GPIO2 is not used.
+4. GPIO26 is used: not a strapping pin, not a flash pin, and not a PSRAM
+   pin on WROVER-type modules, so it is free on both boards even though
+   board B's module variant is unverified (R2). GPIO2 and GPIO16/17 are not
+   used.
+5. 10 kΩ from 74AHCT125 pin 2 (1A) to GND holds the input low while the
+   ESP32 boots, so the strip/MOSFET sees no random data (R8).
+6. LM2596 set to 5.0 ± 0.1 V: the AHCT output follows VCC and the WS2815B
+   input maximum is 5.3 V (R16).
+7. Mirror: run a GND wire next to the DI wire, from 74AHCT125 pin 7 to the
+   strip GND pad (R15).

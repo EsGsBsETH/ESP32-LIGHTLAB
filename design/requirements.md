@@ -36,9 +36,9 @@ Nothing else is assumed.
 
 | ID | Question | Why it matters | Status |
 |---|---|---|---|
-| B-01 | LED technology: addressable (e.g. WS2812B/SK6812/WS2815/APA102/SK9822), analog RGB/RGBW/single-colour strip, matrix panel (HUB75), or undecided? | Determines drive circuit, data signalling and power. | OPEN |
+| B-01 | LED technology: addressable (e.g. WS2812B/SK6812/WS2815/APA102/SK9822), analog RGB/RGBW/single-colour strip, matrix panel (HUB75), or undecided? | Determines drive circuit, data signalling and power. | ANSWERED 2026-12-19: dining = 24 V single-colour PWM strip; mirror = WS2815 (see design/parts-inventory.md) |
 | B-02 | Colour requirement: single colour, RGB, RGBW, tunable white? | Channel count and current per LED. | OPEN |
-| B-03 | Supply voltage of the LEDs (5 V, 12 V, 24 V)? | Current, voltage drop, level shifting. | OPEN |
+| B-03 | Supply voltage of the LEDs (5 V, 12 V, 24 V)? | Current, voltage drop, level shifting. | ANSWERED: dining 24 V, mirror 12 V |
 | B-04 | Individual pixel control needed? | Addressable vs PWM-dimmed strip. | OPEN |
 | B-05 | Exact LED product (Amazon listing) and its datasheet? | Electrical specs must come from source. | OPEN |
 
@@ -47,7 +47,7 @@ Nothing else is assumed.
 | ID | Question | Why it matters | Status |
 |---|---|---|---|
 | C-01 | Physical dimensions of the installation/panel? | LED count, wiring lengths. | OPEN |
-| C-02 | LED count, or LED density (LEDs/m) and strip length? | Power budget, ESP32 RAM/refresh rate. | OPEN |
+| C-02 | LED count, or LED density (LEDs/m) and strip length? | Power budget, ESP32 RAM/refresh rate. | ANSWERED: dining 4.72 m (24 W/m); mirror 2.1 m = 126 LEDs |
 | C-03 | Layout: single run, multiple segments, serpentine matrix, 3D shape? | Data routing, power injection points. | OPEN |
 | C-04 | Distance from controller to first LED and from PSU to LEDs? | Signal integrity, cable gauge, voltage drop. | OPEN |
 
@@ -56,17 +56,17 @@ Nothing else is assumed.
 | ID | Question | Why it matters | Status |
 |---|---|---|---|
 | D-01 | Power source: mains PSU, USB power, battery? | Safety scope, runtime. | OPEN |
-| D-02 | Exact PSU (Amazon listing): output voltage, rated current, certifications? | Must be validated against the power budget. | OPEN |
+| D-02 | Exact PSU (Amazon listing): output voltage, rated current, certifications? | Must be validated against the power budget. | PARTIAL: dining Mean Well XLG-150-24-A (ratings to re-confirm); mirror LETARON AED15-12V 12 V 15 W (label); output voltage measurement pending |
 | D-03 | Maximum brightness required, and may firmware cap brightness/current? | Sizing PSU vs current limiting in software. | OPEN |
 | D-04 | Is the ESP32 powered from the same supply as the LEDs or via USB? | Grounding, regulator choice, back-feeding risk. | OPEN |
-| D-05 | Fusing and wire gauges already planned or owned? | Protection design. | OPEN |
+| D-05 | Fusing and wire gauges already planned or owned? | Protection design. | PARTIAL: no fuses owned; design specifies F1–F4 |
 
 ### E. Controller (ESP32)
 
 | ID | Question | Why it matters | Status |
 |---|---|---|---|
-| E-01 | Exact DevKit board (e.g. Espressif ESP32-DevKitC V4, or a clone) and its listing/photo? | Pin header layout, on-board regulator, USB-UART chip. | OPEN |
-| E-02 | Exact module marking (ESP32-WROOM-32 / -32D / -32E / -32UE, flash size)? | Usable GPIOs, flash/PSRAM. | OPEN |
+| E-01 | Exact DevKit board (e.g. Espressif ESP32-DevKitC V4, or a clone) and its listing/photo? | Pin header layout, on-board regulator, USB-UART chip. | PARTIAL: two ESP32 DevKit V1 (30-pin) clones, photos 2026-12-19 |
+| E-02 | Exact module marking (ESP32-WROOM-32 / -32D / -32E / -32UE, flash size)? | Usable GPIOs, flash/PSRAM. | PARTIAL: board A ESP-WROOM-32 (flash size UNKNOWN); board B generic ESP-32 module, variant UNVERIFIED |
 | E-03 | Pin count of the board (30, 36, 38 pins)? | Wiring diagrams must match the physical headers. | OPEN |
 
 Owner action: a clear photo of both sides of the board and the module shield

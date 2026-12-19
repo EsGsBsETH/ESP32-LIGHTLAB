@@ -60,7 +60,7 @@ Sources: Roger's photos and screenshots of the parts and Amazon listings
   driver. Roger keeps the 15 W driver: brightness must be capped (WLED ABL)
   and a fuse added; ABL is a software limit, not protection.
 - Dining strip used: 472 cm → 4.72 m × 24 W/m = 113.3 W → 4.72 A of 6.25 A
-  (margin 1.53 A, 24 %). Cut only at marked 2.5 cm points.
+  (margin 1.47 A, 23.5 %, after 0.06 A for ESP32 + buck). Cut only at marked 2.5 cm points.
 
 ## Open
 
