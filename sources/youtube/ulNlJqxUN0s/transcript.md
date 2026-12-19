@@ -1,0 +1,333 @@
+# Transcript — ESP32 Projekt: Schöne LED-Streifen Lichteffekte, ganz einfach mit WLED erstellen
+
+Source: https://www.youtube.com/watch?v=ulNlJqxUN0s · Captions: auto de-orig
+
+- [00:00:02](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=2s) ja hallo zusammen
+- [00:00:02](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=2s) diese einzel programmierbaren leds gibt
+- [00:00:06](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=6s) es ja schon recht lange und die
+- [00:00:09](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=9s) dazugehörigen lösungen die wir mit dem
+- [00:00:11](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=11s) mikrocontrollern anbringen konnten waren
+- [00:00:14](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=14s) schon recht einfach zu konfigurieren
+- [00:00:18](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=18s) aber ich konnte es kaum glauben wie ich
+- [00:00:20](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=20s) jetzt gesehen habe gibt es jetzt eine
+- [00:00:23](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=23s) community die welt heißt und da wird
+- [00:00:26](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=26s) versprochen dass das alles sehr einfach
+- [00:00:28](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=28s) und sehr schnell umsetzbar ist das
+- [00:00:31](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=31s) musste ich natürlich unbedingt probieren
+- [00:00:33](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=33s) und das war tatsächlich stimmt und sehr
+- [00:00:35](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=35s) schnell geht und tolle effekte sind
+- [00:00:37](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=37s) davon will ich heute berichten
+- [00:00:41](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=41s) [Musik]
+- [00:00:59](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=59s) die hp werde wir brauchen habe ich hier
+- [00:01:02](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=62s) schon mal vorgestellt gehabt es sind
+- [00:01:04](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=64s) diese auch als nero pixel bekannten ws
+- [00:01:09](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=69s) 28 12 b die ich jetzt habe und auch zum
+- [00:01:14](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=74s) leuchten bringen möchte aber es gibt
+- [00:01:16](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=76s) verschiedene arten von programmierbaren
+- [00:01:19](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=79s) leds unter anderem begrifflichkeiten zu
+- [00:01:21](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=81s) käuflich zu erwerben die gibt es nicht
+- [00:01:23](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=83s) nur als band sondern die gibt es zum
+- [00:01:26](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=86s) beispiel hier auch als ringe entweder
+- [00:01:29](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=89s) sind die komplett schon als runde
+- [00:01:32](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=92s) verlötet oder die gibt es natürlich auch
+- [00:01:33](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=93s) einzelne hälften oder als viertel zu
+- [00:01:36](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=96s) erwerben und ich hatte auch schon mal
+- [00:01:38](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=98s) den vergangenen videos mal gezeigt
+- [00:01:40](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=100s) gehabt dass es die auch so als matrix
+- [00:01:42](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=102s) bekommt da habe ich ja dann auch schon
+- [00:01:44](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=104s) gezeigt wie man diese einzeln anspricht
+- [00:01:47](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=107s) das ist in dieser reihe möglich dass wir
+- [00:01:51](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=111s) hier von den
+- [00:01:54](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=114s) esp
+- [00:01:55](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=115s) 32 oder
+- [00:01:58](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=118s) 82 66
+- [00:02:01](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=121s) die mikrocontroller verwenden können es
+- [00:02:05](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=125s) sind tatsächlich alle die die hier
+- [00:02:08](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=128s) natürlich auch das wifi mit an bord
+- [00:02:11](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=131s) haben und bis auf den fw32
+- [00:02:15](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=135s) es wo konnte ich auch alle damit
+- [00:02:19](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=139s) sozusagen
+- [00:02:20](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=140s) beglücken und was natürlich
+- [00:02:23](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=143s) fehlt ist natürlich noch das passende
+- [00:02:26](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=146s) netzteil dazu da gibt es natürlich
+- [00:02:29](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=149s) einiges an netzteilen auf dem markt die
+- [00:02:32](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=152s) natürlich jetzt hier
+- [00:02:34](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=154s) ja die unterschiedlichsten ampere
+- [00:02:37](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=157s) stärken mit sich bringen und ich habe
+- [00:02:40](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=160s) ziehe auch den einen oder anderen
+- [00:02:43](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=163s) schon mal durch gemäß gehabt unter last
+- [00:02:46](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=166s) und da gibt es tatsächlich einige
+- [00:02:48](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=168s) netzteile die versprechen auf dem
+- [00:02:51](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=171s) aufgedruckten etwas mehr als verdächtig
+- [00:02:55](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=175s) in wirklichkeit dargestellt wird aber
+- [00:02:58](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=178s) ich habe mit denen die ich jetzt hier
+- [00:03:00](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=180s) habe ich eigentlich schon gute
+- [00:03:01](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=181s) erfahrungen gemacht und ich werde heute
+- [00:03:03](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=183s) diesen jetzt hierfür verwenden weil ich
+- [00:03:07](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=187s) an meinem led ring beziehungsweise an
+- [00:03:10](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=190s) meinen streifen 45 dieser leds verbaut
+- [00:03:15](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=195s) habe und man muss das so recht dass man
+- [00:03:18](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=198s) also pro led
+- [00:03:20](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=200s) 0,06 ampere einfach mal die summe an
+- [00:03:24](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=204s) kleinen leds thema verwendet
+- [00:03:28](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=208s) verrechnet und dann kommt man auf eine
+- [00:03:30](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=210s) stärke die das netz tag haben muss
+- [00:03:33](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=213s) optimalerweise legt man dann noch 20
+- [00:03:35](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=215s) prozent sicherheitshalber drauf und dann
+- [00:03:38](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=218s) ist man auf jeden fall auf der sicheren
+- [00:03:39](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=219s) seite
+- [00:03:47](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=227s) auf der die tab seite von ergo hat
+- [00:03:47](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=227s) christian schöne der kälte von wähle den
+- [00:03:51](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=231s) quellcode zur einsicht der aktuellen
+- [00:03:54](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=234s) version abgelegt und man kann also nicht
+- [00:03:57](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=237s) nur wählen als quellcode hier einsehen
+- [00:04:00](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=240s) sondern auch tatsächlich die
+- [00:04:01](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=241s) installations- variante wie man das
+- [00:04:04](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=244s) ganze zum beispiel auch über web
+- [00:04:06](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=246s) installieren kann sich vorstelle ich
+- [00:04:09](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=249s) werde jetzt mal hier auf die
+- [00:04:11](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=251s) bereitgestellte internetseite von ihnen
+- [00:04:13](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=253s) gehen
+- [00:04:13](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=253s) hierunter basics kann man
+- [00:04:16](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=256s) tieferen einblick bekommen wie welche
+- [00:04:20](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=260s) arten von
+- [00:04:22](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=262s) led streifen ringe oder matrix quasi
+- [00:04:27](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=267s) hier angeschlossen werden können es ist
+- [00:04:30](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=270s) eine kompatibilitätsliste alle derzeit
+- [00:04:33](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=273s) möglichen microcontroller aufgelistet
+- [00:04:36](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=276s) und auch gute tutorials um zu sehen
+- [00:04:40](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=280s) welche variante wie installiert wird
+- [00:04:44](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=284s) wer sich im vorfeld schon mal
+- [00:04:47](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=287s) dafür interessiert welche möglichkeiten
+- [00:04:50](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=290s) dieses feature gleich mit sich bringt
+- [00:04:52](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=292s) wird am anfang dieser wahnsinnig viele
+- [00:04:56](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=296s) möglichkeiten doch schon etwas
+- [00:04:58](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=298s) erschlagen
+- [00:04:59](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=299s) schöner ist es natürlich wenn man das
+- [00:05:01](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=301s) nein der praxis danach er sieht und ist
+- [00:05:04](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=304s) man ist echt am staunen dass man das
+- [00:05:06](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=306s) ganze also nicht nur über ein
+- [00:05:07](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=307s) web-interface sondern auch über eine app
+- [00:05:10](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=310s) oder auch eventuell sogar über
+- [00:05:12](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=312s) sprachsteuerung
+- [00:05:14](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=314s) ansprechen kann
+- [00:05:16](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=316s) auf der webseite werden vier varianten
+- [00:05:21](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=321s) erläutert wie man dieses projekt auf die
+- [00:05:24](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=324s) mikrocontroller aufbringen kann also
+- [00:05:27](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=327s) neben dem studio code oder einer alten
+- [00:05:30](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=330s) arduino
+- [00:05:31](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=331s) entwicklungsumgebung von der übrigens
+- [00:05:34](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=334s) hier abgeraten wird gibt es auch noch
+- [00:05:36](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=336s) das original
+- [00:05:37](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=337s) esp tool von dem hersteller expressiv
+- [00:05:41](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=341s) der ihr als firmware upload dargestellt
+- [00:05:45](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=345s) wird ich möchte aber heute die variante
+- [00:05:47](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=347s) über dieses web interface also der mail
+- [00:05:51](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=351s) at web installer kurz vorstellen um das
+- [00:05:55](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=355s) ganze jetzt zu installieren gehe ich
+- [00:05:57](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=357s) jetzt hier auch die installer seite und
+- [00:05:59](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=359s) wird erstmal die hardware an den pc
+- [00:06:02](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=362s) anschließen
+- [00:06:15](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=375s) danach gehe ich hier auf diesen
+- [00:06:15](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=375s) västerbotten und werde den richtigen com
+- [00:06:17](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=377s) port usb schnittstelle an dem ich das
+- [00:06:20](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=380s) gerät jetzt angeschlossen habe auswählen
+- [00:06:23](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=383s) und werde dann wenn ich erst einmal die
+- [00:06:27](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=387s) installation nichts angeboten bekomme
+- [00:06:29](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=389s) das ganze nochmal schließen und nochmal
+- [00:06:32](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=392s) die installation wie auf die art und
+- [00:06:35](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=395s) weise verbinden in den meisten fällen
+- [00:06:38](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=398s) wird mir dann dieser install wählt
+- [00:06:41](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=401s) angeboten den ich jetzt hier einmal
+- [00:06:44](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=404s) auswählen kann
+- [00:06:53](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=413s) er beginnt mit dem löschen und danach
+- [00:06:53](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=413s) mit dem neu aufspielen ich würde mich
+- [00:06:56](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=416s) dann gleich melden wenn es dann durch
+- [00:06:58](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=418s) gelaufen ist
+- [00:07:16](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=436s) jetzt begann mich die aussage dass durch
+- [00:07:16](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=436s) gelaufen ist und als nächstes
+- [00:07:18](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=438s) konfigurieren wie kurz noch das wlan
+- [00:07:40](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=460s) danach kann man hier einmal schon das
+- [00:07:40](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=460s) überprüfen ob man auf die webseite die
+- [00:07:44](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=464s) jetzt eingerichtet worden ist kommt wenn
+- [00:07:46](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=466s) man nicht genau weiß welche
+- [00:07:48](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=468s) webseite benötigt wird sollte man sich
+- [00:07:51](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=471s) hier oben einmal die ip adresse die oben
+- [00:07:56](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=476s) im browser steht merken nicht dass jetzt
+- [00:07:59](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=479s) mal was runter bewegen damit man das
+- [00:08:01](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=481s) hier sehen kann
+- [00:08:03](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=483s) dort oben sieht man hier nämlich die ip
+- [00:08:06](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=486s) adresse die jetzt bei jedem anders
+- [00:08:08](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=488s) anders lautet und die sollte man sich
+- [00:08:11](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=491s) einmal aufschreiben damit man die später
+- [00:08:13](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=493s) dann auch wieder findet
+- [00:08:15](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=495s) nach der installation können wir die
+- [00:08:18](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=498s) microcontroller noch mal kurz vom pc
+- [00:08:20](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=500s) trennen jetzt tun wir die
+- [00:08:25](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=505s) leds an diesen microcontroller anklemmen
+- [00:08:29](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=509s) mit meinem falle habe ich hier drei
+- [00:08:33](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=513s) anschlüsse einmal 5 volt ground und ein
+- [00:08:36](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=516s) daten in
+- [00:08:37](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=517s) die ground das würde den schwarzen werde
+- [00:08:42](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=522s) ich natürlich an gnd entschließen
+- [00:08:45](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=525s) während ich jetzt hier die fünf volt
+- [00:08:47](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=527s) anschluss bei dem microcontroller in den
+- [00:08:51](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=531s) fall ist der sp 32 an vn anschließen
+- [00:08:57](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=537s) dann würde ich mich gleich auch
+- [00:08:59](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=539s) gleichzeitig das netzteil noch an
+- [00:09:00](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=540s) klemmende mit damit 5 volt versorgt wird
+- [00:09:02](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=542s) und
+- [00:09:03](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=543s) in dem falle werde ich den ganzen an
+- [00:09:08](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=548s) gp2 nachher setzen das ist hier bei dem
+- [00:09:12](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=552s) mikrocontroller der
+- [00:09:15](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=555s) d2 pin für alle anderen box bitte dass
+- [00:09:19](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=559s) wir ein auto etwas näher betrachten um
+- [00:09:21](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=561s) halt zu schauen dass man auch den
+- [00:09:23](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=563s) richtigen pin nachher in der
+- [00:09:26](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=566s) konfiguration aus gilt
+- [00:09:28](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=568s) bei dem usb kabel habe ich jetzt ein
+- [00:09:32](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=572s) kabel gewählt dass schon
+- [00:09:35](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=575s) die 4
+- [00:09:37](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=577s) kabel sozusagen
+- [00:09:39](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=579s) einzeln ansprechbar macht diese zwei
+- [00:09:42](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=582s) kabel jetzt hier sind die benötigen wir
+- [00:09:45](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=585s) nicht weil das die datenkabel sind ich
+- [00:09:47](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=587s) verwende jetzt nur einmal das 5 volt
+- [00:09:50](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=590s) kabel und einmal den ground den ich
+- [00:09:54](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=594s) genau dort anschließen wo ich auch schon
+- [00:09:55](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=595s) gegeben die ihn led streifen angeklemmt
+- [00:09:59](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=599s) habe
+- [00:10:07](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=607s) und werde jetzt das ganze montieren
+- [00:10:07](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=607s) ordentlich aufbringen warum anschauen
+- [00:10:10](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=610s) werde das kabel
+- [00:10:12](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=612s) jetzt mit dem netzteil verbinden und man
+- [00:10:17](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=617s) kann es jetzt schon einmal anschließen
+- [00:10:24](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=624s) mach das jetzt hier ein bisschen dunkel
+- [00:10:24](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=624s) dann wird man wissen
+- [00:10:30](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=630s) dass das ganze jetzt schon soweit
+- [00:10:30](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=630s) funktioniert haben
+- [00:10:32](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=632s) gehen wir jetzt zur konfiguration seite
+- [00:10:42](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=642s) so jetzt wird es noch mal spannend jetzt
+- [00:10:42](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=642s) geben wir hier oben in dem teil die
+- [00:10:45](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=645s) gräben
+- [00:10:46](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=646s) notiert
+- [00:10:48](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=648s) adresse ein um halt auf diese webseite
+- [00:10:52](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=652s) des mikrocontrollers zu kommen und das
+- [00:10:55](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=655s) sieht schon mal ganz toll aus dass man
+- [00:10:57](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=657s) hier also schon mal sehen kann dass
+- [00:10:59](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=659s) letztendlich
+- [00:11:00](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=660s) ganz funktioniert hat wir müssen
+- [00:11:03](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=663s) anfangen indem wir jetzt hier und led
+- [00:11:07](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=667s) preferences erstmal ein paar einstellung
+- [00:11:10](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=670s) von leben um hier ein optimum aus zu
+- [00:11:12](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=672s) bekommen momentan sind nämlich nur 30
+- [00:11:16](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=676s) dieser 45 led sozusagen angesprochen der
+- [00:11:20](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=680s) standard
+- [00:11:21](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=681s) was auch auf jeden fall gemacht werden
+- [00:11:24](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=684s) muss ist der typ an programmierbaren
+- [00:11:28](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=688s) leds hier einzustellen da wir den ps 28
+- [00:11:33](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=693s) zb haben bin ich mit der erste ausfall
+- [00:11:36](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=696s) soweit zufrieden und ich muss natürlich
+- [00:11:38](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=698s) sofern ich jetzt noch nichts gesehen
+- [00:11:40](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=700s) hätte erstmal angeben zu wägen wo an
+- [00:11:43](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=703s) welcher stelle ich sozusagen
+- [00:11:45](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=705s) diese
+- [00:11:52](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=712s) leiste angeklemmt habe und das war mein
+- [00:11:52](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=712s) gp2
+- [00:11:53](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=713s) dementsprechend bin ich jetzt hier schon
+- [00:11:56](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=716s) mal an der richtigen stelle gebieten
+- [00:11:58](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=718s) deswegen konnte man schon sehen dass da
+- [00:11:59](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=719s) was leuchtet
+- [00:12:01](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=721s) was auch sehr wichtig ist dass man
+- [00:12:05](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=725s) einmal dann den vorgeschlagenen
+- [00:12:09](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=729s) netzteil
+- [00:12:11](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=731s) auf jeden fall beachtet er sagt zu
+- [00:12:13](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=733s) wecken dass wir jetzt hier mit drei
+- [00:12:16](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=736s) ampere bei den 540 leds soweit
+- [00:12:20](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=740s) zurechtkommen wie wir vorhin gerechnet
+- [00:12:22](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=742s) haben mit 20 prozent könnte das sogar
+- [00:12:24](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=744s) noch stärker sein dass du dich auch
+- [00:12:25](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=745s) empfehlen ist
+- [00:12:28](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=748s) derzeit oder bei euch kein netzteil
+- [00:12:33](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=753s) vorrätig was quasi diese volle leistung
+- [00:12:35](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=755s) kann kann man also hier diesen haken
+- [00:12:37](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=757s) drin das dann würde er sozusagen
+- [00:12:39](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=759s) das maximum an
+- [00:12:43](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=763s) ampere stärke sozusagen einmal
+- [00:12:46](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=766s) minimieren dadurch dass wir hier
+- [00:12:48](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=768s) eigentlich fast optimal das netzteil
+- [00:12:50](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=770s) haben dem ich den teil raus
+- [00:12:52](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=772s) und werde das ganze hier auch speichern
+- [00:12:56](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=776s) sondern den blick wird er noch einmal
+- [00:13:00](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=780s) zurückkommen und wenn man jetzt sie zu
+- [00:13:02](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=782s) wiegen jetzt werden auch alle 45 leds
+- [00:13:05](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=785s) angesprochen das kann man direkt testen
+- [00:13:07](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=787s) indem man immer die farbe ändert ja
+- [00:13:10](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=790s) wunderbar
+- [00:13:20](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=800s) wir haben endete aber nicht wie sagt
+- [00:13:20](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=800s) doch jetzt macht das brauchen ja weil
+- [00:13:28](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=808s) ja sieht doch gut aus was man auch noch
+- [00:13:28](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=808s) einstellen kann sofern man sozusagen
+- [00:13:31](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=811s) zuhause irgendeine quassel büchsel hat
+- [00:13:34](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=814s) kann man zum beispiel hier
+- [00:13:36](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=816s) die konfiguration zurück wie bei mir in
+- [00:13:40](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=820s) dem fall von der netten dame die system
+- [00:13:43](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=823s) aktivieren und wie wenn ich das ding
+- [00:13:46](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=826s) auch noch benennen
+- [00:13:47](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=827s) kann ich jetzt tatsächlich auch mit
+- [00:13:51](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=831s) nachträglicher suche nach neuen geräten
+- [00:13:54](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=834s) sozusagen
+- [00:13:55](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=835s) auch sprachlich ein und ausschalten
+- [00:13:59](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=839s) ob es noch weitere möglichkeiten gibt
+- [00:14:02](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=842s) sich per sprache steuern kann ist
+- [00:14:03](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=843s) dennoch nicht ganz bewusst bewegen aber
+- [00:14:06](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=846s) das ist schon mal etwas was ich jetzt
+- [00:14:08](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=848s) schon mal so weit mit einstelle
+- [00:14:11](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=851s) und jetzt kommen wir dazu dass wir uns
+- [00:14:16](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=856s) mit den eigentlichen schönen dingen
+- [00:14:19](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=859s) dieses tools
+- [00:14:21](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=861s) auseinandersetzen dafür schalte ich erst
+- [00:14:23](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=863s) mal diesen pc mode aus damit man erstmal
+- [00:14:26](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=866s) etwas deutlicher sehen kann dass man
+- [00:14:28](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=868s) letztendlich verschiedene weitere unten
+- [00:14:30](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=870s) hat ich werde jetzt mal einfach mal
+- [00:14:32](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=872s) irgendwie eine
+- [00:14:34](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=874s) standardfarbe mal schauen was niemand
+- [00:14:37](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=877s) jetzt an farbe wegen zum zeigen mussten
+- [00:14:39](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=879s) das in unterschiedliche farben her und
+- [00:14:41](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=881s) wenn ich dann auf effekte gehe und das
+- [00:14:43](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=883s) ganze dann auch tatsächlich
+- [00:14:45](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=885s) einmal hier aus können unternehmen
+- [00:14:49](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=889s) fireworks zum beispiel aktiviere kann
+- [00:14:51](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=891s) ich tatsächlich was
+- [00:14:53](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=893s) dabei rumkommt
+- [00:14:55](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=895s) ich habe jetzt herausgefunden dass wir
+- [00:14:58](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=898s) nicht dieses pack einschaltet hat man
+- [00:15:00](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=900s) zumindestens oben schon mal angedeutet
+- [00:15:01](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=901s) bekommen wie meine
+- [00:15:04](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=904s) zeile dann wohl aussehen wird sofern wir
+- [00:15:07](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=907s) das jetzt in dem fall jetzt sehen kann
+- [00:15:11](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=911s) ich mach mal kurz fassen klar das ganze
+- [00:15:21](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=921s) ja und dann werde ich mal schauen ob man
+- [00:15:21](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=921s) ja auch hier war schönes zum zeigen hat
+- [00:15:29](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=929s) sondern hier zum beispiel
+- [00:15:29](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=929s) das ist zum beispiel hier rechnet bild
+- [00:15:32](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=932s) und da kann man sehen dass letztendlich
+- [00:15:36](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=936s) die auswahl dieses tools wirklich sehr
+- [00:15:42](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=942s) sehr starkes verlängern und ich kann gar
+- [00:15:44](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=944s) nicht erahnen zu bewegen was eigentlich
+- [00:15:46](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=946s) noch alle möglichkeiten da drin vorkommt
+- [00:15:49](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=949s) ich denke einfach mal das ist auch jetzt
+- [00:15:52](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=952s) denjenigen der sich damit dieser
+- [00:15:54](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=954s) bastelei beschäftigt hat dann auch
+- [00:15:56](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=956s) tatsächlich
+- [00:15:59](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=959s) überlassen und nachgeschmack einstellbar
+- [00:16:02](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=962s) ist was man möchte ich für meinen fall
+- [00:16:05](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=965s) wert vielleicht eventuell das ding um
+- [00:16:06](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=966s) den kamin herum machen damit man
+- [00:16:08](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=968s) vielleicht ein bisschen mehr
+- [00:16:09](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=969s) feuereffekte hat auf jeden fall
+- [00:16:13](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=973s) würde ich mich freuen wenn es dem ein
+- [00:16:17](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=977s) oder anderen was gebracht hat dieses
+- [00:16:19](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=979s) nachzustellen und ich danke fürs
+- [00:16:23](https://www.youtube.com/watch?v=ulNlJqxUN0s&t=983s) zuschauen und bis zum nächsten mal danke

@@ -1,0 +1,378 @@
+[
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 3.48,
+    "context": "actually we can control this LED strip"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 13.0,
+    "context": "you can also use an esp32 this setup is"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 20.0,
+    "context": "working on in which I used wled to"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 22.72,
+    "context": "control an LED strip and let's see how"
+  },
+  {
+    "kind": "part",
+    "text": "ws2811",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 49.079,
+    "context": "ws2811 and SK 6812 LEDs so these are"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 70.92,
+    "context": "here now this is a 1 m 30 LED strip that"
+  },
+  {
+    "kind": "part",
+    "text": "esp8266",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 97.28,
+    "context": "esp8266 it only supports Wi-Fi it does"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 100.0,
+    "context": "not have any Bluetooth the esp32 one"
+  },
+  {
+    "kind": "claim",
+    "text": "5V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 118.479,
+    "context": "connect the 5V from from here I'm going"
+  },
+  {
+    "kind": "claim",
+    "text": "5V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 120.68,
+    "context": "to connect it to the 5V here the ground"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 140.2,
+    "context": "now if you have an esp32 then this is"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 145.08,
+    "context": "so this is an esp32 Dev board that I"
+  },
+  {
+    "kind": "claim",
+    "text": "5V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 148.08,
+    "context": "have now in this I'm connecting the 5V"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 160.519,
+    "context": "that I have that that is a esp32 board"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 189.76,
+    "context": "mini as well as the esp32 I will provide"
+  },
+  {
+    "kind": "component",
+    "text": "button",
+    "meaning": "input/sensor",
+    "status": "UNKNOWN",
+    "start": 216.64,
+    "context": "click on this install button and then"
+  },
+  {
+    "kind": "component",
+    "text": "button",
+    "meaning": "input/sensor",
+    "status": "UNKNOWN",
+    "start": 380.759,
+    "context": "by clicking the edit button and then I'm"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 446.479,
+    "context": "LED strip using the D1 mini into home"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 579.2,
+    "context": "your individual addressable LED strip"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 647.92,
+    "context": "now this we have as a 60 LED strip so"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 662.079,
+    "context": "with this you can control your LED strip"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 680.92,
+    "context": "this LED strip onto an aluminium casing"
+  },
+  {
+    "kind": "component",
+    "text": "Led strips",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 683.48,
+    "context": "which is meant for Led strips now I have"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 689.92,
+    "context": "this LED strip and if you have been"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 714.079,
+    "context": "actually control this LED strip using"
+  },
+  {
+    "kind": "component",
+    "text": "button",
+    "meaning": "input/sensor",
+    "status": "UNKNOWN",
+    "start": 721.079,
+    "context": "hit that like button and subscribe for"
+  },
+  {
+    "kind": "part",
+    "text": "WS2812B",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WS2812B",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "component",
+    "text": "LED Strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "component",
+    "text": "LED Strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "component",
+    "text": "LED Strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  },
+  {
+    "kind": "component",
+    "text": "LED Strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "In this video, we will look at how we can setup WLED in a D1 mini and then connected the LED strip to Home Assistant\n\nWe will see how to do the wiring and setup with ESP32 and D1 mini.\n\nYou can read about this in my article: https://smarthomecircle.com/how-to-connect-led-strip-with-home-assistant-using-wled\n------------------\nYou can support me by buying me a coffee : https://www.buymeacoffee.com/amrutprabhu\nOr \nSend your support via PayPal : https://www.paypal.com/paypalme/amrut15\n------------------\nFollow me on X : https://twitter.com/smarthomecircle\n\n▬ Buy D1 Mini  ▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0f5z0doK\n• 🇩🇪 Amazon DE:  https://link.amazon/B0cAfGMht\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n ▬▬▬▬ Buy COB WS2812B 5mm LED Strip ▬▬▬▬ \n\n• AliExpress:      https://s.click.aliexpress.com/e/_DDtD9SP\n• 🇩🇪 Amazon DE:  https://link.amazon/B070EQJYC\n• 🌍 Amazon Global (US,UK,CA,Worldwide):   https://link.amazon/B02ExkKa4\n\n\n▬▬▬▬ Smart Home Devices To Buy ▬▬▬▬\n▬▬▬ ESP32 Iot Board ▬▬▬ \n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0flWZcDb\n• 🇩🇪 Amazon DE:  https://link.amazon/B09LuWGCk\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_DB4HfST\n\n▬▬▬▬ WiFi Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0hbAIvBb\n• 🇩🇪 Amazon DE:  https://link.amazon/B00hzKpZM\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c42G7c9Z\n\n▬▬▬▬ Zigbee Smart Plugs ▬▬▬▬\n• 🌍 Amazon Global (US,UK,CA,Worldwide):  https://link.amazon/B0h7hNUhZ\n• 🇩🇪 Amazon DE:  https://link.amazon/B02sR2sYF\n• 🛒 AliExpress:  https://s.click.aliexpress.com/e/_c4dld4LV\n(As an Amazon Associate I earn from qualifying purchases at NO extra cost to you)\n\n\n-\n\n\n---- Chapters ---------\n\n00:00 - Introduction\n00:36 - WLED Introduction\n00:59 - WS2812B LED Strip\n01:54 - LED Strip Connections For D1 Mini Board.\n02:24 - LED Strip Connections For ESP32\n03:25 - Flashing WLED\n04:22 - Flashing Mode for some D1 Mini Board.\n04:47 - Wifi Configuration for WLED\n05:17 - WLED UI Interface\n06:12 - Adding WLED to Home Assistant\n07:31 - Control WLED Strip in Home Assistant\n09:01 - WLED Advanced LED Patterns\n10:00 - 60 LEDs Configuration for WLED\n11:12 - My Personal WLED Project\n11:53 - What's Coming Up Next?\n\n\n\nMusic Credits:-\n\nSappheiros - Miracle\n----------------------------\nSocial Media\nYouTube youtube.com/c/sappheiros\nSpotify goo.gl/hE9MDJ\nTwitter twitter.com/SappheirosMusic\nInstagram instagram.com/sappheirosmusic\nFacebook facebook.com/SappheirosMusic\nDiscord discord.gg/Pk87yN9\nhttps://soundcloud.com/sappheirosmusic/miracle\n--------------------------------------------------"
+  }
+]

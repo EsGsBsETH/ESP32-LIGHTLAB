@@ -18,6 +18,9 @@ Legend: `OPEN` unanswered · `PARTIAL` some information, not enough ·
 | K-04 | Exact components will be supplied as Amazon product listings. | Owner, 2026-12-18 |
 | K-05 | 7 reference tutorials supplied (`sources/youtube/videos.txt`) and 3 related web pages (`sources/web/`). | Owner, 2026-12-18 |
 
+| K-06 | Two installations: (1) dining room, ~5 m white strip routed out and back next to an outlet, with its own PSU, an ESP32, a capacitor and a resistor; (2) bedroom mirror with built-in PSU, existing white-only strip to be replaced by a WS28xx strip, an ESP32 and a step-down converter. All components are already owned. | Owner, 2026-12-19 |
+| K-07 | Owner's deliverable: "the correct wiring to not fry the ESP or the LED". | Owner, 2026-12-19 |
+
 Nothing else is assumed.
 
 ## 2. Open questions
@@ -26,17 +29,17 @@ Nothing else is assumed.
 
 | ID | Question | Why it matters | Status |
 |---|---|---|---|
-| A-01 | What should the installation do (ambient light, sign, pixel display, animation, music-reactive, notification)? | Drives LED type, count, refresh rate and firmware. | OPEN |
-| A-02 | Where is it installed: indoor/outdoor, wall/ceiling/free-standing, near people or children? | IP rating, enclosure, heat, safety margins. | OPEN |
+| A-01 | What should the installation do (ambient light, sign, pixel display, animation, music-reactive, notification)? | Drives LED type, count, refresh rate and firmware. | ANSWERED: two ambient lights, controlled from Home Assistant: Part 1 dining room strip, Part 2 bedroom mirror strip (owner, 2026-12-19) |
+| A-02 | Where is it installed: indoor/outdoor, wall/ceiling/free-standing, near people or children? | IP rating, enclosure, heat, safety margins. | PARTIAL: indoor; dining room (strip ~5 m, routed out and back, near a wall outlet) and bedroom mirror (owner, 2026-12-19) |
 | A-03 | Is it permanent or temporary/portable? | Connectors vs soldered joints, power source. | OPEN |
 | A-04 | Budget range, and is there a deadline? | Component choices. | OPEN |
-| A-05 | Which of the supplied tutorials (if any) is the closest to the intended result? | Which reference design to analyse first. | OPEN |
+| A-05 | Which of the supplied tutorials (if any) is the closest to the intended result? | Which reference design to analyse first. | ANSWERED: closest reference is exAWzMfmwQ8 (Chris Maher beginner guide) (owner, 2026-12-19) |
 
 ### B. LED technology
 
 | ID | Question | Why it matters | Status |
 |---|---|---|---|
-| B-01 | LED technology: addressable (e.g. WS2812B/SK6812/WS2815/APA102/SK9822), analog RGB/RGBW/single-colour strip, matrix panel (HUB75), or undecided? | Determines drive circuit, data signalling and power. | OPEN |
+| B-01 | LED technology: addressable (e.g. WS2812B/SK6812/WS2815/APA102/SK9822), analog RGB/RGBW/single-colour strip, matrix panel (HUB75), or undecided? | Determines drive circuit, data signalling and power. | PARTIAL: mirror → addressable WS28xx strip (replaces existing plain white strip); dining room strip described as 'pure white', addressable or not still unclear (owner, 2026-12-19) |
 | B-02 | Colour requirement: single colour, RGB, RGBW, tunable white? | Channel count and current per LED. | OPEN |
 | B-03 | Supply voltage of the LEDs (5 V, 12 V, 24 V)? | Current, voltage drop, level shifting. | OPEN |
 | B-04 | Individual pixel control needed? | Addressable vs PWM-dimmed strip. | OPEN |
@@ -55,11 +58,12 @@ Nothing else is assumed.
 
 | ID | Question | Why it matters | Status |
 |---|---|---|---|
-| D-01 | Power source: mains PSU, USB power, battery? | Safety scope, runtime. | OPEN |
+| D-01 | Power source: mains PSU, USB power, battery? | Safety scope, runtime. | PARTIAL: mains PSUs ('trafos'); dining room PSU owned, mirror PSU built into the mirror (owner, 2026-12-19) |
 | D-02 | Exact PSU (Amazon listing): output voltage, rated current, certifications? | Must be validated against the power budget. | OPEN |
 | D-03 | Maximum brightness required, and may firmware cap brightness/current? | Sizing PSU vs current limiting in software. | OPEN |
 | D-04 | Is the ESP32 powered from the same supply as the LEDs or via USB? | Grounding, regulator choice, back-feeding risk. | OPEN |
 | D-05 | Fusing and wire gauges already planned or owned? | Protection design. | OPEN |
+| D-06 | Must LED standby power be cut when the light is off (relay/MOSFET on the strip supply)? | Tutorials report notable standby draw for some strips (`sources/youtube/F33oj_lJlhQ/notes.md`). | OPEN |
 
 ### E. Controller (ESP32)
 
@@ -76,11 +80,12 @@ text answers E-01 to E-03.
 
 | ID | Question | Why it matters | Status |
 |---|---|---|---|
-| F-01 | How is it controlled: standalone, Wi-Fi web UI, app, Home Assistant, buttons, sensors, music input? | Firmware architecture, extra GPIO. | OPEN |
-| F-02 | Is existing firmware (e.g. WLED) acceptable, or custom firmware required? | Large difference in firmware scope. | OPEN |
+| F-01 | How is it controlled: standalone, Wi-Fi web UI, app, Home Assistant, buttons, sensors, music input? | Firmware architecture, extra GPIO. | ANSWERED: Home Assistant (already running) via WLED (owner, 2026-12-19) |
+| F-02 | Is existing firmware (e.g. WLED) acceptable, or custom firmware required? | Large difference in firmware scope. | ANSWERED: WLED firmware (owner, 2026-12-19) |
 | F-03 | Any sensors or inputs (microphone, PIR, light sensor, buttons, rotary encoder)? | GPIO plan, ADC constraints. | OPEN |
 | F-04 | Behaviour on power-up and Wi-Fi loss? | Defaults, safe states. | OPEN |
-| F-05 | Should it integrate with Home Assistant (e.g. schedules, automations)? Is a Home Assistant server already running? | Owner supplied HA/WLED references (`sources/web/`); WLED integrates natively. | OPEN |
+| F-05 | Should it integrate with Home Assistant (e.g. schedules, automations)? Is a Home Assistant server already running? | Owner supplied HA/WLED references (`sources/web/`); WLED integrates natively. | ANSWERED: yes, Home Assistant already in place (owner, 2026-12-19) |
+| F-06 | Is a ready-made WLED controller (integrated regulator, level shifting, relay, fusing) acceptable instead of building around the owned ESP32 DevKit? | Shown as the simpler route in `sources/youtube/6AtTGjd1bj4/notes.md`; changes the scope of electrical design. | ANSWERED: owner's own ESP32 flashed with WLED (one per light) (owner, 2026-12-19) |
 
 ### G. Tools and environment
 
@@ -107,7 +112,14 @@ text answers E-01 to E-03.
 
 ## 4. Next inputs that unblock the most work
 
-1. The YouTube tutorial URLs (A-05, informs B and C).
+**Requested from the owner on 2026-12-19:** photos of both PSU labels (output V, A/W,
+constant voltage vs constant current), both strips' printed markings, the existing
+mirror strip, the ESP32 board, the step-down converter, capacitor and resistor
+markings, and whether the dining-room strip is addressable.
+
+Earlier list:
+
+1. Which tutorial is closest to the intended result (A-05). All 7 are reviewed in `sources/youtube/SYNTHESIS.md`. They all use WLED with addressable strips.
 2. Photo of the ESP32 board (E-01..E-03).
 3. Intended purpose, size and location (A-01, A-02, C-01).
 4. Amazon listings for LEDs and PSU once chosen (B-05, D-02).

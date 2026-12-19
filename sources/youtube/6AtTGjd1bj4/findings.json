@@ -1,0 +1,1098 @@
+[
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 10.559,
+    "context": "mit 5 Volt gelaufen ist auch die"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 21.8,
+    "context": "können LED Projekte mit 12 Volt und mit"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 24.279,
+    "context": "24 Volt umsetzen das hat viele viele"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 68.96,
+    "context": "ich einfach mit 5 Volt betreiben das"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 137.4,
+    "context": "funktioniert auch mit 5 Volt ja das hab"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 162.68,
+    "context": "irgendwann kommen halt keine 5 Volt mehr"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 233.0,
+    "context": "mit 12 Volt betreiben oder auch mit 24"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 253.48,
+    "context": "nicht mit 12 Volt ja wenn ich da 12 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 253.48,
+    "context": "nicht mit 12 Volt ja wenn ich da 12 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 261.759,
+    "context": "12/ 24 Volt ich brauche die 5 Volt für"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 261.759,
+    "context": "12/ 24 Volt ich brauche die 5 Volt für"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 296.36,
+    "context": "eine Version mit 12 Volt und einmal eben"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 299.72,
+    "context": "eine Version mit 24 Volt das sind auch"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 349.4,
+    "context": "24 Volt Projekt umzusetzen das ist die"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 360.84,
+    "context": "da können ihr mal im wled Projekt auf"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 385.4,
+    "context": "das ist jetzt wichtig mit 5 bis 24 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "16 Ampere",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 388.8,
+    "context": "betreiben und der kann 16 Ampere ne also"
+  },
+  {
+    "kind": "claim",
+    "text": "16 Ampere",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 391.639,
+    "context": "ein fix und fertiges Ding und 16 Ampere"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 393.8,
+    "context": "ist viel wenn ich 24 oder 12 Volt nehme"
+  },
+  {
+    "kind": "claim",
+    "text": "16 Ampere",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 396.639,
+    "context": "da komme ich mit 16 Ampere schon sehr"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 414.919,
+    "context": "automatisch die 12 bis vi 5 bis 24 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 448.319,
+    "context": "was ich zwischen 12 und 24 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 457.0,
+    "context": "machen und wir beginnen mal mit 12 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "16 Ampere",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 677.88,
+    "context": "Controller der bis zu 16 Ampere packt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 722.959,
+    "context": "jetzt hier in dem Fall + 12 Volt ich"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 793.48,
+    "context": "stell es erstmal um auf 24 Volt also man"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 860.279,
+    "context": "im Prinzip in 12 Volt oder ein 24"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 929.04,
+    "context": "achten müsst wenn ihr mit 12 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 932.6,
+    "context": "findet das 12 Volt Ausgangsspannung"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 967.399,
+    "context": "so raus da habe ich meine 12 Volt ich"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 997.8,
+    "context": "5 oder 3,3 Volt ne"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1011.16,
+    "context": "Macht aus 12 und 24 Volt macht der eben"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1014.959,
+    "context": "5 Volt jetzt wundert euch bitte nicht"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1088.6,
+    "context": "Fall 12 Volt in eine schmackhafte 5 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1088.6,
+    "context": "Fall 12 Volt in eine schmackhafte 5 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1146.28,
+    "context": "allem wenn man mit 12 24 Volt arbeitet"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1153.44,
+    "context": "mit 5 Volt benutzen schadet auf jeden"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1163.6,
+    "context": "ich benutze es bei meinen 5 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1169.799,
+    "context": "liegen dass einfach die 3,3 Volt auf"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1186.32,
+    "context": "12 Volt Variante genau so ich schieb das"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1226.799,
+    "context": "Ausgang 5 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1234.24,
+    "context": "12 Volt vom Netzteil hier auf den"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1238.679,
+    "context": "daraus später 5 Volt machen ne also"
+  },
+  {
+    "kind": "component",
+    "text": "Level Shifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1248.4,
+    "context": "Fall von unserem Level Shifter legen wir"
+  },
+  {
+    "kind": "component",
+    "text": "levelshifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1294.08,
+    "context": "Netzteil + 12 Volt rein in levelshifter"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1294.08,
+    "context": "Netzteil + 12 Volt rein in levelshifter"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1297.2,
+    "context": "auf den 12 24 Volt Anschluss und einmal"
+  },
+  {
+    "kind": "component",
+    "text": "levelshifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1310.52,
+    "context": "levelshifter ich hoffe das kann man so"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1341.279,
+    "context": "wir ja mal VCC da kommt die 5 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1370.279,
+    "context": "nemen die auch immer 3,3 Volt Anschlüsse"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1384.919,
+    "context": "muss ja zuerst mit 5 Volt versorgt"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1386.72,
+    "context": "werden wo kriegen wir die 5 Volt her"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1392.52,
+    "context": "gehen wir hin gehen wir den 5 Volt da"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1403.279,
+    "context": "Mikrocontroller auf 5 Volt geht dann"
+  },
+  {
+    "kind": "component",
+    "text": "Level Shifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1441.96,
+    "context": "unser Level Shifter ja jetzt haben wir"
+  },
+  {
+    "kind": "component",
+    "text": "levelshifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1445.6,
+    "context": "levelshifter und wie gesagt das ist"
+  },
+  {
+    "kind": "component",
+    "text": "Level Shifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1447.6,
+    "context": "jetzt ein vierfach Level Shifter also"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1497.84,
+    "context": "also wenn hier 3,3 Volt anschließ und"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1500.36,
+    "context": "ich möchte 5 Volt raus machen muss ich"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1502.08,
+    "context": "oben 5 Volt anschließen und der grün ist"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1506.919,
+    "context": "von 3,3 Volt vom Myc raus oder hier rein"
+  },
+  {
+    "kind": "component",
+    "text": "Level Shifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1511.039,
+    "context": "in den Level Shifter und kommt oben dann"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1513.679,
+    "context": "wieder mit 5 Volt wir durch diese 5 vol"
+  },
+  {
+    "kind": "component",
+    "text": "Level Shifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1539.6,
+    "context": "meinem Level Shifter die zwei"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1571.159,
+    "context": "unserem Fall die 3,3 Volt und jetzt wird"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1576.12,
+    "context": "micontroller brauchen wo 3,3 Volt dran"
+  },
+  {
+    "kind": "component",
+    "text": "Level Shifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1579.559,
+    "context": "steht ne weil der Level Shifter der"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1581.44,
+    "context": "braucht jetzt diese 3,3 Volt weil die"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1592.12,
+    "context": "mit den 3,3 Volt auf eine Klemme und"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1598.44,
+    "context": "für 3,3 Volt was in dem Fall hier der"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1601.44,
+    "context": "3,3 Volt vom Mikrokontroller ist ne der"
+  },
+  {
+    "kind": "component",
+    "text": "levelshifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1612.799,
+    "context": "unserem levelshifter das"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1636.6,
+    "context": "3,3 Volt auf 5 Volt hochgeschiftet und"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1636.6,
+    "context": "3,3 Volt auf 5 Volt hochgeschiftet und"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1655.32,
+    "context": "rumliegen wir wollen ja unser 3,3 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1658.559,
+    "context": "Signal auf 5 Volt hochschiften also muss"
+  },
+  {
+    "kind": "component",
+    "text": "levelshifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1661.72,
+    "context": "an den High hier ne vom levelshifter"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1670.919,
+    "context": "natürlich mit 5 Volt verbinden und wo"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1681.08,
+    "context": "auf VCC da wo 5 Volt anliegen sollen das"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1685.44,
+    "context": "liegt 5 Volt an die brauchen wir Klemmen"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1696.679,
+    "context": "die Daten mit 5 Volt Spannung rausgehen"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1720.36,
+    "context": "der 5 Volt Geschichte von unserem"
+  },
+  {
+    "kind": "component",
+    "text": "levelshifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1723.12,
+    "context": "levelshifter das ha ich jetzt"
+  },
+  {
+    "kind": "component",
+    "text": "levelshifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 1736.44,
+    "context": "levelshifter R"
+  },
+  {
+    "kind": "claim",
+    "text": "3,3 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1746.919,
+    "context": "niedrigen spannungsseite 3,3 Volt rein"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1750.24,
+    "context": "und oben mit 5 Volt wieder raus auf den"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1758.84,
+    "context": "12 Volt betrieben der braucht einmal +"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1761.279,
+    "context": "12 Volt und ein ground ground haben wir"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1768.84,
+    "context": "braucht 12 Volt 12 Volt haben wir direkt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1768.84,
+    "context": "braucht 12 Volt 12 Volt haben wir direkt"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1832.84,
+    "context": "falsch gemacht wir haben den 24 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1837.799,
+    "context": "mit 12 Volt vom netzbal teilbetrieben"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1847.36,
+    "context": "unser 12 Volt Streifen der weiße und"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1861.399,
+    "context": "schnappen uns die wled App"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1903.559,
+    "context": "das Teil jetzt einfach mal auf 24 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1912.36,
+    "context": "Netzteil wieder aus steck den 12 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1918.72,
+    "context": "richtigen den 24 Volt Streifen auch für"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1921.519,
+    "context": "24 Volt ich steck den wieder dran dann"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1937.799,
+    "context": "das dann aktiviere mit 24 Volt zack seh"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1948.12,
+    "context": "Teilchen hier jetzt aus 24 Volt eben"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1950.76,
+    "context": "diese 5 Volt macht für unseren myze und"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1958.559,
+    "context": "dccwandler kann aus 12 und 24 Volt 5"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1963.279,
+    "context": "aus 12 Volt und nur aus 24 vol 5 machen"
+  },
+  {
+    "kind": "claim",
+    "text": "5V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 2010.519,
+    "context": "kein 10 vol Elco wie bei euren 5V"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 2026.72,
+    "context": "alles über 5 Volt also 12 Volt 24 vol"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 2026.72,
+    "context": "alles über 5 Volt also 12 Volt 24 vol"
+  },
+  {
+    "kind": "claim",
+    "text": "50 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 2029.519,
+    "context": "nimmt ein 50 Volt Elco ihr könnt auch"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 2037.76,
+    "context": "zu wled müsst nur darauf achten dass das"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 2040.48,
+    "context": "Rally dann halt auch 12 oder 24 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 2069.28,
+    "context": "kommt mit 12 oder 24 Volt ein"
+  },
+  {
+    "kind": "claim",
+    "text": "24 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 2075.04,
+    "context": "oder 24 Volt eben wieder eure 5 vol"
+  },
+  {
+    "kind": "component",
+    "text": "levelshifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": 2077.24,
+    "context": "macht und ein levelshifter im besten"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "component",
+    "text": "Level-Shifter",
+    "meaning": "level shifter",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "component",
+    "text": "Wago",
+    "meaning": "connector",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "5 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "12 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "24 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "12 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "24 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "12 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "24 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "5 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "12V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "24V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "12V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "24V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "12 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "24 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "12 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "24 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "12 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "24 V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "12V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  },
+  {
+    "kind": "claim",
+    "text": "24V",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V"
+  }
+]

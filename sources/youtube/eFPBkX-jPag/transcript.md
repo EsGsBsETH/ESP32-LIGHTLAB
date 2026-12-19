@@ -1,0 +1,300 @@
+# Transcript — How To Control LED Strip In Home Assistant Using WLED 🔥 | WS2812B LED | ESP32 & D1 Mini
+
+Source: https://www.youtube.com/watch?v=eFPBkX-jPag · Captions: auto en-orig
+
+- [00:00:01](https://www.youtube.com/watch?v=eFPBkX-jPag&t=1s) hey folks and welcome back and in
+- [00:00:01](https://www.youtube.com/watch?v=eFPBkX-jPag&t=1s) today's video we'll be looking at how
+- [00:00:03](https://www.youtube.com/watch?v=eFPBkX-jPag&t=3s) actually we can control this LED strip
+- [00:00:06](https://www.youtube.com/watch?v=eFPBkX-jPag&t=6s) using home assistant with something
+- [00:00:07](https://www.youtube.com/watch?v=eFPBkX-jPag&t=7s) called as W LED so for this we'll be
+- [00:00:10](https://www.youtube.com/watch?v=eFPBkX-jPag&t=10s) using this chip called as D1 mini but
+- [00:00:13](https://www.youtube.com/watch?v=eFPBkX-jPag&t=13s) you can also use an esp32 this setup is
+- [00:00:16](https://www.youtube.com/watch?v=eFPBkX-jPag&t=16s) the same for both these chips finally we
+- [00:00:18](https://www.youtube.com/watch?v=eFPBkX-jPag&t=18s) will look into this project that I was
+- [00:00:20](https://www.youtube.com/watch?v=eFPBkX-jPag&t=20s) working on in which I used wled to
+- [00:00:22](https://www.youtube.com/watch?v=eFPBkX-jPag&t=22s) control an LED strip and let's see how
+- [00:00:25](https://www.youtube.com/watch?v=eFPBkX-jPag&t=25s) it looks like so with this let's get
+- [00:00:28](https://www.youtube.com/watch?v=eFPBkX-jPag&t=28s) started
+- [00:00:35](https://www.youtube.com/watch?v=eFPBkX-jPag&t=35s) [Music]
+- [00:00:35](https://www.youtube.com/watch?v=eFPBkX-jPag&t=35s) so today we'll be looking into this W
+- [00:00:37](https://www.youtube.com/watch?v=eFPBkX-jPag&t=37s) LED project with which we can control
+- [00:00:39](https://www.youtube.com/watch?v=eFPBkX-jPag&t=39s) our LEDs now it supports this individual
+- [00:00:42](https://www.youtube.com/watch?v=eFPBkX-jPag&t=42s) addressable LEDs which of this
+- [00:00:44](https://www.youtube.com/watch?v=eFPBkX-jPag&t=44s) particular type so ws
+- [00:00:47](https://www.youtube.com/watch?v=eFPBkX-jPag&t=47s) 2812b
+- [00:00:49](https://www.youtube.com/watch?v=eFPBkX-jPag&t=49s) ws2811 and SK 6812 LEDs so these are
+- [00:00:53](https://www.youtube.com/watch?v=eFPBkX-jPag&t=53s) individual addressable LEDs that this
+- [00:00:56](https://www.youtube.com/watch?v=eFPBkX-jPag&t=56s) particular project supports so here I
+- [00:00:58](https://www.youtube.com/watch?v=eFPBkX-jPag&t=58s) have this particular strip which has
+- [00:01:00](https://www.youtube.com/watch?v=eFPBkX-jPag&t=60s) this
+- [00:01:01](https://www.youtube.com/watch?v=eFPBkX-jPag&t=61s) 2812b LEDs here and these are
+- [00:01:04](https://www.youtube.com/watch?v=eFPBkX-jPag&t=64s) individually addressable so that's the
+- [00:01:06](https://www.youtube.com/watch?v=eFPBkX-jPag&t=66s) reason you can see here you can cut out
+- [00:01:08](https://www.youtube.com/watch?v=eFPBkX-jPag&t=68s) these LEDs at this particular location
+- [00:01:10](https://www.youtube.com/watch?v=eFPBkX-jPag&t=70s) here now this is a 1 m 30 LED strip that
+- [00:01:14](https://www.youtube.com/watch?v=eFPBkX-jPag&t=74s) we have here so now how you need to
+- [00:01:17](https://www.youtube.com/watch?v=eFPBkX-jPag&t=77s) actually connect this is that you will
+- [00:01:20](https://www.youtube.com/watch?v=eFPBkX-jPag&t=80s) have to actually connect this from this
+- [00:01:22](https://www.youtube.com/watch?v=eFPBkX-jPag&t=82s) direction so if you see here there's
+- [00:01:25](https://www.youtube.com/watch?v=eFPBkX-jPag&t=85s) this small Arrow telling you the
+- [00:01:26](https://www.youtube.com/watch?v=eFPBkX-jPag&t=86s) direction of the signal and this is the
+- [00:01:29](https://www.youtube.com/watch?v=eFPBkX-jPag&t=89s) side that we will connected to a D1 mini
+- [00:01:32](https://www.youtube.com/watch?v=eFPBkX-jPag&t=92s) so we will be using the D1 mini which is
+- [00:01:35](https://www.youtube.com/watch?v=eFPBkX-jPag&t=95s) a modified version of the
+- [00:01:37](https://www.youtube.com/watch?v=eFPBkX-jPag&t=97s) esp8266 it only supports Wi-Fi it does
+- [00:01:40](https://www.youtube.com/watch?v=eFPBkX-jPag&t=100s) not have any Bluetooth the esp32 one
+- [00:01:43](https://www.youtube.com/watch?v=eFPBkX-jPag&t=103s) supports Bluetooth as well as Wi-Fi so
+- [00:01:45](https://www.youtube.com/watch?v=eFPBkX-jPag&t=105s) this one supports only Wi-Fi and that's
+- [00:01:47](https://www.youtube.com/watch?v=eFPBkX-jPag&t=107s) more than enough for our case right now
+- [00:01:49](https://www.youtube.com/watch?v=eFPBkX-jPag&t=109s) so let's look at how we have to do these
+- [00:01:51](https://www.youtube.com/watch?v=eFPBkX-jPag&t=111s) particular connections now so let's go
+- [00:01:54](https://www.youtube.com/watch?v=eFPBkX-jPag&t=114s) to this diagram here so this is the D1
+- [00:01:56](https://www.youtube.com/watch?v=eFPBkX-jPag&t=116s) mini that I have and I'm going to
+- [00:01:58](https://www.youtube.com/watch?v=eFPBkX-jPag&t=118s) connect the 5V from from here I'm going
+- [00:02:00](https://www.youtube.com/watch?v=eFPBkX-jPag&t=120s) to connect it to the 5V here the ground
+- [00:02:03](https://www.youtube.com/watch?v=eFPBkX-jPag&t=123s) will be connected to the ground pin here
+- [00:02:05](https://www.youtube.com/watch?v=eFPBkX-jPag&t=125s) and the D4 pin will be connected to the
+- [00:02:08](https://www.youtube.com/watch?v=eFPBkX-jPag&t=128s) D in so this is the D in here and this
+- [00:02:11](https://www.youtube.com/watch?v=eFPBkX-jPag&t=131s) is the D out so that's why I'm
+- [00:02:12](https://www.youtube.com/watch?v=eFPBkX-jPag&t=132s) connecting to the D in from this
+- [00:02:15](https://www.youtube.com/watch?v=eFPBkX-jPag&t=135s) particular LED okay now this is the
+- [00:02:17](https://www.youtube.com/watch?v=eFPBkX-jPag&t=137s) configuration that we have for D1 mini
+- [00:02:20](https://www.youtube.com/watch?v=eFPBkX-jPag&t=140s) now if you have an esp32 then this is
+- [00:02:23](https://www.youtube.com/watch?v=eFPBkX-jPag&t=143s) the configuration that you'll have to do
+- [00:02:25](https://www.youtube.com/watch?v=eFPBkX-jPag&t=145s) so this is an esp32 Dev board that I
+- [00:02:28](https://www.youtube.com/watch?v=eFPBkX-jPag&t=148s) have now in this I'm connecting the 5V
+- [00:02:31](https://www.youtube.com/watch?v=eFPBkX-jPag&t=151s) input to the VN because I'm powering
+- [00:02:34](https://www.youtube.com/watch?v=eFPBkX-jPag&t=154s) this using the micro USB port for the
+- [00:02:37](https://www.youtube.com/watch?v=eFPBkX-jPag&t=157s) es32 board here so this is the dev board
+- [00:02:40](https://www.youtube.com/watch?v=eFPBkX-jPag&t=160s) that I have that that is a esp32 board
+- [00:02:43](https://www.youtube.com/watch?v=eFPBkX-jPag&t=163s) I'm providing links to these particular
+- [00:02:45](https://www.youtube.com/watch?v=eFPBkX-jPag&t=165s) boards into the description below so
+- [00:02:47](https://www.youtube.com/watch?v=eFPBkX-jPag&t=167s) both es32 as well as the D1 mini will be
+- [00:02:50](https://www.youtube.com/watch?v=eFPBkX-jPag&t=170s) provided into the description below as
+- [00:02:53](https://www.youtube.com/watch?v=eFPBkX-jPag&t=173s) well as the ground is now connected to
+- [00:02:55](https://www.youtube.com/watch?v=eFPBkX-jPag&t=175s) the ground pin and the signal pin that
+- [00:02:58](https://www.youtube.com/watch?v=eFPBkX-jPag&t=178s) is a DN pin is connected to the rx2 pin
+- [00:03:02](https://www.youtube.com/watch?v=eFPBkX-jPag&t=182s) so this is the pin that you will have to
+- [00:03:03](https://www.youtube.com/watch?v=eFPBkX-jPag&t=183s) connect in order for this thing to work
+- [00:03:06](https://www.youtube.com/watch?v=eFPBkX-jPag&t=186s) now this entire diagram for both this D1
+- [00:03:09](https://www.youtube.com/watch?v=eFPBkX-jPag&t=189s) mini as well as the esp32 I will provide
+- [00:03:12](https://www.youtube.com/watch?v=eFPBkX-jPag&t=192s) it into the article that I will link
+- [00:03:14](https://www.youtube.com/watch?v=eFPBkX-jPag&t=194s) into the description below now with this
+- [00:03:16](https://www.youtube.com/watch?v=eFPBkX-jPag&t=196s) what we are going to do is we are going
+- [00:03:18](https://www.youtube.com/watch?v=eFPBkX-jPag&t=198s) to now Flash The W LED onto our D1 mini
+- [00:03:22](https://www.youtube.com/watch?v=eFPBkX-jPag&t=202s) so let's go to this particular link so
+- [00:03:25](https://www.youtube.com/watch?v=eFPBkX-jPag&t=205s) this link that is installed. wed. me I
+- [00:03:27](https://www.youtube.com/watch?v=eFPBkX-jPag&t=207s) will provide it also into the article
+- [00:03:30](https://www.youtube.com/watch?v=eFPBkX-jPag&t=210s) once you connect your D1 mini chip to
+- [00:03:34](https://www.youtube.com/watch?v=eFPBkX-jPag&t=214s) your computer what you need to do is
+- [00:03:36](https://www.youtube.com/watch?v=eFPBkX-jPag&t=216s) click on this install button and then
+- [00:03:38](https://www.youtube.com/watch?v=eFPBkX-jPag&t=218s) after select this particular USB serial
+- [00:03:42](https://www.youtube.com/watch?v=eFPBkX-jPag&t=222s) Port which is actually right now
+- [00:03:43](https://www.youtube.com/watch?v=eFPBkX-jPag&t=223s) connected to my D1 mini and then
+- [00:03:46](https://www.youtube.com/watch?v=eFPBkX-jPag&t=226s) afterwards it's going to ask you whether
+- [00:03:47](https://www.youtube.com/watch?v=eFPBkX-jPag&t=227s) you want to install W so I'm going to
+- [00:03:49](https://www.youtube.com/watch?v=eFPBkX-jPag&t=229s) say install wed and this will now tell
+- [00:03:52](https://www.youtube.com/watch?v=eFPBkX-jPag&t=232s) you the version and I'm going to click
+- [00:03:54](https://www.youtube.com/watch?v=eFPBkX-jPag&t=234s) on install now in this case if after
+- [00:03:58](https://www.youtube.com/watch?v=eFPBkX-jPag&t=238s) this preparing install ation if it does
+- [00:04:00](https://www.youtube.com/watch?v=eFPBkX-jPag&t=240s) not move into this erasing mode that
+- [00:04:03](https://www.youtube.com/watch?v=eFPBkX-jPag&t=243s) means your D1 mini is not into this
+- [00:04:05](https://www.youtube.com/watch?v=eFPBkX-jPag&t=245s) particular flashing mode now I have
+- [00:04:07](https://www.youtube.com/watch?v=eFPBkX-jPag&t=247s) found certain D1 minis for which you
+- [00:04:10](https://www.youtube.com/watch?v=eFPBkX-jPag&t=250s) will have to actually connect the D3 pin
+- [00:04:13](https://www.youtube.com/watch?v=eFPBkX-jPag&t=253s) to the ground pin so that you can enable
+- [00:04:15](https://www.youtube.com/watch?v=eFPBkX-jPag&t=255s) the flashing mode in my case I didn't
+- [00:04:17](https://www.youtube.com/watch?v=eFPBkX-jPag&t=257s) have to do this for this particular chip
+- [00:04:19](https://www.youtube.com/watch?v=eFPBkX-jPag&t=259s) but I found out that there were certain
+- [00:04:21](https://www.youtube.com/watch?v=eFPBkX-jPag&t=261s) D1 mini chips for which I had to connect
+- [00:04:24](https://www.youtube.com/watch?v=eFPBkX-jPag&t=264s) the D3 pin to the ground pin and then
+- [00:04:27](https://www.youtube.com/watch?v=eFPBkX-jPag&t=267s) connect the chip to my computer using
+- [00:04:30](https://www.youtube.com/watch?v=eFPBkX-jPag&t=270s) the USB port so if that is the case in
+- [00:04:32](https://www.youtube.com/watch?v=eFPBkX-jPag&t=272s) your case you will have to do this so
+- [00:04:35](https://www.youtube.com/watch?v=eFPBkX-jPag&t=275s) let's wait for this thing to actually
+- [00:04:36](https://www.youtube.com/watch?v=eFPBkX-jPag&t=276s) start installing so as soon as the
+- [00:04:39](https://www.youtube.com/watch?v=eFPBkX-jPag&t=279s) installation completed this light came
+- [00:04:42](https://www.youtube.com/watch?v=eFPBkX-jPag&t=282s) on right now so now I'm going to click
+- [00:04:44](https://www.youtube.com/watch?v=eFPBkX-jPag&t=284s) on next and I'm going to provide this
+- [00:04:46](https://www.youtube.com/watch?v=eFPBkX-jPag&t=286s) particular Wi-Fi configuration so you
+- [00:04:48](https://www.youtube.com/watch?v=eFPBkX-jPag&t=288s) need to select your WiFi SS ID and
+- [00:04:52](https://www.youtube.com/watch?v=eFPBkX-jPag&t=292s) provide the password here so and then
+- [00:04:55](https://www.youtube.com/watch?v=eFPBkX-jPag&t=295s) click on connect and now this will
+- [00:04:57](https://www.youtube.com/watch?v=eFPBkX-jPag&t=297s) actually configure your Wi-Fi cont
+- [00:04:59](https://www.youtube.com/watch?v=eFPBkX-jPag&t=299s) configurations for this device and then
+- [00:05:01](https://www.youtube.com/watch?v=eFPBkX-jPag&t=301s) you get this options of visiting the
+- [00:05:03](https://www.youtube.com/watch?v=eFPBkX-jPag&t=303s) device that you can visit this
+- [00:05:05](https://www.youtube.com/watch?v=eFPBkX-jPag&t=305s) particular device using the UI as well
+- [00:05:07](https://www.youtube.com/watch?v=eFPBkX-jPag&t=307s) as you can add it to the home assistant
+- [00:05:09](https://www.youtube.com/watch?v=eFPBkX-jPag&t=309s) so first thing what we're going to do is
+- [00:05:11](https://www.youtube.com/watch?v=eFPBkX-jPag&t=311s) we're just going to visit this
+- [00:05:12](https://www.youtube.com/watch?v=eFPBkX-jPag&t=312s) particular device and see actually what
+- [00:05:15](https://www.youtube.com/watch?v=eFPBkX-jPag&t=315s) it looks like so this is the UI that you
+- [00:05:17](https://www.youtube.com/watch?v=eFPBkX-jPag&t=317s) get after visiting that particular IP
+- [00:05:20](https://www.youtube.com/watch?v=eFPBkX-jPag&t=320s) address for this particular D1 minu here
+- [00:05:22](https://www.youtube.com/watch?v=eFPBkX-jPag&t=322s) I can actually turn off the LED as well
+- [00:05:25](https://www.youtube.com/watch?v=eFPBkX-jPag&t=325s) as turn it on and then afterwards I can
+- [00:05:27](https://www.youtube.com/watch?v=eFPBkX-jPag&t=327s) also change a lot of modes here so I can
+- [00:05:30](https://www.youtube.com/watch?v=eFPBkX-jPag&t=330s) change this to this Android mode I like
+- [00:05:32](https://www.youtube.com/watch?v=eFPBkX-jPag&t=332s) this particular mode because of its
+- [00:05:34](https://www.youtube.com/watch?v=eFPBkX-jPag&t=334s) continuous LED flow you can change the
+- [00:05:37](https://www.youtube.com/watch?v=eFPBkX-jPag&t=337s) colors also and if you see the changing
+- [00:05:39](https://www.youtube.com/watch?v=eFPBkX-jPag&t=339s) of the colors is so instantaneous it's
+- [00:05:41](https://www.youtube.com/watch?v=eFPBkX-jPag&t=341s) like within a millisecond let me show
+- [00:05:45](https://www.youtube.com/watch?v=eFPBkX-jPag&t=345s) this using the solid mode here I change
+- [00:05:47](https://www.youtube.com/watch?v=eFPBkX-jPag&t=347s) it to green and it's green already it's
+- [00:05:50](https://www.youtube.com/watch?v=eFPBkX-jPag&t=350s) blue it's red it's purple or pink here
+- [00:05:54](https://www.youtube.com/watch?v=eFPBkX-jPag&t=354s) so this is the thing that I like about
+- [00:05:56](https://www.youtube.com/watch?v=eFPBkX-jPag&t=356s) this this is so instantaneous it just
+- [00:05:58](https://www.youtube.com/watch?v=eFPBkX-jPag&t=358s) updates really fast so I like this
+- [00:06:00](https://www.youtube.com/watch?v=eFPBkX-jPag&t=360s) particular Android mode so this is the
+- [00:06:02](https://www.youtube.com/watch?v=eFPBkX-jPag&t=362s) mode that is there let's go back to the
+- [00:06:04](https://www.youtube.com/watch?v=eFPBkX-jPag&t=364s) solid mode and then what we are going to
+- [00:06:06](https://www.youtube.com/watch?v=eFPBkX-jPag&t=366s) do is we are going to go to now this
+- [00:06:09](https://www.youtube.com/watch?v=eFPBkX-jPag&t=369s) place here and then we're going to click
+- [00:06:11](https://www.youtube.com/watch?v=eFPBkX-jPag&t=371s) on add to home assistant so now when I
+- [00:06:13](https://www.youtube.com/watch?v=eFPBkX-jPag&t=373s) click on this it will actually ask me
+- [00:06:15](https://www.youtube.com/watch?v=eFPBkX-jPag&t=375s) the Home assistant link that I have so
+- [00:06:17](https://www.youtube.com/watch?v=eFPBkX-jPag&t=377s) I'm going to provide it my home
+- [00:06:18](https://www.youtube.com/watch?v=eFPBkX-jPag&t=378s) assistant URL here you can change this
+- [00:06:20](https://www.youtube.com/watch?v=eFPBkX-jPag&t=380s) by clicking the edit button and then I'm
+- [00:06:23](https://www.youtube.com/watch?v=eFPBkX-jPag&t=383s) going to click on open so when I'm going
+- [00:06:25](https://www.youtube.com/watch?v=eFPBkX-jPag&t=385s) to click on open I have to provide the
+- [00:06:26](https://www.youtube.com/watch?v=eFPBkX-jPag&t=386s) username and password and now this will
+- [00:06:29](https://www.youtube.com/watch?v=eFPBkX-jPag&t=389s) actually automatically bring me to the
+- [00:06:31](https://www.youtube.com/watch?v=eFPBkX-jPag&t=391s) configuration for the W LED now if you
+- [00:06:34](https://www.youtube.com/watch?v=eFPBkX-jPag&t=394s) have not found this particular option
+- [00:06:37](https://www.youtube.com/watch?v=eFPBkX-jPag&t=397s) what you could do is always go to add
+- [00:06:39](https://www.youtube.com/watch?v=eFPBkX-jPag&t=399s) Integrations here in home assistant and
+- [00:06:42](https://www.youtube.com/watch?v=eFPBkX-jPag&t=402s) search for wed now right now it has
+- [00:06:45](https://www.youtube.com/watch?v=eFPBkX-jPag&t=405s) found out that there is it has
+- [00:06:47](https://www.youtube.com/watch?v=eFPBkX-jPag&t=407s) discovered W LEDs here so that's what it
+- [00:06:49](https://www.youtube.com/watch?v=eFPBkX-jPag&t=409s) has discovered you can set it up from
+- [00:06:52](https://www.youtube.com/watch?v=eFPBkX-jPag&t=412s) this direction also but let's go back
+- [00:06:54](https://www.youtube.com/watch?v=eFPBkX-jPag&t=414s) here and then if you see it says do you
+- [00:06:57](https://www.youtube.com/watch?v=eFPBkX-jPag&t=417s) want to set up your W LED I'm going to
+- [00:06:59](https://www.youtube.com/watch?v=eFPBkX-jPag&t=419s) say okay okay and now it's going to ask
+- [00:07:01](https://www.youtube.com/watch?v=eFPBkX-jPag&t=421s) you for this particular IP address so in
+- [00:07:04](https://www.youtube.com/watch?v=eFPBkX-jPag&t=424s) case if it has not autod detected this
+- [00:07:06](https://www.youtube.com/watch?v=eFPBkX-jPag&t=426s) particular screen will pop up asking you
+- [00:07:08](https://www.youtube.com/watch?v=eFPBkX-jPag&t=428s) the IP address of this particular D1
+- [00:07:11](https://www.youtube.com/watch?v=eFPBkX-jPag&t=431s) mini so as we know that we can access
+- [00:07:13](https://www.youtube.com/watch?v=eFPBkX-jPag&t=433s) wed using this IP address I'm going to
+- [00:07:16](https://www.youtube.com/watch?v=eFPBkX-jPag&t=436s) specify this IP address here it's only
+- [00:07:18](https://www.youtube.com/watch?v=eFPBkX-jPag&t=438s) the IP address that I need to specify
+- [00:07:21](https://www.youtube.com/watch?v=eFPBkX-jPag&t=441s) here and I'm going to click on submit so
+- [00:07:23](https://www.youtube.com/watch?v=eFPBkX-jPag&t=443s) now this has actually configured your W
+- [00:07:26](https://www.youtube.com/watch?v=eFPBkX-jPag&t=446s) LED strip using the D1 mini into home
+- [00:07:29](https://www.youtube.com/watch?v=eFPBkX-jPag&t=449s) assistant perfect so now what we're
+- [00:07:32](https://www.youtube.com/watch?v=eFPBkX-jPag&t=452s) going to do is we are going to actually
+- [00:07:34](https://www.youtube.com/watch?v=eFPBkX-jPag&t=454s) go to w LED here and as you can see you
+- [00:07:37](https://www.youtube.com/watch?v=eFPBkX-jPag&t=457s) find this particular one device with 24
+- [00:07:40](https://www.youtube.com/watch?v=eFPBkX-jPag&t=460s) entities yeah there are quite some
+- [00:07:42](https://www.youtube.com/watch?v=eFPBkX-jPag&t=462s) entities involved here let me go to the
+- [00:07:44](https://www.youtube.com/watch?v=eFPBkX-jPag&t=464s) device here and let me turn off this so
+- [00:07:47](https://www.youtube.com/watch?v=eFPBkX-jPag&t=467s) when I turn this thing off you can see
+- [00:07:49](https://www.youtube.com/watch?v=eFPBkX-jPag&t=469s) that the light is now turned off you can
+- [00:07:51](https://www.youtube.com/watch?v=eFPBkX-jPag&t=471s) turn this back on here now that's how
+- [00:07:54](https://www.youtube.com/watch?v=eFPBkX-jPag&t=474s) you are able to actually control W LED
+- [00:07:57](https://www.youtube.com/watch?v=eFPBkX-jPag&t=477s) strip now let's actually go and look at
+- [00:08:00](https://www.youtube.com/watch?v=eFPBkX-jPag&t=480s) our entity so I'm going to click here
+- [00:08:02](https://www.youtube.com/watch?v=eFPBkX-jPag&t=482s) and then I'm going to go to this light.
+- [00:08:05](https://www.youtube.com/watch?v=eFPBkX-jPag&t=485s) wed entity so when I click on this in
+- [00:08:08](https://www.youtube.com/watch?v=eFPBkX-jPag&t=488s) this you can actually change your colors
+- [00:08:10](https://www.youtube.com/watch?v=eFPBkX-jPag&t=490s) so you can actually increase the
+- [00:08:12](https://www.youtube.com/watch?v=eFPBkX-jPag&t=492s) intensity that is you can increase the
+- [00:08:14](https://www.youtube.com/watch?v=eFPBkX-jPag&t=494s) brightness of this strip or you can
+- [00:08:16](https://www.youtube.com/watch?v=eFPBkX-jPag&t=496s) lower it also so this is a classic light
+- [00:08:19](https://www.youtube.com/watch?v=eFPBkX-jPag&t=499s) entity with which you can control the
+- [00:08:21](https://www.youtube.com/watch?v=eFPBkX-jPag&t=501s) intensity as well as you can change
+- [00:08:23](https://www.youtube.com/watch?v=eFPBkX-jPag&t=503s) colors so let's actually try changing
+- [00:08:24](https://www.youtube.com/watch?v=eFPBkX-jPag&t=504s) the colors let me change it to green and
+- [00:08:27](https://www.youtube.com/watch?v=eFPBkX-jPag&t=507s) you can see the green color is now on
+- [00:08:30](https://www.youtube.com/watch?v=eFPBkX-jPag&t=510s) you can change it to Blue you can change
+- [00:08:32](https://www.youtube.com/watch?v=eFPBkX-jPag&t=512s) it to Red whatever you want now the
+- [00:08:34](https://www.youtube.com/watch?v=eFPBkX-jPag&t=514s) different effects that we had SE before
+- [00:08:36](https://www.youtube.com/watch?v=eFPBkX-jPag&t=516s) we can actually see them here so if I go
+- [00:08:39](https://www.youtube.com/watch?v=eFPBkX-jPag&t=519s) here and I can now scroll to that
+- [00:08:41](https://www.youtube.com/watch?v=eFPBkX-jPag&t=521s) Android mode which I like actually a lot
+- [00:08:43](https://www.youtube.com/watch?v=eFPBkX-jPag&t=523s) so I'm going to click on the Android
+- [00:08:45](https://www.youtube.com/watch?v=eFPBkX-jPag&t=525s) mode and it's gone into this Android
+- [00:08:48](https://www.youtube.com/watch?v=eFPBkX-jPag&t=528s) mode you can change a particular color
+- [00:08:50](https://www.youtube.com/watch?v=eFPBkX-jPag&t=530s) Now by clicking on this particular thing
+- [00:08:53](https://www.youtube.com/watch?v=eFPBkX-jPag&t=533s) now there are some customizations that
+- [00:08:55](https://www.youtube.com/watch?v=eFPBkX-jPag&t=535s) you can do using the UI directly which
+- [00:08:58](https://www.youtube.com/watch?v=eFPBkX-jPag&t=538s) is not may be available using the home
+- [00:09:01](https://www.youtube.com/watch?v=eFPBkX-jPag&t=541s) assistant UI you can go to this
+- [00:09:03](https://www.youtube.com/watch?v=eFPBkX-jPag&t=543s) particular link and if you see in the
+- [00:09:04](https://www.youtube.com/watch?v=eFPBkX-jPag&t=544s) Android mode you have a lot of options
+- [00:09:08](https://www.youtube.com/watch?v=eFPBkX-jPag&t=548s) here so like for example you can set
+- [00:09:10](https://www.youtube.com/watch?v=eFPBkX-jPag&t=550s) this particular April night mode and in
+- [00:09:13](https://www.youtube.com/watch?v=eFPBkX-jPag&t=553s) this you can change the different modes
+- [00:09:16](https://www.youtube.com/watch?v=eFPBkX-jPag&t=556s) you that you have there are so many
+- [00:09:18](https://www.youtube.com/watch?v=eFPBkX-jPag&t=558s) modes here like explaining and going
+- [00:09:20](https://www.youtube.com/watch?v=eFPBkX-jPag&t=560s) through all of this will take a lot of
+- [00:09:22](https://www.youtube.com/watch?v=eFPBkX-jPag&t=562s) time it is on you now to actually
+- [00:09:24](https://www.youtube.com/watch?v=eFPBkX-jPag&t=564s) explore this particular different modes
+- [00:09:26](https://www.youtube.com/watch?v=eFPBkX-jPag&t=566s) that you have so now this is only like
+- [00:09:29](https://www.youtube.com/watch?v=eFPBkX-jPag&t=569s) the color only mode then this is like
+- [00:09:32](https://www.youtube.com/watch?v=eFPBkX-jPag&t=572s) the April night mode this is the default
+- [00:09:34](https://www.youtube.com/watch?v=eFPBkX-jPag&t=574s) mode a lot of these modes are there now
+- [00:09:37](https://www.youtube.com/watch?v=eFPBkX-jPag&t=577s) this is how you can actually control
+- [00:09:39](https://www.youtube.com/watch?v=eFPBkX-jPag&t=579s) your individual addressable LED strip
+- [00:09:41](https://www.youtube.com/watch?v=eFPBkX-jPag&t=581s) like this using W led into your home
+- [00:09:44](https://www.youtube.com/watch?v=eFPBkX-jPag&t=584s) assistant now you can do some kind of
+- [00:09:47](https://www.youtube.com/watch?v=eFPBkX-jPag&t=587s) automations behind this so that you can
+- [00:09:50](https://www.youtube.com/watch?v=eFPBkX-jPag&t=590s) do a lot of these particular patterns
+- [00:09:52](https://www.youtube.com/watch?v=eFPBkX-jPag&t=592s) now what I'm going to show you is how
+- [00:09:54](https://www.youtube.com/watch?v=eFPBkX-jPag&t=594s) you can actually configure this for 60
+- [00:09:57](https://www.youtube.com/watch?v=eFPBkX-jPag&t=597s) LEDs so let's go to to this particular
+- [00:09:59](https://www.youtube.com/watch?v=eFPBkX-jPag&t=599s) UI here and I'm going to go to the
+- [00:10:01](https://www.youtube.com/watch?v=eFPBkX-jPag&t=601s) config and in the configuration I'm
+- [00:10:04](https://www.youtube.com/watch?v=eFPBkX-jPag&t=604s) going to specify the LED configuration
+- [00:10:07](https://www.youtube.com/watch?v=eFPBkX-jPag&t=607s) so by default here it is set to 30 so
+- [00:10:10](https://www.youtube.com/watch?v=eFPBkX-jPag&t=610s) I'm going to change now this to 60 you
+- [00:10:13](https://www.youtube.com/watch?v=eFPBkX-jPag&t=613s) can see the 60 is been set I'll have to
+- [00:10:15](https://www.youtube.com/watch?v=eFPBkX-jPag&t=615s) click on Save here and then afterwards
+- [00:10:18](https://www.youtube.com/watch?v=eFPBkX-jPag&t=618s) this will be now set into the 60 LED
+- [00:10:20](https://www.youtube.com/watch?v=eFPBkX-jPag&t=620s) mode now this is a strip of 1 m 30 LEDs
+- [00:10:25](https://www.youtube.com/watch?v=eFPBkX-jPag&t=625s) that I have now to connect another 30
+- [00:10:29](https://www.youtube.com/watch?v=eFPBkX-jPag&t=629s) I'm going to connect this particular
+- [00:10:30](https://www.youtube.com/watch?v=eFPBkX-jPag&t=630s) extra once here so I'm going to select
+- [00:10:33](https://www.youtube.com/watch?v=eFPBkX-jPag&t=633s) this here and I'm going to now connect
+- [00:10:37](https://www.youtube.com/watch?v=eFPBkX-jPag&t=637s) this here so as you can see this is now
+- [00:10:42](https://www.youtube.com/watch?v=eFPBkX-jPag&t=642s) now the Android light that we have it's
+- [00:10:44](https://www.youtube.com/watch?v=eFPBkX-jPag&t=644s) going from this strip to this strip so
+- [00:10:47](https://www.youtube.com/watch?v=eFPBkX-jPag&t=647s) now this we have as a 60 LED strip so
+- [00:10:52](https://www.youtube.com/watch?v=eFPBkX-jPag&t=652s) this is how you can actually configure
+- [00:10:54](https://www.youtube.com/watch?v=eFPBkX-jPag&t=654s) your 30 LEDs and your 60 LEDs so now
+- [00:10:57](https://www.youtube.com/watch?v=eFPBkX-jPag&t=657s) this is the integration that you have
+- [00:10:58](https://www.youtube.com/watch?v=eFPBkX-jPag&t=658s) done using home assistant and W LEDs and
+- [00:11:02](https://www.youtube.com/watch?v=eFPBkX-jPag&t=662s) with this you can control your LED strip
+- [00:11:04](https://www.youtube.com/watch?v=eFPBkX-jPag&t=664s) using home assistant now I have been
+- [00:11:06](https://www.youtube.com/watch?v=eFPBkX-jPag&t=666s) working on a particular project that I
+- [00:11:08](https://www.youtube.com/watch?v=eFPBkX-jPag&t=668s) would like to show it to you wherein I
+- [00:11:11](https://www.youtube.com/watch?v=eFPBkX-jPag&t=671s) use this addressable way to control it
+- [00:11:13](https://www.youtube.com/watch?v=eFPBkX-jPag&t=673s) using home assistant and I have this
+- [00:11:15](https://www.youtube.com/watch?v=eFPBkX-jPag&t=675s) particular project so let's look at it
+- [00:11:18](https://www.youtube.com/watch?v=eFPBkX-jPag&t=678s) now so as you can see I have attached
+- [00:11:20](https://www.youtube.com/watch?v=eFPBkX-jPag&t=680s) this LED strip onto an aluminium casing
+- [00:11:23](https://www.youtube.com/watch?v=eFPBkX-jPag&t=683s) which is meant for Led strips now I have
+- [00:11:26](https://www.youtube.com/watch?v=eFPBkX-jPag&t=686s) created a vertical stand for this
+- [00:11:28](https://www.youtube.com/watch?v=eFPBkX-jPag&t=688s) because I like this vertical look of
+- [00:11:29](https://www.youtube.com/watch?v=eFPBkX-jPag&t=689s) this LED strip and if you have been
+- [00:11:32](https://www.youtube.com/watch?v=eFPBkX-jPag&t=692s) following me on Twitter as well as you
+- [00:11:34](https://www.youtube.com/watch?v=eFPBkX-jPag&t=694s) have seen the shorts this is how it
+- [00:11:36](https://www.youtube.com/watch?v=eFPBkX-jPag&t=696s) actually looks like and as you can see
+- [00:11:38](https://www.youtube.com/watch?v=eFPBkX-jPag&t=698s) on the screen now I am changing the
+- [00:11:41](https://www.youtube.com/watch?v=eFPBkX-jPag&t=701s) various modes from the wed UI and then I
+- [00:11:44](https://www.youtube.com/watch?v=eFPBkX-jPag&t=704s) can have various colors and various
+- [00:11:47](https://www.youtube.com/watch?v=eFPBkX-jPag&t=707s) options so this was a project that I was
+- [00:11:49](https://www.youtube.com/watch?v=eFPBkX-jPag&t=709s) working on
+- [00:11:51](https://www.youtube.com/watch?v=eFPBkX-jPag&t=711s) actually so we just saw how we can
+- [00:11:54](https://www.youtube.com/watch?v=eFPBkX-jPag&t=714s) actually control this LED strip using
+- [00:11:56](https://www.youtube.com/watch?v=eFPBkX-jPag&t=716s) home assistant with W LED now if you
+- [00:11:59](https://www.youtube.com/watch?v=eFPBkX-jPag&t=719s) like this particular video make sure to
+- [00:12:01](https://www.youtube.com/watch?v=eFPBkX-jPag&t=721s) hit that like button and subscribe for
+- [00:12:03](https://www.youtube.com/watch?v=eFPBkX-jPag&t=723s) more such videos to come till then take
+- [00:12:05](https://www.youtube.com/watch?v=eFPBkX-jPag&t=725s) care and I will see you in my next
+- [00:12:12](https://www.youtube.com/watch?v=eFPBkX-jPag&t=732s) [Music]
+- [00:12:12](https://www.youtube.com/watch?v=eFPBkX-jPag&t=732s) one

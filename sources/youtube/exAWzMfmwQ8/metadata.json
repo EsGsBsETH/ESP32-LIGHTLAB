@@ -1,0 +1,104 @@
+{
+  "id": "exAWzMfmwQ8",
+  "title": "How to Set Up And Control Addressable LEDs - The ULTIMATE WLED Beginners Guide!",
+  "channel": "Chris Maher",
+  "channel_url": "https://www.youtube.com/channel/UCVWNj8aMx8uzzoZdsVMEwKg",
+  "uploader": "Chris Maher",
+  "upload_date": "2023-12-29",
+  "duration": 813,
+  "language": "en-US",
+  "description": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!",
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Introduction and requirements",
+      "end_time": 27
+    },
+    {
+      "start_time": 27,
+      "title": "Installing WLED software",
+      "end_time": 157
+    },
+    {
+      "start_time": 157,
+      "title": "Choosing LED strips",
+      "end_time": 278
+    },
+    {
+      "start_time": 278,
+      "title": "Sponsor message",
+      "end_time": 328
+    },
+    {
+      "start_time": 328,
+      "title": "Wiring the hardware",
+      "end_time": 426
+    },
+    {
+      "start_time": 426,
+      "title": "Configuring WLED",
+      "end_time": 539
+    },
+    {
+      "start_time": 539,
+      "title": "Advanced power options",
+      "end_time": 661
+    },
+    {
+      "start_time": 661,
+      "title": "Diffusing the LEDs",
+      "end_time": 719
+    },
+    {
+      "start_time": 719,
+      "title": "Final setup and effects",
+      "end_time": 813
+    }
+  ],
+  "tags": [
+    "wled",
+    "ledstrip",
+    "strip lights",
+    "govee",
+    "ws2812",
+    "ws2812b",
+    "rgb",
+    "athom",
+    "wled for beginners",
+    "wled tutorial",
+    "how to use wled",
+    "wled setup",
+    "wled esp8266",
+    "wled controller",
+    "wled to esp8266",
+    "wled to esp32",
+    "getting started wled",
+    "wled led strips",
+    "esp8266 led strip control",
+    "wled esp32",
+    "esp32 led strip control",
+    "easy wled",
+    "wled easy setup",
+    "ws2812b controller",
+    "wled on esp8266",
+    "connecting leds to esp32",
+    "led controller",
+    "method to install wled",
+    "diy led strip",
+    "easy wled install",
+    "addressable led strip"
+  ],
+  "url": "https://www.youtube.com/watch?v=exAWzMfmwQ8",
+  "source_url_as_given": "https://youtu.be/exAWzMfmwQ8",
+  "retrieved": "2026-12-19",
+  "manual_caption_langs": [],
+  "auto_caption_available": true,
+  "captions_used": {
+    "kind": "auto",
+    "lang": "en-orig"
+  },
+  "frames": {
+    "count": 40,
+    "error": null
+  }
+}

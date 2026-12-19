@@ -1,0 +1,138 @@
+[
+  {
+    "kind": "component",
+    "text": "pixel",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 64.35,
+    "context": "diese auch als nero pixel bekannten ws"
+  },
+  {
+    "kind": "component",
+    "text": "matrix",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 100.17,
+    "context": "gehabt dass es die auch so als matrix"
+  },
+  {
+    "kind": "claim",
+    "text": "0,06 ampere",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 200.519,
+    "context": "0,06 ampere einfach mal die summe an"
+  },
+  {
+    "kind": "component",
+    "text": "matrix",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 262.8,
+    "context": "led streifen ringe oder matrix quasi"
+  },
+  {
+    "kind": "claim",
+    "text": "5 volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 513.32,
+    "context": "anschlüsse einmal 5 volt ground und ein"
+  },
+  {
+    "kind": "claim",
+    "text": "5 volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 540.56,
+    "context": "klemmende mit damit 5 volt versorgt wird"
+  },
+  {
+    "kind": "claim",
+    "text": "5 volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 587.42,
+    "context": "verwende jetzt nur einmal das 5 volt"
+  },
+  {
+    "kind": "part",
+    "text": "WS2812b",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA"
+  },
+  {
+    "kind": "part",
+    "text": "WS2811",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA"
+  },
+  {
+    "kind": "part",
+    "text": "WS2812b",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA"
+  },
+  {
+    "kind": "part",
+    "text": "SK6812",
+    "meaning": "addressable LED IC (SK68xx/SK9822 family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA"
+  },
+  {
+    "kind": "part",
+    "text": "Neopixel",
+    "meaning": "LED library/product name",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA"
+  }
+]

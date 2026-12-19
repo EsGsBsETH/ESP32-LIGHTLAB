@@ -1,0 +1,92 @@
+{
+  "id": "-pgU5KXqh7w",
+  "title": "WLED & Home Assistant: The Complete Setup & Automation Guide",
+  "channel": "ResinChem Tech",
+  "channel_url": "https://www.youtube.com/channel/UC3VW-yo-88jkrWYbyHBxYUg",
+  "uploader": "ResinChem Tech",
+  "upload_date": "2025-06-28",
+  "duration": 1225,
+  "language": "en-US",
+  "description": "Ready to take your LED lighting to the next level with Home Assistant and WLED? This comprehensive guide dives deep into everything you need to know to create stunning and intelligent lighting displays!\n\nI'll start by reviewing the core features of WLED itself, including:\n\n• WLED Presets: Learn how to save your favorite light effects, colors, and brightness settings for instant recall.\n• Playlists: Discover how to string multiple presets together to create dynamic and evolving light shows.\n• Segments: Understand how to divide your LED strip into different sections, allowing for independent control and mesmerizing multi-effect displays.\n\nNext, I'll seamlessly integrate WLED with Home Assistant. You'll see:\n\n• The Home Assistant WLED Integration: A step-by-step walkthrough of setting up the official integration.\n• Entities Created: I'll break down all the various light and sensor entities Home Assistant generates for your WLED device(s), including individual segment controls, master controls, effects, colors, and more!\n\nFinally, the real fun begins as I show you how to leverage these entities in Home Assistant automations and scripts:\n\n• Basic Automations: Turn lights on/off, change colors, and activate presets based on motion, or other sensor data.\n• Dynamic Lighting with Scripts: Create advanced sequences that utilize playlists and segment control for truly custom lighting experiences.\n• Real-World Examples: See practical applications and get inspired to automate your own WLED setups!\n\nWhether you're a Home Assistant veteran or just starting your smart home journey, this video will empower you to unlock the full potential of WLED and create incredible ambient lighting for any occasion.\n\nChapter Links:\n=============\n00:00 Intro\n01:16 Parts Used and Bench Test\n03:36 Overview of WLED Features & Segments\n05:38 Example of Segment Uses\n06:29 Integrating WLED into Home Assistant\n08:01 Discovered Home Assistant Entities\n09:30 Adding WLED entities to a Dashboard\n10:32 Creating Basic Automations\n12:06 Additional Segment Entities\n13:09 Using Segments in Automations\n15:56 Common Automation and Script Actions\n17:14 Advanced Integration via WLED API\n19:35 Wrap up and More Info\n\nParts Used/Shown:\n================\nESP32: https://amzn.to/3T9qyjl\nLogic Level Shifter (recommended): https://amzn.to/4lnOGuI\nLogic Level Shifter (alternate): https://amzn.to/4nigGl9\nWS2812b LEDs: https://amzn.to/3Gh9btZ\nBreadboard: https://amzn.to/3GkZ0oe\nBreadboard Jumpers: https://amzn.to/3G52tr9\nJST Connectors: https://amzn.to/44bhQHT\nWAGO Lever Nuts: https://amzn.to/44jUbnk\n5V 15A Power Supply: https://amzn.to/4l1yBLs\nAluminum Channel with Diffuser: https://amzn.to/4njuAmZ\n\nSome of these links may be Amazon affiliate links.  Use of these links will not affect your pricing, but as an affiliate this channel may earn a small commission if you make a purchase.\n\nLinks and Additional Info:\n=========================\nWLED Official Site: https://kno.wled.ge/\nWLED JSON API Info: https://kno.wled.ge/interfaces/json-api/\nHome Assistant WLED Documentation: https://www.home-assistant.io/integrations/wled/\nHome Assistant RESTful Command Documentation: https://www.home-assistant.io/integrations/rest_command/\nStandard Wiring Diagrams (blog): https://resinchemtech.blogspot.com/2023/01/wiring-diagrams.html\nIT-Tools (JSON Prettifier & more): https://it-tools.tech/\n\nIt takes significant time, effort and occasionally substantial expense to create these videos.  If you'd like to help support this channel and future content, or just say thanks, you can consider buying me a cup of coffee:\nhttps://www.buymeacoffee.com/resinchemtech\n\n#wled #homeassistant  #leddisplay",
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Intro",
+      "end_time": 76
+    },
+    {
+      "start_time": 76,
+      "title": "Parts Used and Bench Test",
+      "end_time": 216
+    },
+    {
+      "start_time": 216,
+      "title": "Overview of WLED Features & Segments",
+      "end_time": 338
+    },
+    {
+      "start_time": 338,
+      "title": "Example of Segment Uses",
+      "end_time": 389
+    },
+    {
+      "start_time": 389,
+      "title": "Integrating WLED into Home Assistant",
+      "end_time": 481
+    },
+    {
+      "start_time": 481,
+      "title": "Discovered Home Assistant Entities",
+      "end_time": 570
+    },
+    {
+      "start_time": 570,
+      "title": "Adding WLED entities to a Dashboard",
+      "end_time": 632
+    },
+    {
+      "start_time": 632,
+      "title": "Creating Basic Automations",
+      "end_time": 726
+    },
+    {
+      "start_time": 726,
+      "title": "Additional Segment Entities",
+      "end_time": 789
+    },
+    {
+      "start_time": 789,
+      "title": "Using Segments in Automations",
+      "end_time": 956
+    },
+    {
+      "start_time": 956,
+      "title": "Common Automation and Script Actions",
+      "end_time": 1034
+    },
+    {
+      "start_time": 1034,
+      "title": "Advanced Integration via WLED API",
+      "end_time": 1175
+    },
+    {
+      "start_time": 1175,
+      "title": "Wrap up and More Info",
+      "end_time": 1225
+    }
+  ],
+  "tags": [],
+  "url": "https://www.youtube.com/watch?v=-pgU5KXqh7w",
+  "source_url_as_given": "https://youtu.be/-pgU5KXqh7w",
+  "retrieved": "2026-12-19",
+  "manual_caption_langs": [],
+  "auto_caption_available": true,
+  "captions_used": {
+    "kind": "auto",
+    "lang": "en-orig"
+  },
+  "frames": {
+    "count": 32,
+    "error": null
+  }
+}

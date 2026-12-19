@@ -1,0 +1,898 @@
+# Transcript — Alles um WLED -  GÜNSTIGE Smart-Home Beleuchtung SELBST bauen 🔥
+
+Source: https://www.youtube.com/watch?v=F33oj_lJlhQ · Captions: auto de-orig
+
+- [00:00:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1s) Unter meinem letzten Baustellenupdate
+- [00:00:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1s) Video habt ihr mich wirklich oft
+- [00:00:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=3s) gefragt, ob ich irgendwas mal zu WLED
+- [00:00:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=5s) machen kann. Und weil ihr das so gerne
+- [00:00:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=6s) wolltet, habe ich das Video jetzt
+- [00:00:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=8s) vorgezogen, denn so steuere ich
+- [00:00:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=9s) tatsächlich bei mir oder so will ich in
+- [00:00:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=11s) der neuen Wohnung dann die LED Stripes
+- [00:00:13](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=13s) steuern, die bei uns in jedem Raum
+- [00:00:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=15s) irgendwo verlegt sind und eben für das
+- [00:00:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=17s) Ambiente oder Stimmungslicht zuständig
+- [00:00:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=19s) sein sollen. Aber bevor wir weitermachen
+- [00:00:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=21s) mit den ganzen Feinheiten, welche
+- [00:00:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=22s) Stribes es gibt, was es zu beachten
+- [00:00:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=24s) gibt, wie man das in Home Assistant
+- [00:00:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=25s) reinbekommt, wie man WLED installiert,
+- [00:00:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=27s) was ist eigentlich WLED? WLED ist eine
+- [00:00:30](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=30s) leistungsstarke und vor allem
+- [00:00:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=31s) quelloffene Software Lösung, um
+- [00:00:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=33s) adressierbare LED- Streifen zu steuern
+- [00:00:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=36s) und WLED hat sich quasi als der Go
+- [00:00:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=38s) Standard für adressierbare LED-Sreifen
+- [00:00:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=41s) bei
+- [00:00:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=43s) Heimautomatisierungsenthusiasten, so wie
+- [00:00:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=44s) ich z.B. oder auch bei Bastlern und auch
+- [00:00:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=46s) sonst sehr gut durchgesetzt, weil es
+- [00:00:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=48s) eben einfach Quelloffen ist. Das heißt
+- [00:00:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=50s) also auch in 10, 20 Jahren, keine
+- [00:00:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=52s) Ahnung, wenn es dann vielleicht WLED
+- [00:00:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=54s) nicht mehr gibt, hat man gute Chancen,
+- [00:00:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=55s) weil es eben Quelloffen ist, dass es von
+- [00:00:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=56s) irgendeinem anderen Entwickler
+- [00:00:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=58s) weiterentwickelt wird und man es
+- [00:00:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=59s) weiterhin benutzen kann. Und weil alles
+- [00:01:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=61s) ausschließlich lokal ohne Cloud
+- [00:01:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=62s) funktioniert, kommt man mit Sicherheit
+- [00:01:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=64s) immer an seine Steuerung ran und kann
+- [00:01:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=66s) die eben bei Bedarf bearbeiten oder
+- [00:01:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=68s) verändern. Das Ganze ist nicht ganz
+- [00:01:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=70s) trivial, deswegen müssen wir hier ein
+- [00:01:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=71s) paar Themen durchsprechen. Es wird
+- [00:01:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=72s) wahrscheinlich ein viel zu langes Video,
+- [00:01:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=74s) aber na ja, ihr kennt mich ja lieber ein
+- [00:01:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=76s) bisschen detaillierter undter manchen
+- [00:01:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=77s) Stellen ziemlich unvollständig, aber
+- [00:01:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=79s) dafür dann irgendwie doch halbwegs rund.
+- [00:01:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=81s) Ich würde sagen, wir starten einfach mal
+- [00:01:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=83s) und zwar damit, welche verschiedenen LED
+- [00:01:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=85s) Stripe Typen es eigentlich gibt. Ach ja,
+- [00:01:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=87s) vielleicht vorher, wenn du ganz neu sein
+- [00:01:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=88s) solltest auf dem Kanal. Ich mache das
+- [00:01:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=89s) ganze hier mit Home Assistant, wie meine
+- [00:01:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=91s) gesamte Smart Homesteuerung. Ich
+- [00:01:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=92s) verlinke dir oben mal das Video, wenn du
+- [00:01:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=94s) nicht wissen solltest, was Home
+- [00:01:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=95s) Assistant überhaupt ist. Für den Anfang
+- [00:01:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=96s) ist das Projekt eher nichts. Da würde
+- [00:01:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=98s) ich dir schon ein paar Wochen Erfahrung
+- [00:01:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=99s) mit Home Assistant und mit Smartome
+- [00:01:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=100s) generell empfehlen. Die Grundlagen
+- [00:01:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=102s) sollten natürlich vertraut sein. Video
+- [00:01:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=103s) in der Videobeschreibung und eigentlich
+- [00:01:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=106s) brauchst du abgesehen von der Hardware
+- [00:01:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=108s) sonst gar nicht viel mehr, vielleicht
+- [00:01:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=109s) ein bisschen Zeit, um das Ganze eben
+- [00:01:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=111s) durchzubasteln und keine Sorge, nach der
+- [00:01:53](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=113s) ganzen Hardware Bastelei zeige ich dir
+- [00:01:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=115s) auch ein paar Optionen, wie du dir
+- [00:01:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=116s) zumindest ein bisschen Bastelarbeit
+- [00:01:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=118s) ersparen kannst. Okay, machen wir noch
+- [00:02:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=120s) mal einen Schritt zurück. Was ist
+- [00:02:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=121s) eigentlich ein adressierbar LED-
+- [00:02:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=124s) Streifen oder einzeln adressierbarer LED
+- [00:02:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=127s) Streifen oder Streifen mit LEDs? Das ist
+- [00:02:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=129s) im Wesentlichen ein LED-Band und auf
+- [00:02:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=132s) diesem LED-Band hast du nicht wie sonst
+- [00:02:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=134s) einfach nur irgendwie quasi Strom, der
+- [00:02:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=136s) durchfließt und der diesen LED-Stripe in
+- [00:02:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=138s) irgendeinem Weißton erscheinen lässt,
+- [00:02:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=140s) sondern du hast wirklich
+- [00:02:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=141s) einzelnadressierbare LEDs. Also du
+- [00:02:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=143s) kannst tatsächlich jede dieser LEDs, die
+- [00:02:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=146s) du auf dem Streifen siehst, theoretisch
+- [00:02:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=147s) einzeln ansprechen. Deswegen das hat
+- [00:02:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=149s) eine Adresse, diese LED und du kannst
+- [00:02:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=152s) also jede LED auch in einer anderen
+- [00:02:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=153s) Farbe erscheinen lassen, wenn du das
+- [00:02:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=155s) möchtest, oder eben dementsprechend auch
+- [00:02:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=156s) coole Effekte abspielen, die dann also
+- [00:02:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=159s) Laufliclichteffekt z.B. durch den Stripe
+- [00:02:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=161s) durchwandern und du kannst sogar mehrere
+- [00:02:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=163s) Stripes, wenn du das möchtest, mit einem
+- [00:02:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=165s) Controller steuern und dann die auch
+- [00:02:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=167s) z.B. einrichten, dass dann der eine
+- [00:02:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=169s) Stripe so rum läuft, der andere Stripe
+- [00:02:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=171s) so rum und das dann also dementsprechend
+- [00:02:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=172s) ein Leuchteffekt z.B. so aussehen würde
+- [00:02:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=175s) oder dass auch im Fall von unserer
+- [00:02:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=176s) Kücheninsel z.B. dann das Licht, obwohl
+- [00:02:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=178s) es zwei Stripes sind, um die Kücheninsel
+- [00:03:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=180s) sozusagen richtig rum drum herumwandert.
+- [00:03:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=183s) So viiel erstmal zur Theorie. Ich hoffe
+- [00:03:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=184s) mal, das war verständlich. Ein
+- [00:03:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=186s) adressierbarer
+- [00:03:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=188s) LED-St nicht. Also, es gibt nicht nur
+- [00:03:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=190s) einen, es gibt ganz ganz furchtbar viele
+- [00:03:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=192s) verschiedene LED-Sten. Und da gucken wir
+- [00:03:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=194s) mal ganz kurz rein. Ich habe dafür eine
+- [00:03:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=196s) sehr hässliche Tabelle vorbereitet. Ich
+- [00:03:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=198s) hoffe, ihr verzeiht's mir und die ist
+- [00:03:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=199s) übrigens stark inspiriert von einem
+- [00:03:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=201s) Video von The Hookup zu den
+- [00:03:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=203s) verschiedenen LED Stripes. Verlinke ich
+- [00:03:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=204s) dir mal oben auf der Karte. Kann ich
+- [00:03:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=206s) wirklich nur empfehlen. Klasse Video,
+- [00:03:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=208s) hat mir einiges an Recherche erspart.
+- [00:03:30](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=210s) Genau. Und deswegen jetzt hier meine
+- [00:03:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=211s) Tabelle. stark inspiriert auch von dem
+- [00:03:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=213s) Video. Wie gesagt, wir sehen hier einmal
+- [00:03:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=214s) die verschiedenen Modelle, die es so
+- [00:03:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=216s) gibt von diesen adressierbaren LED-St
+- [00:03:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=219s) und dann sehen wir hier jeweils die
+- [00:03:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=220s) Spannung, die diese Streifen benötigen.
+- [00:03:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=223s) Hier die Bibliotheken, die sie
+- [00:03:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=224s) ansprechen können. Preis in dem Fall
+- [00:03:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=226s) immer für 5 m und IP30 geschützt, um es
+- [00:03:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=229s) irgendwie zu vergleichen und hier dann
+- [00:03:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=231s) Vorteile und Nachteile. Ich Spaß mir
+- [00:03:53](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=233s) jetzt mal durch die ganze Tabelle
+- [00:03:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=235s) durchzugehen, weil ich habe ja die ganze
+- [00:03:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=237s) Vorauswahl für mich persönlich schon
+- [00:03:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=239s) getroffen und ich finde einfach, dass
+- [00:04:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=241s) die
+- [00:04:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=243s) WS2815 die geringst schlimmen Nachteile
+- [00:04:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=247s) haben, sagen wir es mal so, und die
+- [00:04:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=248s) meisten Vorteile. Also, wir gucken uns
+- [00:04:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=251s) den mal ganz genau an. Der braucht also
+- [00:04:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=252s) 12 Volt, kann mit vielen Bibliotheken
+- [00:04:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=254s) gesteuert werden, ist sehr günstig, muss
+- [00:04:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=256s) man sagen. Sind übrigens Preise von
+- [00:04:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=258s) AliExpress. Ich verlinke dir alles in
+- [00:04:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=259s) dem Blogbeitrag, der in der
+- [00:04:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=261s) Videobeschreibung verlinkt ist. Und er
+- [00:04:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=262s) hat eben auch ein Backup Datenkanal zur
+- [00:04:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=265s) Verweifenausfällen. Das ist sehr wichtig
+- [00:04:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=267s) in der Praxis und ist widerstandsfähig
+- [00:04:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=269s) gegen ein Spannungsabfall, was ein
+- [00:04:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=271s) Praxisproblem ist, was häufig auftritt,
+- [00:04:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=273s) was man beim Kaufen der Stripes häufig
+- [00:04:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=274s) übersieht. Deswegen war mir das einfach
+- [00:04:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=276s) die liebste Option für unsere Wohnung
+- [00:04:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=278s) oben. Und vor allem man muss bei diesem
+- [00:04:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=280s) LED-Sten, wenn es nicht in der Tabelle
+- [00:04:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=282s) mit drin steht, nicht so oft
+- [00:04:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=283s) zwischenspeisen, denn du hast bei
+- [00:04:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=284s) anderen Stripes, wie z.B. wie hier das
+- [00:04:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=287s) Problem, also beim
+- [00:04:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=289s) SK9822, dass du z.B. alle 2,5 m Strom
+- [00:04:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=292s) einspeisen musst. Du musst dann wirklich
+- [00:04:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=294s) auf dem Stripe irgendwo nach 2,5 m noch
+- [00:04:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=297s) mal ein Stromkabel anlöten oder ein
+- [00:04:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=299s) Kabel anlösen und das dann eben zu
+- [00:05:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=300s) deiner Spannungsquelle hinziehen, damit
+- [00:05:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=302s) dann also ab dort wieder 5 Volt
+- [00:05:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=304s) eingespeist werden bis zu den nächsten
+- [00:05:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=305s) 2,5 m und immer so weiter. Und in der
+- [00:05:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=308s) Praxis ist das echt nervig, dann so
+- [00:05:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=310s) viele Kabel für einen Strippe zu
+- [00:05:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=311s) verlegen, weil wenn du auch nur ein L
+- [00:05:13](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=313s) z.B. in einem Raum machen möchtest, bist
+- [00:05:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=315s) du ganz schnell schon bei 8 m oder mehr,
+- [00:05:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=317s) je nach Raumgrößen natürlich. Der größte
+- [00:05:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=319s) Nachtefall wahrscheinlich vom WS2815 ist
+- [00:05:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=321s) der wirklich enorm hohe Standby
+- [00:05:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=323s) Stromverbrauch, der ist wirklich hoch,
+- [00:05:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=324s) das können wir aber mit einem Relais
+- [00:05:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=326s) aushebeln. So viel dazu. Und der andere
+- [00:05:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=328s) Nachteil ist wahrscheinlich der, dass es
+- [00:05:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=329s) bei diesem Streifen nur RGB LEDs gibt.
+- [00:05:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=332s) Es gibt also kein dedizierte Weiß LED.
+- [00:05:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=334s) Was also bedeutet, wenn du unbedingt ein
+- [00:05:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=337s) Neutralweiß anzeigen möchtest, das wirst
+- [00:05:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=339s) du mit einem WS2815 nicht schaffen. Ein
+- [00:05:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=342s) Warmweiß und auch ein Kaltweiß wirst du
+- [00:05:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=344s) hinkriegen, wobei das Warmweiß dann eher
+- [00:05:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=346s) schon in die Richtung orange geht, was
+- [00:05:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=348s) mich persönlich nicht stört und das
+- [00:05:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=350s) Kaltweiß eher in die Richtung blau, weil
+- [00:05:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=352s) es eben einfach mit FarbLEDs gemischt
+- [00:05:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=354s) wird. Ein Neutralweiß, wie gesagt, wirst
+- [00:05:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=356s) du wahrscheinlich nicht hinbekommen. Du
+- [00:05:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=358s) wirst immer einen Blau oder einen
+- [00:06:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=360s) Gelbrot Strich drin haben. Stich, nicht
+- [00:06:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=363s) Strich. Wie gesagt, für mich in der
+- [00:06:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=364s) Praxis unrelevant, deswegen erkläre es
+- [00:06:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=366s) dir jetzt hier für den WS2815. Die
+- [00:06:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=368s) Tabelle findest du natürlich auch im
+- [00:06:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=369s) Blogbeitrag, wenn du noch mal nachlesen
+- [00:06:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=371s) willst. Und damit glaube ich machen wir
+- [00:06:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=372s) schon
+- [00:06:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=380s) weiter und zwar mit der Hardware. Wie
+- [00:06:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=380s) gesagt, ich habe so gut wie alles bei
+- [00:06:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=382s) mir tatsächlich aus Fernost von
+- [00:06:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=383s) AliExpress bestellt. Macht dir einfach
+- [00:06:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=385s) selber ein Kopf darüber und werd im klar
+- [00:06:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=386s) darüber, was es heißt, wenn du Sachen
+- [00:06:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=388s) von dort importierst, was Haftung und so
+- [00:06:30](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=390s) weiter angeht. Aber beispielsweise ein
+- [00:06:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=391s) Netzteil würde ich dir wirklich dringend
+- [00:06:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=393s) empfehlen, nicht von dort zu bestellen.
+- [00:06:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=395s) Ich habe es testweise mal gemacht und
+- [00:06:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=397s) alle diese Netzteile haben tatsächlich
+- [00:06:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=398s) ein sehr sehr ultra hochfrequentes
+- [00:06:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=400s) Fieben, was man logischerweise nicht
+- [00:06:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=402s) wegbekommt. Ich kann dir sehr ein Travo
+- [00:06:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=404s) von Amazon empfehlen, den ich mir geholt
+- [00:06:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=405s) habe. Genau, habe ich gute Erfahrung
+- [00:06:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=407s) mit. Kann ich wie gesagt einfach
+- [00:06:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=408s) empfehlen. Okay, aber natürlich deine
+- [00:06:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=410s) Entscheidung, was du machen möchtest.
+- [00:06:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=412s) Was für ein ESP Chip sollten wir nehmen?
+- [00:06:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=414s) Ich habe in meinem Fall mich für einen
+- [00:06:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=415s) ESP32 entschieden, also sprich für so
+- [00:06:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=418s) einen Kollegen hier. Das ist ein
+- [00:07:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=420s) Mikrocontroller und auf diesem
+- [00:07:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=421s) Microcontroller, wie ich auch in meinem
+- [00:07:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=422s) ESP Home Video erklärt habe, können wir
+- [00:07:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=425s) eben diverse Firmware drauf
+- [00:07:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=426s) installieren. Unter anderem kann man
+- [00:07:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=427s) hier eben auch das Projekt WLED drauf
+- [00:07:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=429s) installieren, was dann über einen
+- [00:07:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=430s) Browser konfiguriert werden kann und wir
+- [00:07:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=432s) müssen dann im Wesentlichen hier auf
+- [00:07:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=434s) diesem Chip an die verschiedenen Pins
+- [00:07:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=436s) nur unseren Datenpin für die LEDs
+- [00:07:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=437s) anstecken. Das müssen wir konfigurieren,
+- [00:07:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=439s) auf welchen Pin wir die LEDs
+- [00:07:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=440s) angeschlossen haben und dann läuft der
+- [00:07:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=442s) Hobel. Du kannst auch ein ESP 8266
+- [00:07:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=444s) nehmen. Das sind kleinere und günstigere
+- [00:07:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=446s) Mikrocontroller. Ich würde es generell
+- [00:07:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=448s) aber nicht empfehlen, die zu benutzen,
+- [00:07:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=449s) weil die ESP32 Chips, um es jetzt mal
+- [00:07:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=452s) stark zu vereinfachen, kompatibler mit
+- [00:07:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=454s) den meisten WLAN Standard sind und
+- [00:07:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=456s) deswegen hast du mit denen in der Praxis
+- [00:07:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=457s) weniger Probleme. Außerdem sind sie
+- [00:07:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=459s) Leistung stärker und wenn du die z.B. in
+- [00:07:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=461s) Fernost bestellst, also auf AliExpress,
+- [00:07:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=463s) kosten die ungefähr gleich viel wie in
+- [00:07:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=465s) ESP 8266. Also das macht dann auch
+- [00:07:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=468s) keinen Unterschied mehr. Ich habe meine
+- [00:07:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=469s) übrigens auch daher und die
+- [00:07:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=470s) funktionieren alle bis auf einer. Der
+- [00:07:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=471s) war kaputt, aber bei dem Preis lohnt
+- [00:07:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=474s) sich da nicht mal die Retoure. Ich weiß
+- [00:07:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=475s) gar nicht, ich habe die irgendwann im
+- [00:07:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=476s) Angebot gekauft, 2 € oder was? Also von
+- [00:07:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=478s) daher ja, meine Empfehlung, aber
+- [00:08:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=480s) natürlich gibt sie auch auf Amazon. Wie
+- [00:08:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=482s) gesagt, links in dem Blogpost. Und bevor
+- [00:08:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=484s) du jetzt losgehst und alles bestellst,
+- [00:08:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=485s) was du vielleicht für deine Räume
+- [00:08:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=487s) brauchst oder so, ist natürlich wichtig
+- [00:08:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=488s) zu wissen, was genau du brauchst. Wir
+- [00:08:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=489s) arbeiten hier nämlich mit teilweise
+- [00:08:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=491s) wirklich hohen Strömen, mit Gleichstrom.
+- [00:08:13](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=493s) Generell sollte das alles nur ein
+- [00:08:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=495s) Elektriker machen, wenn du damit selber
+- [00:08:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=496s) keine Erfahrung hast oder kein
+- [00:08:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=497s) Elektriker bist. würde ich dir
+- [00:08:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=498s) empfehlen. Lass die Finger davon. Aber
+- [00:08:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=500s) trotzdem ist es ja gut zu wissen, wie
+- [00:08:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=501s) das geht. Und eine der wichtigsten
+- [00:08:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=503s) Sachen ist, dass wir berechnen müssen,
+- [00:08:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=505s) wie dick müssen die Kabel sein, die wir
+- [00:08:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=507s) vom unserem Netzteil zu unserem
+- [00:08:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=509s) LED-Stripe führen. Denn je nach
+- [00:08:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=511s) Leitungslänge, die wir vom Netzteil zum
+- [00:08:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=513s) Stripe haben und auch natürlich je nach
+- [00:08:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=515s) Länge des Stripes, brauchen wir einfach
+- [00:08:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=517s) dickere Kabel, die auch dann diese
+- [00:08:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=518s) Ströme aushalten. Und dafür gibt es hier
+- [00:08:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=520s) diesen wirklich wunderbaren WLED
+- [00:08:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=522s) Calculator auf gitar.
+- [00:08:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=524s) Hier kannst du im Wesentlichen hier noch
+- [00:08:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=526s) mal sehen, dass es nur eine Schätzung
+- [00:08:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=528s) ist. Also, das sind keine Echtwerte,
+- [00:08:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=529s) aber es ist schon eine sehr gute
+- [00:08:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=530s) Annäherung. Und hier kannst du einfach
+- [00:08:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=532s) berechnen, wie dick müssen deine Kabel
+- [00:08:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=534s) sein. In unserem Fall jetzt hier WS2815
+- [00:08:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=536s) nehmen wir ja die Farbe zum Leuchten
+- [00:08:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=538s) nehmen wir hier RGB Weiß, dann nehmen
+- [00:09:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=541s) wir hier die Anzahl der LEDs. Die Frage
+- [00:09:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=542s) ist ja, woher wissen wir jetzt, wie
+- [00:09:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=544s) viele LEDs wir überhaupt haben auf dem
+- [00:09:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=545s) Stripe? Dafür musst du einfach wissen,
+- [00:09:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=547s) wie lang wird der Stripe, den du
+- [00:09:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=548s) irgendwo hinmachen willst und
+- [00:09:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=550s) anschließend guckst du einfach nach,
+- [00:09:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=551s) welchen Stripe du eben möchtest. Jetzt
+- [00:09:13](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=553s) in dem Fall z.B. hier den WS2815 mit 12
+- [00:09:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=556s) Volt hätte ich jetzt hier gerne mit IP30
+- [00:09:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=558s) Schutz, weil drin brauche ich keinen IP
+- [00:09:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=560s) 44 oder was auch immer Schutz. Klar. Und
+- [00:09:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=563s) jetzt habe ich hier dann also insgesamt
+- [00:09:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=564s) 5 m und wir sehen ja schon, da gibt es
+- [00:09:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=566s) 5,30 m beispielsweise. Es gibt auch noch
+- [00:09:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=568s) die Variante 5,60 m und es gibt die
+- [00:09:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=571s) Variante 1,4 m Zahl nebendran ist immer
+- [00:09:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=575s) die Anzahl der LEDs pro Meter. Heißt
+- [00:09:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=577s) also jetzt in diesem Fall, ich habe mich
+- [00:09:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=579s) überall für diese 5,30 m entschieden.
+- [00:09:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=581s) Bisher ist es eben so, dass wir dann auf
+- [00:09:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=583s) 5 m Stripe 150 LEDs haben. Wenn wir
+- [00:09:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=586s) jetzt mal davon ausgehen, dass wir 10 m
+- [00:09:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=588s) von dem Stripe verlegen möchten, haben
+- [00:09:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=590s) wir also dann 300 LEDs. Helligkeit
+- [00:09:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=594s) simulieren wir jetzt hier 100%. Länge
+- [00:09:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=596s) der Zuleitung 50 cm ist ein bisschen
+- [00:09:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=598s) kurz, wenn auch in meinem Fall
+- [00:09:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=599s) realistisch, sagen wir mal 100.
+- [00:10:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=601s) Umgebungstemperatur haben wir 25°, ist
+- [00:10:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=604s) okay. Dann können wir hier noch sagen
+- [00:10:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=605s) maximaler Spannungseinbruch, sagen wir
+- [00:10:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=607s) 900 mVt, empfohlen bei 12 Volt.
+- [00:10:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=609s) Leitungsverlegung im Elektrorohr in dem
+- [00:10:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=611s) Fall. Und dann sehen wir jetzt hier
+- [00:10:13](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=613s) unten also unsere Empfehlung. Die
+- [00:10:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=615s) Leistungsaufnahme dieser dieses LED
+- [00:10:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=618s) Stripes läuft sich also auf 47,20 Watt.
+- [00:10:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=621s) Dementsprechend müssen wir also auch
+- [00:10:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=622s) dann den Trafo kaufen. Der empfohlene
+- [00:10:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=624s) minimale Querschnitt der Zuleitung ist
+- [00:10:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=627s) 0,5 mm oder AWG20. AWG ist der
+- [00:10:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=631s) amerikanische oder die amerikanische
+- [00:10:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=633s) Angabe für den Leitungsquerschnitt
+- [00:10:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=635s) übrigens hier in der Info. AWG10 ist
+- [00:10:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=638s) dicker als AWG20. Also genau andersrum,
+- [00:10:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=640s) wie man denken würde. Ja, wie so vieles
+- [00:10:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=642s) in Amerika. Aber gut, machen wir weiter.
+- [00:10:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=644s) Empfohlene Sicherung hier, 5 Ampere. Man
+- [00:10:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=647s) sollte nämlich sicherheitshalber bei
+- [00:10:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=648s) WLED noch eine Sicherung mit in den
+- [00:10:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=650s) Stromkreis einbringen, damit also das
+- [00:10:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=652s) Ding irgendwann nicht abbrennen kann,
+- [00:10:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=654s) sondern damit einfach dann die Sicherung
+- [00:10:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=655s) vorher greift, wenn das Kabel zu heiß
+- [00:10:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=657s) werden würde. Spannungsabfall nicht so
+- [00:10:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=658s) relevant für uns. Empfohlene Anzahl der
+- [00:11:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=660s) Einspeisungen ist eins, wie gesagt, wir
+- [00:11:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=662s) müssen also häufig nur einmal
+- [00:11:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=663s) einspeisen. Wir brauchen keine zweite
+- [00:11:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=665s) Einspeisung bei WS2815. in der Praxis
+- [00:11:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=667s) einfach super wichtig und denby
+- [00:11:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=669s) Leistungsverbrauch sehen wir schon 7
+- [00:11:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=670s) Watt. Wie gesagt, da arbeiten wir mit
+- [00:11:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=672s) einem Relie gegen, aber das wäre halt
+- [00:11:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=674s) wirklich sonst immens viel, wenn man
+- [00:11:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=676s) sich überlegt, dass man das vielleicht
+- [00:11:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=677s) in jedem Raum haben möchte, hat man
+- [00:11:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=679s) irgendwie dann ja keine Ahnung 40 Watt
+- [00:11:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=681s) oder so Standby Stromverbraucher, wenn
+- [00:11:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=682s) alles aus ist. Das ist dann schon nicht
+- [00:11:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=684s) so geil. Und ein wichtiger Tipp für die
+- [00:11:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=685s) Kabel ist übrigens, habe ich ja auch im
+- [00:11:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=687s) letzten Umbauvideo einmal ganz kurz
+- [00:11:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=688s) abgefilmt, dass man sich natürlich
+- [00:11:30](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=690s) Gedanken macht, wo soll der Stripe hin?
+- [00:11:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=692s) in unserem Fall ja in einer Stuckleiste
+- [00:11:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=694s) und da muss natürlich von dort irgendwo
+- [00:11:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=697s) dann entweder in eine Decke mit einer
+- [00:11:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=698s) Revisionsklappe oder halt in ein Kasten
+- [00:11:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=700s) an der Wand ein Leerrohr gezogen werden.
+- [00:11:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=703s) Und ich würde dir ganz dringend
+- [00:11:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=704s) empfehlen, zieh die Kabel in das
+- [00:11:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=706s) Leerrohr vielleicht vorher ein, bevor du
+- [00:11:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=708s) also wirklich alles wieder zuputz und
+- [00:11:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=709s) alles schön machst, weil wenn du dann
+- [00:11:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=711s) nicht durchkommst und die Wand wieder
+- [00:11:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=712s) aufmachen musst, das ist schon echt
+- [00:11:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=714s) ärgerlich. Und bedenke auch, dass du
+- [00:11:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=716s) vielleicht durch das Lehrerrohr nicht
+- [00:11:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=717s) nur mit den vier Kabeln durchmusst,
+- [00:11:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=719s) sondern auch wenn du z.B. dann auf LED
+- [00:12:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=721s) Stripes, die dafür vorgesehene Klemme
+- [00:12:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=723s) nehmen möchtest, die Klemme vielleicht
+- [00:12:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=724s) auch durchs Ler durchziehen musst, je
+- [00:12:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=726s) nachdem, wo dein Stripe eben liegt, wäh
+- [00:12:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=728s) die also am besten eine Nummer dicker.
+- [00:12:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=730s) Ach, was bin ich froh, wenn die
+- [00:12:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=731s) Baustelle rum ist. Ich meine, klar, gibt
+- [00:12:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=732s) mir auch viel Gelegenheit Sachen
+- [00:12:13](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=733s) auszuprobieren, wie jetzt auch das WLED
+- [00:12:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=735s) Projekt für euch, aber na ja, man ist
+- [00:12:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=737s) halt irgendwann echt froh, wenn es rum
+- [00:12:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=738s) ist. Aber ich konnte oben auf der
+- [00:12:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=739s) Baustelle z.B. auch die neue Rio Link
+- [00:12:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=741s) Argus 4 Pro ausprobieren. Das ist eine
+- [00:12:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=743s) batteriebetriebene Kamera, die man
+- [00:12:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=744s) wirklich ganz einfach dank des
+- [00:12:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=746s) Solarpanels irgendwo installieren kann.
+- [00:12:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=748s) Und gerade am Akku wurde hier noch mal
+- [00:12:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=749s) nachgewässert, denn wenn das Solarpanel
+- [00:12:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=751s) Richtung Süden gerichtet ist, hat die
+- [00:12:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=752s) Kamera im Wesentlichen eigentlich immer
+- [00:12:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=754s) 100% und man muss sich echt um nichts
+- [00:12:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=756s) mehr Gedanken machen. Gut kann im Winter
+- [00:12:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=757s) schon mal schwierig werden, aber macht
+- [00:12:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=759s) ja Sinn, ne? Wenn es immer bedeckt ist,
+- [00:12:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=760s) immer bewölkt oder immer schneit, aber
+- [00:12:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=762s) jetzt hier im Frühling oder so, gar kein
+- [00:12:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=763s) Problem. Und dank der Batterie und das
+- [00:12:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=765s) Solarpanels erlaubt die Kamera eben
+- [00:12:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=767s) auch, sagen wir mal, ungewöhnliche
+- [00:12:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=769s) Installationsweisen, die sonst
+- [00:12:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=770s) vielleicht gar nicht möglich werden. Und
+- [00:12:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=772s) übrigens funktionieren trotz dieser
+- [00:12:53](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=773s) Installationsweise Features wie
+- [00:12:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=775s) Personenerkennung, Tiererkennung und so
+- [00:12:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=776s) weiter ohne Probleme. Hat mich echt
+- [00:12:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=778s) gewundert und man muss echt sagen, das
+- [00:13:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=780s) Bild dieser Kamera, das ist gestochen
+- [00:13:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=782s) scharf. Also wirklich krass. Also auch
+- [00:13:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=784s) bei Nacht sind die Aufnahmen glas klar,
+- [00:13:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=786s) man kann jedes Detail erkennen und die
+- [00:13:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=787s) 180° Sicht ist wirklich beeindruckend.
+- [00:13:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=789s) Und was mir bei Riolink ja immer am
+- [00:13:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=791s) besten gefällt, ist, dass man dort eben
+- [00:13:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=792s) nicht wie bei vielen anderen
+- [00:13:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=794s) Kameraherstellern ein Abo bezahlen muss.
+- [00:13:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=796s) Nein, man kann einfach eine
+- [00:13:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=797s) MicroOSD-Karte einschieben und die
+- [00:13:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=799s) Aufnahmen werden auf dem Gerät
+- [00:13:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=800s) gespeichert und sogar wenn du diese
+- [00:13:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=802s) batteriebetriebenen Kameras in Home
+- [00:13:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=803s) Assystant integrieren willst, habe ich
+- [00:13:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=805s) auch schon mal ein Video zugemacht,
+- [00:13:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=806s) brauchst du zwar Zusatzhardware, den Rei
+- [00:13:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=808s) Link Homeub, aber eben kein Cloud Abo.
+- [00:13:30](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=810s) Und mit diesem Rei Link HomeUP kannst du
+- [00:13:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=812s) dann eben die Kameras problemlos bei dir
+- [00:13:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=813s) in Home Assistant integrieren. Einfach
+- [00:13:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=815s) fantastisch, wirklich komplett lokal,
+- [00:13:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=817s) alle Aufnahmen. kann man sogar
+- [00:13:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=819s) verschlüsseln lassen, also besser geht
+- [00:13:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=821s) nicht. Check den Link zu Argus 4 Pro in
+- [00:13:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=822s) der Beschreibung gerne mal aus übrigens
+- [00:13:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=824s) mit Gutscheincode. Und noch ein
+- [00:13:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=825s) wichtiger Hinweis bei Rolink gibt's
+- [00:13:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=827s) gerade auch Frühlingsangebote, wenn du
+- [00:13:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=829s) dir vielleicht noch die eine oder andere
+- [00:13:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=830s) Kamera für die nächste Saison beschaffen
+- [00:13:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=838s) willst. Jetzt aber genug des
+- [00:13:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=838s) Vorgeplenkels. Kommen wir endlich mal
+- [00:14:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=840s) zur Installation von WLED. Bevor du das
+- [00:14:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=842s) Ding anschieß, musst du dir erstmal
+- [00:14:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=843s) gebenenfalls Treiber installieren. Und
+- [00:14:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=845s) da musst du aber eigentlich, wenn du das
+- [00:14:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=846s) dann gemacht hast, nur auf die Webseite
+- [00:14:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=848s) von WLED gehen und kannst anschließend
+- [00:14:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=850s) dann über verbinden. Muss übrigens mit
+- [00:14:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=851s) dem Chrome Browser passieren. Das geht
+- [00:14:13](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=853s) nur mit dem das Gerät anwählen und dann
+- [00:14:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=855s) wird eben der richtige USB Seral
+- [00:14:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=857s) Converter gefunden. So werden die immer
+- [00:14:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=859s) angezeigte ESP Controller. Dann kannst
+- [00:14:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=861s) du auch noch auf installieren drücken.
+- [00:14:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=862s) Falls eine Fehlermeldung bei dir kommen
+- [00:14:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=863s) sollte, dass es nicht weitergeht, musst
+- [00:14:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=865s) du übrigens den Boot Button gedrückt
+- [00:14:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=866s) halten und dann kannst du, sobald das
+- [00:14:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=868s) steht Erasing, die Boottaste loslassen
+- [00:14:30](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=870s) und die Installation von WLED geht los.
+- [00:14:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=872s) Wenn das Ganze dann fertig installiert
+- [00:14:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=873s) ist, kannst du noch an deinem Rechner
+- [00:14:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=875s) über den Chrome Browser das WLAN
+- [00:14:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=876s) konfigurieren und anschließend kannst du
+- [00:14:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=878s) dann auch schon über den Button Visit
+- [00:14:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=880s) WLED auf die Seite zugreifen. Öffnet
+- [00:14:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=883s) also im Wesentlichen dann die IP des
+- [00:14:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=884s) ESP32s in dem Fall und dann siehst du
+- [00:14:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=887s) also das WLED Konfigurationsinterface,
+- [00:14:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=889s) wo wir erstmal den Namen ändern können.
+- [00:14:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=891s) Sonst hast du nämlich irgendwann zehn
+- [00:14:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=892s) Geräte namens WLED im Netzwerk. Das
+- [00:14:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=894s) hilft dann auch keinem weiter. Und dann
+- [00:14:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=896s) kann es also auch schon mit der
+- [00:14:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=897s) Verkabelung losgehen. Hier noch mal der
+- [00:14:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=898s) Hinweis: Elektrischer Strom ist tödlich.
+- [00:15:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=900s) Ich bin kein Elektriker. Mach das nur,
+- [00:15:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=902s) wenn du Elektriker bist. Und das hier
+- [00:15:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=904s) ist nicht als Handlungsaufforderung zu
+- [00:15:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=906s) verstehen. Noch mal generell ein, zwei
+- [00:15:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=907s) Hinweise. Wenn du das Ding verlöten
+- [00:15:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=909s) willst, da bin ich kein Experte. Das ist
+- [00:15:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=911s) aber tatsächlich eine gute Idee, wenn du
+- [00:15:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=912s) es irgendwo installieren solltest, dann
+- [00:15:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=914s) habe ich ein cooles Video gefunden von
+- [00:15:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=916s) die Soperten, die erklären das wirklich
+- [00:15:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=918s) gut, wie man also so ein LED Stripe
+- [00:15:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=919s) löten kann sollte, worauf man achten
+- [00:15:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=921s) sollte und so. Guck dir das gerne an.
+- [00:15:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=923s) ist aber nichts, wenn du da keine
+- [00:15:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=924s) Erfahrung hast, weil das ist ziemlich
+- [00:15:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=925s) fummelig, ehrlich gesagt. Und wenn du
+- [00:15:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=926s) alternativ, wie gesagt, die Verbinder
+- [00:15:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=928s) nutzen willst, achte darauf, dass das
+- [00:15:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=929s) Rohr lang und dick genug ist. Also das
+- [00:15:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=931s) Lehrerroh meine ich natürlich. Klar.
+- [00:15:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=933s) Noch mal in der Übersicht, welche Teile
+- [00:15:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=935s) brauchst du? Du brauchst einen ESP32,
+- [00:15:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=937s) natürlich in dem Fall von WS2815, weil
+- [00:15:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=940s) die 12 Volt brauchen, ein 12 Volt
+- [00:15:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=942s) Transformator. Dann brauchen wir ein 12
+- [00:15:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=944s) Volt auf 5 Volt Wandler, um nämlich
+- [00:15:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=946s) unseren ESP32 am Ende mit Strom zu
+- [00:15:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=948s) versorgen. Alternativ kannst du auch den
+- [00:15:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=950s) ESP beispielsweise über einen 230 Volt
+- [00:15:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=954s) auf 5 Volt Wandler mit Strom versorgen.
+- [00:15:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=957s) Die gibt's aber nur auf eBay und sind
+- [00:15:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=958s) manchmal schwer zu bekommen. Deswegen
+- [00:16:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=960s) ist dieser 12 Volt auf 5 Volt Wandler
+- [00:16:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=962s) natürlich eher meine Empfehlung, weil
+- [00:16:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=964s) der ist einfach besser verfügbar und den
+- [00:16:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=965s) zeige ich dir deswegen auch hier. Dann
+- [00:16:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=966s) natürlich noch den LEDstripe, eventuell
+- [00:16:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=969s) Eck und Geradeverbinder, wenn du das
+- [00:16:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=970s) eben nutzen möchtest, wenn du irgendwie
+- [00:16:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=972s) knicken willst in den Ecken oder auch
+- [00:16:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=974s) wenn du sie verbinden willst, sind diese
+- [00:16:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=975s) gerade Verbinder wirklich sehr zu
+- [00:16:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=977s) empfehlen. Breadboard Kabel, wenn du sie
+- [00:16:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=978s) ebeno anschließen möchtest,
+- [00:16:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=980s) Anschlusskabel für den Stripe und
+- [00:16:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=981s) eventuell eine abisolierzange. Zuerst
+- [00:16:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=983s) müssen wir eben den Trafoor an 230 Volt
+- [00:16:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=985s) versorgen. Ist übrigens immer noch alles
+- [00:16:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=987s) spannungslos hier natürlich. Danach
+- [00:16:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=988s) können wir die Kabel für 12 Volt
+- [00:16:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=989s) anschließen und in die Vagoklemmen
+- [00:16:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=991s) reinstecken und danach können wir den 12
+- [00:16:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=993s) Volt auf 5 Volt Wandler richtig rum In
+- [00:16:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=995s) und out sind dort eben gekennzeichnet
+- [00:16:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=997s) auf die 12 Volt Versorgung anschließen.
+- [00:16:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=999s) Die positive 5 Volt Leitung können wir
+- [00:16:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1001s) ebenfalls gleich in die Extrakemme
+- [00:16:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1003s) führen und das negative Ende kommt
+- [00:16:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1005s) später in die Klemme, wo die anderen
+- [00:16:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1007s) Minuspole angeschlossen sind. Das nennt
+- [00:16:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1009s) sich dann common ground. Heißt also alle
+- [00:16:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1012s) Minus Pole, negativ, Kabel, wie auch
+- [00:16:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1014s) immer, kommen also in eine Klemme oder
+- [00:16:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1017s) sind irgendwie miteinander verbunden und
+- [00:16:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1019s) das nennt sich dann common Ground. Wenn
+- [00:17:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1020s) wir das nicht machen, gibt es komische
+- [00:17:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1022s) Lichtartefakte im Stripe oder manche
+- [00:17:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1024s) LEDs werden dann grün angezeichet statt
+- [00:17:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1026s) rot, wie auch immer. Das machen wir aber
+- [00:17:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1027s) er später, denn jetzt testen wir
+- [00:17:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1028s) erstmal, ob es wirklich das positive
+- [00:17:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1030s) Ende des 12 Volt auf 5 Volt Wandlers
+- [00:17:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1032s) ist, indem wir aus der 5 Volt Waglemme
+- [00:17:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1035s) ein Kabel an den 5 Volt Pin des ESP32
+- [00:17:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1038s) anschließen. Ground können wir ruhig aus
+- [00:17:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1040s) der Common Ground Vagoklemme nehmen.
+- [00:17:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1041s) Jetzt kann man testweise den Trafo mit
+- [00:17:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1043s) Strom versorgen und schauen, ob der ESP,
+- [00:17:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1045s) also WLED, erreichbar ist. Wenn ja, dann
+- [00:17:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1048s) ist es der richtige Pol, den wir an den
+- [00:17:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1049s) ESP32 angeschlossen haben. Und danach
+- [00:17:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1051s) können wir dann wieder alles stromlos
+- [00:17:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1053s) machen und eben dann den negativen Polt
+- [00:17:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1056s) Wandlers ebenfalls in die common Ground
+- [00:17:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1058s) Wagoklemme mit einführen. Und jetzt
+- [00:17:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1060s) kommen wir endlich zum WLED Stripe.
+- [00:17:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1062s) Wichtig ist hier erstmal, dass es auf
+- [00:17:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1063s) dem WLED-Stripe immer eine Richtung
+- [00:17:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1066s) gibt, die ist mit Pfeilen
+- [00:17:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1067s) gekennzeichnet. Wir müssen also immer
+- [00:17:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1068s) den Strom so anfließen, dass er in
+- [00:17:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1070s) Richtung der Pfeile durch den Stripe
+- [00:17:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1071s) fließt, sonst funktioniert er nicht. Und
+- [00:17:53](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1073s) außerdem sieht man auf dem LED Stripe,
+- [00:17:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1075s) welche Kabel die sind ja bereits
+- [00:17:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1077s) angeschlossen, für was sind. Im
+- [00:17:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1078s) Regelfall ist rot 12 Volt und schwarz
+- [00:18:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1081s) ground. Und wenn du nicht löten willst,
+- [00:18:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1082s) gibt es wie bereits mehrfach erwähnt
+- [00:18:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1083s) auch Anschlusskabel. Für die bereits
+- [00:18:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1085s) angelöteten Kabel ist echt eine
+- [00:18:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1087s) Überlegung wert. Natürlich musst du dann
+- [00:18:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1088s) trotzdem das andere Ende der
+- [00:18:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1089s) Anschlusskabel, wenn du sie eben nicht
+- [00:18:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1091s) lang genug kaufst, trotzdem noch an die
+- [00:18:13](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1093s) anderen Kabel anlöten oder mit
+- [00:18:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1095s) Klemmverbindern z.B. wie festmachen.
+- [00:18:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1098s) Geht aber häufig eben deutlich einfacher
+- [00:18:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1100s) als dann auch noch irgendwo an der Decke
+- [00:18:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1102s) ein LED-Stripe anzufangen zu löten oder
+- [00:18:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1104s) so. Das ist schon echt nur was für
+- [00:18:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1106s) geduldige oder für Leute, die schon oft
+- [00:18:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1107s) gemacht haben. Wie auch immer, 12 Volt
+- [00:18:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1109s) wird also an der 12 Volt Wagoklemme
+- [00:18:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1112s) angeschlossen und Minus von dem Stripe
+- [00:18:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1114s) kommt eben in die Klemme für unseren
+- [00:18:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1116s) Common Ground. Blau und grün sind für
+- [00:18:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1118s) Daten und die Backup Datenleitung beide
+- [00:18:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1120s) wichtig an der Stelle kommen in eine
+- [00:18:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1122s) Vagoklemme und von der Vagoklemme kommt
+- [00:18:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1124s) dann ein Kabel an irgendein GPIO PIN des
+- [00:18:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1127s) ESPS 32, in meinem Fall GPIO 16. Hier
+- [00:18:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1130s) noch mal die angeschlossenen Pins an dem
+- [00:18:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1132s) ESP32 in der Nahaufnahme, falls du das
+- [00:18:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1135s) so nachmachen
+- [00:18:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1137s) möchtest. Jetzt müssen wir
+- [00:18:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1138s) logischerweise das Ganze testweise mit
+- [00:19:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1140s) Strom versorgen, damit wir in der WLED
+- [00:19:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1142s) UI dann einstellen können, welcher GPI
+- [00:19:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1144s) Opport den Stripe steuert. GPIO 16, wie
+- [00:19:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1147s) gesagt, in diesem Fall und dann wähle
+- [00:19:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1148s) ich jetzt hier testweise den Effekt
+- [00:19:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1150s) Android und wie wir sehen, ist aber der
+- [00:19:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1152s) Effekt nicht bis zum Ende, also bis in
+- [00:19:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1154s) die Mitte des LED-Bands sichtbar. Dafür
+- [00:19:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1156s) müssen wir jetzt erstmal unter Config in
+- [00:19:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1158s) den LED Preferences den Output korrekt
+- [00:19:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1161s) einstellen, den unser Trafo hat. Also
+- [00:19:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1162s) nicht korrekt dafür, aber es macht schon
+- [00:19:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1164s) Sinn, das in dem Fall gleich
+- [00:19:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1165s) mitzumachen. Und unten drunter können
+- [00:19:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1167s) wir dann, wir haben jetzt wie gesagt
+- [00:19:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1168s) hier 5 m mit 30 LEDs pro Meter. Bedeutet
+- [00:19:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1171s) also insgesamt 150 LEDs müssen wir dort
+- [00:19:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1174s) einstellen. Dann natürlich Speichern
+- [00:19:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1176s) nicht vergessen und der Effekt sollte
+- [00:19:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1177s) dann also sofort schon richtig laufen.
+- [00:19:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1179s) Und in der Theorie war's das schon
+- [00:19:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1181s) natürlich. Also ja, dauert doch alles
+- [00:19:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1184s) ein bisschen länger zu erklären, aber
+- [00:19:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1186s) ihr kennt mich ja. Ach ja, das denn bei
+- [00:19:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1188s) Problem, wenn wir jetzt noch ein Relais
+- [00:19:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1190s) mit dort anschließen wollen, dann sehen
+- [00:19:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1192s) wir auf dem Relais erstmal noch, dass es
+- [00:19:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1194s) in diesem Fall eben mit 5 Volt versorgt
+- [00:19:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1196s) werden muss, also plus und minus und der
+- [00:19:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1198s) Input muss auf dem GPI Opport das des
+- [00:19:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1199s) ESP32. Auf der anderen Seite siehst du
+- [00:20:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1202s) noch die normally open, normally closed
+- [00:20:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1203s) und kommkontakte des Relais. Damit
+- [00:20:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1205s) schalten wir also dann die 12 Volt zu
+- [00:20:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1207s) dem LED Stripe entweder durch oder halt
+- [00:20:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1210s) auch nicht, weil wir keinen Standby
+- [00:20:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1211s) Verbrauch möchten, wenn er sowieso aus
+- [00:20:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1212s) ist. Das Relais wird also ganz normal
+- [00:20:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1214s) angeschlossen, also Plus kommt in die 5
+- [00:20:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1216s) Volt Klemme und minus in die Klemme mit
+- [00:20:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1218s) dem common Ground. Der Inkontakt des
+- [00:20:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1220s) Relais muss an ein GPI Opport des ESP32
+- [00:20:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1223s) angeschlossen werden. In diesem Fall
+- [00:20:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1224s) GPIO 17. Die 12 Volt Leitung des LEDS
+- [00:20:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1227s) Stripes kommt in den No Kontakt des
+- [00:20:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1229s) Relais und auf com kommt dann ein Kabel
+- [00:20:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1232s) aus der 12 Volt Klemme, damit das Relais
+- [00:20:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1235s) die 12 Volt durchschalten kann.
+- [00:20:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1240s) Anschließend natürlich hier auch wieder
+- [00:20:40](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1240s) das ganze testweise mit Spannung
+- [00:20:42](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1242s) versorgen und dann eben das Relais
+- [00:20:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1243s) erstmal in der Webi konfigurieren und
+- [00:20:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1245s) speichern. Anschließend ganz wichtig,
+- [00:20:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1247s) sollte man das Relais den WLED Strippe
+- [00:20:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1250s) meine ich ein paar mal an und ausmachen
+- [00:20:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1252s) oder mindestens zweimal, um zu gucken,
+- [00:20:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1254s) ob dann eben das Relais richtig rum
+- [00:20:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1256s) schaltet, also ob es auch ausschaltet,
+- [00:20:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1258s) wenn aus ist und an, wenn man ihn
+- [00:21:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1260s) anschaltet. Wenn das nicht der Fall sein
+- [00:21:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1262s) sollte, kann man in der Weboberfläche
+- [00:21:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1263s) einfach die Option invert aktivieren.
+- [00:21:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1265s) Dann wird also die sozusagen
+- [00:21:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1267s) Öffnungsrichtung des LEDs, des Relais
+- [00:21:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1270s) umgedreht und dann sollte es also
+- [00:21:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1271s) passen. Man sieht also schon, das Ganze
+- [00:21:13](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1273s) ist dann doch ziemlich viel Kabel, nicht
+- [00:21:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1275s) gerade schön. Ich find es aber
+- [00:21:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1277s) eigentlich ganz cool, das auch mal
+- [00:21:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1278s) verstanden zu haben, wie man es selbst
+- [00:21:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1280s) machen kann, weil nur so ist man, finde
+- [00:21:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1281s) ich, wirklich unabhängig von allem
+- [00:21:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1283s) anderen und versteht auch die
+- [00:21:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1283s) Zusammenhänge und worauf man achten
+- [00:21:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1285s) sollte, wenn man sich eben fertige
+- [00:21:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1286s) Hardware kauft, weil es gibt natürlich
+- [00:21:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1288s) auch, wenn du das so nicht machen
+- [00:21:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1289s) möchtest, fertige Hardware, wobei
+- [00:21:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1291s) natürlich das selber machen mit Abstand
+- [00:21:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1293s) die günstigste Option ist. Und man muss
+- [00:21:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1294s) auch sagen, bei der meisten fertigen
+- [00:21:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1297s) Hardware, die man kaufen kann, hast du
+- [00:21:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1299s) dann das Problem, dass du das Relais,
+- [00:21:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1301s) wenn du also auch einen Standby
+- [00:21:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1303s) Stromverbrauch eliminieren möchtest,
+- [00:21:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1304s) selbst noch anschließen musst. und äh
+- [00:21:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1306s) dann alt auch in der WLED Software
+- [00:21:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1308s) konfigurieren musst, ist kein
+- [00:21:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1309s) Riesenprem, aber die gibt's häufig
+- [00:21:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1311s) leider nicht fertig. Wenn ich was finden
+- [00:21:53](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1313s) sollte, verlinke ich dir auch wieder in
+- [00:21:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1315s) der Videobeschreibung, also in dem
+- [00:21:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1316s) Blogbeitrag. Die Integration in Home
+- [00:21:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1318s) Assistant, die ist dafür umso einfacher,
+- [00:21:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1319s) denn Home Assistant findet automatisch
+- [00:22:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1321s) tatsächlich einfach WLED. Das kann man
+- [00:22:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1323s) hier einfach hinzufügen, dann sagt man
+- [00:22:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1325s) okay. Und anschließend werden dir eben
+- [00:22:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1327s) einfach die WLED Sachen hier angezeigt.
+- [00:22:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1329s) Du hast dann also hier die Möglichkeit
+- [00:22:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1331s) jetzt in dem Fall bei uns in der Küche
+- [00:22:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1332s) WLED anzuschalten. Kannst du die Farben
+- [00:22:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1335s) verändern. Du kannst hier unten alle
+- [00:22:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1336s) Effekte auswählen, die dir auch in der
+- [00:22:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1338s) WLED UI zur Verfügung stehen. Sprich,
+- [00:22:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1340s) also all diese Effekte, die du hier
+- [00:22:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1342s) unter Effekte siehst, hast du dann also
+- [00:22:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1344s) auch hier bei Home Assistant. Das ist
+- [00:22:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1345s) natürlich jetzt in der Praxis, wenn du
+- [00:22:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1347s) hier anfangen willst, alles
+- [00:22:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1348s) durchzuscrollen, ziemlich aufwendig. Ich
+- [00:22:30](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1350s) würde dir da eher empfehlen, mach dir
+- [00:22:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1352s) einfach eine Voreinstellung für die
+- [00:22:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1354s) Effekte, die du gerne hast. Das kannst
+- [00:22:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1355s) du wie folg machen. Du wählst dir
+- [00:22:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1357s) einfach ein Effekt aus, so wie er der
+- [00:22:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1358s) gefällt. Jetzt z.B. jetzt mal hier
+- [00:22:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1359s) colorful. Dann sagen wir jetzt hier, wir
+- [00:22:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1361s) möchten gerne den Analogos Farbschema
+- [00:22:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1365s) haben und das ganze würde mir jetzt so
+- [00:22:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1366s) gefallen. Sage ich einfach alles klar,
+- [00:22:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1368s) ich möchte ein Preset hinzufügen. Das
+- [00:22:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1370s) nehmen wir jetzt hier colorful analog
+- [00:22:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1372s) und dann sagen wir jetzt hier use
+- [00:22:53](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1373s) current state ist okay. Brightness
+- [00:22:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1375s) können wir entweder jetzt hier
+- [00:22:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1376s) übernehmen, so wie sie eingestellt ist,
+- [00:22:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1378s) also in dem Fall jetzt hier 100% oder
+- [00:23:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1380s) halt auch nicht. Dann würde die immer
+- [00:23:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1381s) wieder so angewandt werden, wie sie
+- [00:23:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1383s) gerade eingestellt ist. Musst einfach
+- [00:23:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1385s) selber für dich ein bisschen rumspielen,
+- [00:23:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1386s) was für dich halt besser passt. und für
+- [00:23:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1387s) deine Presets, da kannst du eben hier
+- [00:23:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1389s) noch sagen, ob die Segmentbindung
+- [00:23:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1390s) übernommen werden soll oder ob nur die
+- [00:23:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1392s) ausgewählten Segmente mit übernommen
+- [00:23:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1394s) werden sollen und ob das Ganze beim
+- [00:23:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1396s) Starten des WLED Controllers angewandt
+- [00:23:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1398s) werden soll, macht natürlich jetzt
+- [00:23:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1399s) keinen Sinn. Wenn ich jetzt hier auf
+- [00:23:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1401s) Save gehe, kann ich dann also auch in
+- [00:23:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1402s) Home Assistant sehr schnell über die
+- [00:23:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1404s) Einstellungen der Voreinstellungen hier,
+- [00:23:26](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1406s) wenn ich Integration wieder neu geladen
+- [00:23:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1407s) habe, dann hier mein neues Preset mit
+- [00:23:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1409s) auswählen, ist viel übersichtlicher als
+- [00:23:31](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1411s) durch 100 Effekte durchzusollen. Und
+- [00:23:33](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1413s) eine Playlist übrigens funktioniert ganz
+- [00:23:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1414s) ähnlich. Wenn du jetzt hier eine
+- [00:23:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1415s) Playlist erstellst mit Plus Playlist,
+- [00:23:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1417s) kannst du hier eben auswählen, was soll
+- [00:23:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1419s) wann für welche Dauer wie gemacht
+- [00:23:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1421s) werden. Ich habe jetzt hier z.B. diesen
+- [00:23:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1423s) Anschalteffekt gemacht. Das heißt also
+- [00:23:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1425s) Android Warm habe ich dann hier
+- [00:23:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1426s) genommen, was in dem Fall ein Preset von
+- [00:23:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1428s) mir war. Das wird für 0,3 Sekunden
+- [00:23:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1431s) abgespielt mit einer Transition Zeit von
+- [00:23:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1432s) 0,7 Sekunden und danach geht es eben in
+- [00:23:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1435s) den Effekt War mit einer Duration von 10
+- [00:23:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1437s) Sekunden und einer Transition von 0,7
+- [00:23:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1439s) Sekunden und du kannst hier natürlich
+- [00:24:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1441s) beliebig viele Effekte nacheinander
+- [00:24:03](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1443s) abspielen lassen und das Ganze, wenn du
+- [00:24:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1445s) möchtest, natürlich auch shuffeln, wenn
+- [00:24:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1447s) das für dich Sinn macht oder auch
+- [00:24:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1448s) unendlich wiederholen lassen oder auch
+- [00:24:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1450s) wie jetzt ich hier nur einmal
+- [00:24:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1451s) wiederholen lassen. Also einfach nur ein
+- [00:24:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1452s) Durchlauf und dann ist vorbei. Segmente
+- [00:24:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1454s) kannst du übrigens auch noch erstellen,
+- [00:24:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1455s) das heißt, du kannst dein Strepe, wenn
+- [00:24:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1456s) du möchtest, unterteilen. Ich könnte
+- [00:24:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1458s) jetzt z.B. sagen, dass ich ein Segment
+- [00:24:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1460s) habe. Das nennen wir jetzt mal hier
+- [00:24:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1461s) Start. Geht von LED0 bis z.B. LED, was
+- [00:24:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1465s) weiß ich, 75. Und dann würde ich jetzt
+- [00:24:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1467s) hier sagen, noch ein neues Segment geht
+- [00:24:29](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1469s) von 75 bis 175. Das ist dann Ende und
+- [00:24:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1472s) dann habe ich eben meinen LED-Stripe in
+- [00:24:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1474s) zwei Segmente unterteilt, die ich jetzt
+- [00:24:36](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1476s) auch wieder unabhängig voneinander
+- [00:24:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1478s) steuern könnte. Also ich könnte einen
+- [00:24:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1479s) Effekt bei Start laufen lassen, einen
+- [00:24:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1481s) Effekt bei Ende. Und das Ganze kann man
+- [00:24:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1483s) unendlich komplex machen, so wie man das
+- [00:24:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1485s) halt will. Man merkt schon, das Video
+- [00:24:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1486s) wird wieder viel zu lang und deswegen
+- [00:24:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1488s) würde ich sagen, wir gucken jetzt noch
+- [00:24:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1490s) einmal kurz über Home Assistant, dann
+- [00:24:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1491s) gibt's noch ein paar allgemeine Tipps
+- [00:24:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1492s) und dann soll es auch reichen. Also in
+- [00:24:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1494s) Home Assistant hast du noch andere
+- [00:24:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1495s) Möglichkeiten. Jetzt sehen wir übrigens
+- [00:24:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1496s) auch schon hier, dass die Segmente
+- [00:24:57](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1497s) sofort synchronisiert werden. Wir haben
+- [00:24:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1499s) hier also einmal das Hauptsegment, dann
+- [00:25:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1501s) hier noch Segment 1 und Segment 2, die
+- [00:25:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1504s) wir jetzt also sogar hier schon
+- [00:25:05](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1505s) unabhängig voneinander steuern könnten.
+- [00:25:07](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1507s) Wir könnten also jetzt hier Segment 2
+- [00:25:09](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1509s) eine andere Farbe geben, z.B. wie eben
+- [00:25:11](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1511s) dann dem Segment 1 oder wie auch immer.
+- [00:25:13](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1513s) Generell würde ich aber empfehlen, wenn
+- [00:25:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1514s) du irgendwas änderst, dann lad hier auf
+- [00:25:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1516s) jeden Fall einmal die Integration neu.
+- [00:25:18](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1518s) Jetzt z.B. hier von WLED Küche. Geh hier
+- [00:25:20](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1520s) einmal auf neu laden. Um sie jetzt nicht
+- [00:25:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1521s) zu kompliziert zu machen, würde ich
+- [00:25:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1523s) sagen, wir gehen mal auf den WLED von
+- [00:25:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1524s) der Kücheninsel und dann gehen wir hier
+- [00:25:25](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1525s) mal zur Konfiguration. Das mit dem
+- [00:25:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1527s) Synchronisieren ist meine ich nur
+- [00:25:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1528s) relevant, wenn du mehrere WLEDs
+- [00:25:30](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1530s) zusammenschalten möchtest, also wenn du
+- [00:25:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1532s) mehrere WLED Controller als ein LED
+- [00:25:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1535s) Entität steuern möchtest. Dafür ist dann
+- [00:25:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1537s) das hier eben gedacht, dass dann also
+- [00:25:38](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1538s) die WLEDs synchron agieren und wirklich
+- [00:25:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1541s) alles im Fluss ist. Genau, könnte man
+- [00:25:44](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1544s) auch ausmachen, ist aber unrelevant,
+- [00:25:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1545s) wenn du es nicht synchronisierst.
+- [00:25:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1546s) Fahrpalette kannst du noch einstellen.
+- [00:25:47](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1547s) Das sind dieselben wie in der
+- [00:25:49](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1549s) Oberfläche, wenn du das eben möchtest.
+- [00:25:51](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1551s) Du kannst die Firmware hier sehen, ob es
+- [00:25:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1552s) aktuell ist oder du kannst auch Firmware
+- [00:25:54](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1554s) Updates über Home Assystem installieren.
+- [00:25:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1555s) Bekommst darüber auch eine
+- [00:25:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1556s) Benachrichtigung. Funktioniert super in
+- [00:25:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1558s) der Praxis. Du kannst die
+- [00:25:59](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1559s) Geschwindigkeit einstellen. Das sind
+- [00:26:00](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1560s) also die Geschwindigkeiten von Effekten,
+- [00:26:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1562s) die du hier einstellen kannst und auch
+- [00:26:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1564s) die Intensität von Effekten kannst du
+- [00:26:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1566s) hier einstellen und dann noch ganz viele
+- [00:26:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1568s) andere Spielereien. Sowas wie eine Live
+- [00:26:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1570s) Übersteuerung. Ein Nachtlicht kannst du
+- [00:26:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1572s) anmachen, senden synchronisieren oder du
+- [00:26:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1574s) kannst das Ganze auch umkehren, wenn
+- [00:26:15](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1575s) also die Effekte andersrumlaufen sollen,
+- [00:26:17](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1577s) als sie bisher gelaufen sind. Genau. Und
+- [00:26:19](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1579s) natürlich noch gar nicht erwähnt, aber
+- [00:26:21](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1581s) sollte sich von selbst verstehen. Du
+- [00:26:22](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1582s) kannst, wenn du hier hoch scrollst, wenn
+- [00:26:23](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1583s) du auf Besuchen gehst, natürlich immer
+- [00:26:24](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1584s) zu dem jeweiligen WLED Webi Interface
+- [00:26:27](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1587s) gelangen und bist dann also auf dem
+- [00:26:28](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1588s) richtigen Gerät. Ich würde aber trotzdem
+- [00:26:30](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1590s) empfehlen, wie gesagt, dann also bei
+- [00:26:32](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1592s) User Interface mindestens mal die WLEDs
+- [00:26:34](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1594s) so benennst, wie sie auch wirklich
+- [00:26:35](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1595s) heißen sollen. Und ich glaube, das fasst
+- [00:26:37](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1597s) es hoffentlich ganz gut zusammen. Ich
+- [00:26:39](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1599s) weiß, das war ein wildes Video und es
+- [00:26:41](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1601s) war auch sehr selektiv von dem, was ich
+- [00:26:43](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1603s) erklärt habe und es wird wahrscheinlich
+- [00:26:45](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1605s) auch noch ein Folgevideo geben, wo
+- [00:26:46](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1606s) darauf eingehen, wie man WLED
+- [00:26:48](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1608s) synchronisiert, wie man das Ganze macht
+- [00:26:50](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1610s) mit mehreren Gruppen, wie man die
+- [00:26:52](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1612s) zusammensteuert und so weiter und so
+- [00:26:53](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1613s) fort, aber es ist halt einfach so
+- [00:26:55](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1615s) komplex, dass es mir wirklich schwer
+- [00:26:56](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1616s) gefallen ist. jetzt das Wichtigste für
+- [00:26:58](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1618s) den Start mit WLED hier mal reinzupacken
+- [00:27:01](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1621s) und es eben trotzdem in einem sinnvollen
+- [00:27:02](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1622s) Umfang zu halten. Lasst mir also gerne
+- [00:27:04](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1624s) mal Feedback in den Kommentaren da, ob
+- [00:27:06](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1626s) es dir gefallen hat oder nicht und auch
+- [00:27:08](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1628s) wenn ich eins machen soll, was dich für
+- [00:27:10](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1630s) das zweite WLED Video am meisten
+- [00:27:12](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1632s) interessieren sollte, weil es gibt wie
+- [00:27:14](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1634s) gesagt so viel, das ist einfach
+- [00:27:16](https://www.youtube.com/watch?v=F33oj_lJlhQ&t=1636s) abgefahren, muss man sagen. Ah.

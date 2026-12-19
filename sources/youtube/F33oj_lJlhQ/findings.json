@@ -1,0 +1,770 @@
+[
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 3.199,
+    "context": "gefragt, ob ich irgendwas mal zu WLED"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 25.4,
+    "context": "reinbekommt, wie man WLED installiert,"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 27.76,
+    "context": "was ist eigentlich WLED? WLED ist eine"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 27.76,
+    "context": "was ist eigentlich WLED? WLED ist eine"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 36.52,
+    "context": "und WLED hat sich quasi als der Go"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 52.12,
+    "context": "Ahnung, wenn es dann vielleicht WLED"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 243.079,
+    "context": "WS2815 die geringst schlimmen Nachteile"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 252.84,
+    "context": "12 Volt, kann mit vielen Bibliotheken"
+  },
+  {
+    "kind": "part",
+    "text": "SK9822",
+    "meaning": "addressable LED IC (SK68xx/SK9822 family)",
+    "status": "PROBABLE",
+    "start": 289.0,
+    "context": "SK9822, dass du z.B. alle 2,5 m Strom"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 302.72,
+    "context": "dann also ab dort wieder 5 Volt"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 319.36,
+    "context": "Nachtefall wahrscheinlich vom WS2815 ist"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 339.96,
+    "context": "du mit einem WS2815 nicht schaffen. Ein"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 366.28,
+    "context": "dir jetzt hier für den WS2815. Die"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 415.919,
+    "context": "ESP32 entschieden, also sprich für so"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 427.72,
+    "context": "hier eben auch das Projekt WLED drauf"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 449.68,
+    "context": "weil die ESP32 Chips, um es jetzt mal"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 520.599,
+    "context": "diesen wirklich wunderbaren WLED"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 534.04,
+    "context": "sein. In unserem Fall jetzt hier WS2815"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 553.56,
+    "context": "in dem Fall z.B. hier den WS2815 mit 12"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 607.24,
+    "context": "900 mVt, empfohlen bei 12 Volt."
+  },
+  {
+    "kind": "claim",
+    "text": "47,20 Watt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 618.44,
+    "context": "Stripes läuft sich also auf 47,20 Watt."
+  },
+  {
+    "kind": "component",
+    "text": "AWG",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 627.24,
+    "context": "0,5 mm oder AWG20. AWG ist der"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Ampere",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 644.88,
+    "context": "Empfohlene Sicherung hier, 5 Ampere. Man"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 648.44,
+    "context": "WLED noch eine Sicherung mit in den"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 665.04,
+    "context": "Einspeisung bei WS2815. in der Praxis"
+  },
+  {
+    "kind": "claim",
+    "text": "40 Watt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 679.04,
+    "context": "irgendwie dann ja keine Ahnung 40 Watt"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 733.88,
+    "context": "auszuprobieren, wie jetzt auch das WLED"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 840.199,
+    "context": "zur Installation von WLED. Bevor du das"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 848.12,
+    "context": "von WLED gehen und kannst anschließend"
+  },
+  {
+    "kind": "component",
+    "text": "Button",
+    "meaning": "input/sensor",
+    "status": "UNKNOWN",
+    "start": 865.079,
+    "context": "du übrigens den Boot Button gedrückt"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 870.519,
+    "context": "und die Installation von WLED geht los."
+  },
+  {
+    "kind": "component",
+    "text": "Button",
+    "meaning": "input/sensor",
+    "status": "UNKNOWN",
+    "start": 878.92,
+    "context": "dann auch schon über den Button Visit"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 880.519,
+    "context": "WLED auf die Seite zugreifen. Öffnet"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 887.04,
+    "context": "also das WLED Konfigurationsinterface,"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 892.759,
+    "context": "Geräte namens WLED im Netzwerk. Das"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 935.199,
+    "context": "brauchst du? Du brauchst einen ESP32,"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 937.759,
+    "context": "natürlich in dem Fall von WS2815, weil"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 940.44,
+    "context": "die 12 Volt brauchen, ein 12 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 940.44,
+    "context": "die 12 Volt brauchen, ein 12 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 944.56,
+    "context": "Volt auf 5 Volt Wandler, um nämlich"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 946.399,
+    "context": "unseren ESP32 am Ende mit Strom zu"
+  },
+  {
+    "kind": "claim",
+    "text": "230 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 950.48,
+    "context": "ESP beispielsweise über einen 230 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 954.279,
+    "context": "auf 5 Volt Wandler mit Strom versorgen."
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 960.279,
+    "context": "ist dieser 12 Volt auf 5 Volt Wandler"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 960.279,
+    "context": "ist dieser 12 Volt auf 5 Volt Wandler"
+  },
+  {
+    "kind": "component",
+    "text": "Breadboard",
+    "meaning": "board/prototyping",
+    "status": "UNKNOWN",
+    "start": 977.199,
+    "context": "empfehlen. Breadboard Kabel, wenn du sie"
+  },
+  {
+    "kind": "claim",
+    "text": "230 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 983.72,
+    "context": "müssen wir eben den Trafoor an 230 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 988.519,
+    "context": "können wir die Kabel für 12 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 993.399,
+    "context": "Volt auf 5 Volt Wandler richtig rum In"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 997.399,
+    "context": "auf die 12 Volt Versorgung anschließen."
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 999.48,
+    "context": "Die positive 5 Volt Leitung können wir"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1030.88,
+    "context": "Ende des 12 Volt auf 5 Volt Wandlers"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1030.88,
+    "context": "Ende des 12 Volt auf 5 Volt Wandlers"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1032.959,
+    "context": "ist, indem wir aus der 5 Volt Waglemme"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 1035.64,
+    "context": "ein Kabel an den 5 Volt Pin des ESP32"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1035.64,
+    "context": "ein Kabel an den 5 Volt Pin des ESP32"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1045.76,
+    "context": "also WLED, erreichbar ist. Wenn ja, dann"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 1049.72,
+    "context": "ESP32 angeschlossen haben. Und danach"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1060.679,
+    "context": "kommen wir endlich zum WLED Stripe."
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1063.919,
+    "context": "dem WLED-Stripe immer eine Richtung"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1078.84,
+    "context": "Regelfall ist rot 12 Volt und schwarz"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1107.919,
+    "context": "gemacht haben. Wie auch immer, 12 Volt"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1109.72,
+    "context": "wird also an der 12 Volt Wagoklemme"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 1132.84,
+    "context": "ESP32 in der Nahaufnahme, falls du das"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1140.32,
+    "context": "Strom versorgen, damit wir in der WLED"
+  },
+  {
+    "kind": "claim",
+    "text": "5 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1194.159,
+    "context": "in diesem Fall eben mit 5 Volt versorgt"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 1199.919,
+    "context": "ESP32. Auf der anderen Seite siehst du"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1205.28,
+    "context": "schalten wir also dann die 12 Volt zu"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 1220.4,
+    "context": "Relais muss an ein GPI Opport des ESP32"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1224.52,
+    "context": "GPIO 17. Die 12 Volt Leitung des LEDS"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1232.88,
+    "context": "aus der 12 Volt Klemme, damit das Relais"
+  },
+  {
+    "kind": "claim",
+    "text": "12 Volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 1235.159,
+    "context": "die 12 Volt durchschalten kann."
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1247.919,
+    "context": "sollte man das Relais den WLED Strippe"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1306.919,
+    "context": "dann alt auch in der WLED Software"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1321.6,
+    "context": "tatsächlich einfach WLED. Das kann man"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1327.52,
+    "context": "einfach die WLED Sachen hier angezeigt."
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1332.919,
+    "context": "WLED anzuschalten. Kannst du die Farben"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1338.4,
+    "context": "WLED UI zur Verfügung stehen. Sprich,"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1396.36,
+    "context": "Starten des WLED Controllers angewandt"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1518.12,
+    "context": "Jetzt z.B. hier von WLED Küche. Geh hier"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1523.0,
+    "context": "sagen, wir gehen mal auf den WLED von"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1532.08,
+    "context": "mehrere WLED Controller als ein LED"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1584.799,
+    "context": "zu dem jeweiligen WLED Webi Interface"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1606.84,
+    "context": "darauf eingehen, wie man WLED"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1618.159,
+    "context": "den Start mit WLED hier mal reinzupacken"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 1630.399,
+    "context": "das zweite WLED Video am meisten"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot"
+  },
+  {
+    "kind": "part",
+    "text": "WS2815",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot"
+  }
+]

@@ -1,0 +1,551 @@
+# Transcript — WLED & Home Assistant: The Complete Setup & Automation Guide
+
+Source: https://www.youtube.com/watch?v=-pgU5KXqh7w · Captions: auto en-orig
+
+- [00:00:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=2s) Today I'll delve into the combination of
+- [00:00:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=2s) Home Assistant and WLE. I'll cover the
+- [00:00:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=5s) integration process, the device and
+- [00:00:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=7s) entities created in Home Assistant and
+- [00:00:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=9s) how you can use these entities on a
+- [00:00:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=11s) dashboard or in your automations and
+- [00:00:12](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=12s) scripts. I'll also cover how adding
+- [00:00:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=15s) segments to your WLED project can
+- [00:00:17](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=17s) provide even more control and automation
+- [00:00:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=19s) possibilities, showing a couple real
+- [00:00:21](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=21s) world examples that I use in my home.
+- [00:00:23](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=23s) Finally, I'll cover advanced integration
+- [00:00:25](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=25s) options using the WL JSON API and the
+- [00:00:28](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=28s) Home Assistant RESTful command.
+- [00:00:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=41s) Hi, and welcome to Resin Chem Tech. I've
+- [00:00:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=41s) done a lot of LED videos here on my
+- [00:00:43](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=43s) channel, including ones on how to build
+- [00:00:44](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=44s) your own WLED controller, how to wire
+- [00:00:47](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=47s) and connect peripherals to that
+- [00:00:49](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=49s) controller, and even one on how to
+- [00:00:51](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=51s) create and use segments in WLED. I'll
+- [00:00:53](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=53s) throw some links to these prior videos
+- [00:00:55](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=55s) up here on the screen and down in the
+- [00:00:56](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=56s) video description. But for this video,
+- [00:00:58](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=58s) I'm going to assume you already know how
+- [00:01:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=60s) to properly build and wire a WLED
+- [00:01:03](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=63s) display. If not, check out a couple of
+- [00:01:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=65s) these other videos first. The video
+- [00:01:08](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=68s) description will also have links to any
+- [00:01:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=69s) parts that I show or use. And let's
+- [00:01:12](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=72s) start out by taking a look at some of
+- [00:01:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=73s) the hardware I will be using for this
+- [00:01:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=75s) video. Here's a basic WLED controller
+- [00:01:18](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=78s) created on a breadboard. Now, even if
+- [00:01:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=80s) you've never built your own device
+- [00:01:21](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=81s) before, you can build one of these in
+- [00:01:23](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=83s) about 15 minutes or less with only a
+- [00:01:24](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=84s) handful of parts and no soldering. Does
+- [00:01:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=87s) utilize an ESP32.
+- [00:01:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=89s) Yes, WLED still supports the ESP 8266,
+- [00:01:33](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=93s) but the ESP32 is now recommended for all
+- [00:01:35](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=95s) new builds. So, that's what I'll be
+- [00:01:37](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=97s) using here. There's also an optional
+- [00:01:39](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=99s) logic level shifter that may be
+- [00:01:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=101s) necessary in certain situations where
+- [00:01:43](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=103s) the controller is located some distance
+- [00:01:44](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=104s) away from the start of the LED strip.
+- [00:01:47](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=107s) And I've covered the use of these logic
+- [00:01:48](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=108s) level shifters in numerous other videos,
+- [00:01:50](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=110s) but do note that I no longer recommend
+- [00:01:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=112s) the use of these I squared C compatible
+- [00:01:55](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=115s) shifters in my builds and instead
+- [00:01:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=117s) recommend that you use a quad bus buffer
+- [00:01:59](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=119s) gate shifter. Now, if you want to know
+- [00:02:01](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=121s) why, you can check out my MayaPa video,
+- [00:02:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=125s) but note that some of my older videos
+- [00:02:06](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=126s) will still show this I squared C type
+- [00:02:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=129s) shifter, and they've worked out well for
+- [00:02:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=131s) me in the past, but is no longer the
+- [00:02:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=133s) preferred shifter. For a quick bench
+- [00:02:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=135s) test, I've connected the controller to a
+- [00:02:17](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=137s) short strip of WS2812B
+- [00:02:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=139s) 5V RGB LEDs.
+- [00:02:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=142s) The latest WLED, which is currently
+- [00:02:24](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=144s) version 0.15,
+- [00:02:26](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=146s) was installed on the ESP32 using the web
+- [00:02:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=149s) installer. And as you can see from a
+- [00:02:31](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=151s) very quick bench test here, my
+- [00:02:33](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=153s) controller and my LED strips seem to be
+- [00:02:36](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=156s) working just fine. To better show the
+- [00:02:38](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=158s) use of things like segments, I need
+- [00:02:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=160s) something more than a short strip of
+- [00:02:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=161s) LEDs. So, I'm going to use a test
+- [00:02:44](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=164s) version of my matrix clock that also has
+- [00:02:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=166s) a secondary WLED controller. Now, in
+- [00:02:49](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=169s) addition to a dedicated LED controller
+- [00:02:51](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=171s) for the clock, scoreboard, and other
+- [00:02:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=172s) features, it uses a standard WLED
+- [00:02:55](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=175s) controller similar to the breadboard
+- [00:02:56](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=176s) version I just showed, and it is
+- [00:02:58](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=178s) attached to 400 LEDs. Now, note that the
+- [00:03:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=182s) LEDs are actually one long string of
+- [00:03:04](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=184s) LEDs wired in a serpentine fashion,
+- [00:03:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=187s) which you can kind of see from the
+- [00:03:08](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=188s) effect here. But do note that an matrix
+- [00:03:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=191s) layout is not required for what I'm
+- [00:03:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=193s) going to cover. Everything I do will
+- [00:03:14](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=194s) work with linear rows of LED strips as
+- [00:03:16](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=196s) well. And I'll show a couple examples of
+- [00:03:18](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=198s) linear runs in a bit. I'm only using a
+- [00:03:21](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=201s) matrix here because it's a little bit
+- [00:03:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=202s) easier to show here on camera as opposed
+- [00:03:24](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=204s) to a long straight run of up to 400
+- [00:03:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=207s) LEDs. And also note that while I'm using
+- [00:03:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=209s) 5V WS2812B LEDs, any type of LED strip
+- [00:03:34](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=214s) supported by WLED can be used. Here's
+- [00:03:37](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=217s) the standard WLED interface. Again, I
+- [00:03:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=220s) cover many parts of this in other
+- [00:03:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=221s) videos, so I'm only going to provide a
+- [00:03:43](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=223s) brief overview to a few features as they
+- [00:03:45](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=225s) relate to the Home Assistant
+- [00:03:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=226s) integration. First up are presets. Now,
+- [00:03:48](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=228s) I've already created a handful of
+- [00:03:50](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=230s) presets for this controller. Preset is
+- [00:03:53](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=233s) simply a saved configuration that
+- [00:03:55](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=235s) includes things like the current color,
+- [00:03:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=237s) brightness, and effect, and other
+- [00:03:59](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=239s) settings. I also have a couple of
+- [00:04:01](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=241s) playlistes defined here. Now a playlist
+- [00:04:04](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=244s) is simply a list of those presets in a
+- [00:04:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=247s) certain order where you can specify the
+- [00:04:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=249s) duration and the transition for those.
+- [00:04:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=251s) So there are presets and then playlist
+- [00:04:14](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=254s) which are made out of presets. When it
+- [00:04:16](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=256s) comes to segments, WLE will
+- [00:04:18](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=258s) automatically create a default or
+- [00:04:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=260s) segment zero that consists of the entire
+- [00:04:23](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=263s) length of the LED strip. In this case,
+- [00:04:25](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=265s) 400 LEDs. Anytime I apply a color or any
+- [00:04:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=269s) type of effect, it applies to the whole
+- [00:04:32](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=272s) strip.
+- [00:04:33](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=273s) However, we can divide up a run of LEDs
+- [00:04:36](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=276s) into segments or portions of the LED
+- [00:04:38](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=278s) strip that can be controlled
+- [00:04:39](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=279s) individually. Here, I've divided my LED
+- [00:04:42](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=282s) strip into four equal segments of 100
+- [00:04:45](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=285s) LEDs each or four rows on the matrix.
+- [00:04:48](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=288s) Now, do note that the starting LED is
+- [00:04:50](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=290s) zero base. So, it starts with zero, but
+- [00:04:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=292s) the stop LED is not included in the
+- [00:04:54](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=294s) segment. So this is not 101 LEDs. It's
+- [00:04:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=297s) actually just 100 LEDs. The next segment
+- [00:05:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=300s) starts with that 100 and would actually
+- [00:05:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=302s) go up to 199. But once I have my four
+- [00:05:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=305s) segments defined, I can now select a
+- [00:05:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=307s) segment and do things like apply a
+- [00:05:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=309s) different color to each individual
+- [00:05:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=311s) segment. Or I could even come in here
+- [00:05:14](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=314s) and do something like apply an effect to
+- [00:05:16](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=316s) one of those segments.
+- [00:05:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=319s) And optionally, I can also go back and I
+- [00:05:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=322s) can once again select all four segments,
+- [00:05:25](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=325s) which makes it be treated like a single
+- [00:05:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=327s) LED strip. And then any effect or color
+- [00:05:30](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=330s) I apply is going to apply to the entire
+- [00:05:32](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=332s) strip. Let me show you a couple of
+- [00:05:34](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=334s) examples where I use segments with a
+- [00:05:36](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=336s) linear LED display. With my LED stair
+- [00:05:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=340s) lighting project, I can run any of the
+- [00:05:42](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=342s) built-in effects or colors that WLED
+- [00:05:45](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=345s) offers.
+- [00:05:47](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=347s) By creating segments, it gives me the
+- [00:05:49](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=349s) ability to turn each individual segment
+- [00:05:51](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=351s) off and on along this entire strip.
+- [00:05:55](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=355s) Again, I can also control this as one
+- [00:05:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=357s) single strip. Or just like before, each
+- [00:06:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=360s) individual segment can have its own
+- [00:06:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=362s) color and even have its own effect if
+- [00:06:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=365s) that's what you want.
+- [00:06:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=367s) And here in the kitchen, I have under
+- [00:06:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=369s) cabinet LEDs, which once again can be
+- [00:06:12](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=372s) controlled as an entire strip. Or
+- [00:06:14](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=374s) because I've defined three different
+- [00:06:16](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=376s) segments for these LEDs, I can control
+- [00:06:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=379s) each of those three segments
+- [00:06:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=380s) independently, including having a
+- [00:06:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=382s) different color or a different effect.
+- [00:06:25](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=385s) I'll come back to this to show you how I
+- [00:06:26](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=386s) take advantage of this in an automation
+- [00:06:28](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=388s) in a bit. On the Home Assistant side,
+- [00:06:31](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=391s) there is an officially supported WLED
+- [00:06:34](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=394s) integration. Once a WLE device is added
+- [00:06:37](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=397s) to the same network as Home Assistant,
+- [00:06:39](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=399s) it should automatically be discovered
+- [00:06:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=401s) and can be found under settings,
+- [00:06:42](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=402s) devices, and services. Simply click add,
+- [00:06:47](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=407s) and it will automatically be added to
+- [00:06:49](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=409s) Home Assistant. But if the device isn't
+- [00:06:51](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=411s) discovered for some reason, like MDNS is
+- [00:06:54](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=414s) blocked on your network, you can
+- [00:06:55](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=415s) manually add a device by clicking add
+- [00:06:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=417s) integration. Search for WLE.
+- [00:07:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=420s) Select it and then it's going to prompt
+- [00:07:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=422s) you for the IP address of your
+- [00:07:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=425s) controller. Don't know the IP address of
+- [00:07:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=427s) your new WLE device? Well, you can
+- [00:07:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=429s) normally find it using your router, but
+- [00:07:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=431s) here's another little quick tip to get
+- [00:07:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=433s) the IP address.
+- [00:07:16](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=436s) Reconnect the ESP32 board to your
+- [00:07:18](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=438s) computer and return to the WLE web
+- [00:07:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=440s) installation site. Go ahead and click
+- [00:07:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=442s) install and reconnect to the proper comp
+- [00:07:24](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=444s) port. Since WLED is already installed on
+- [00:07:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=447s) here, it detects that and gives you an
+- [00:07:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=449s) option to visit device. Go ahead and
+- [00:07:31](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=451s) click that. And note right up here in
+- [00:07:33](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=453s) the address bar, you will find the IP
+- [00:07:35](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=455s) address for your controller. In
+- [00:07:38](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=458s) addition, you can also go to config
+- [00:07:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=460s) Wi-Fi setup. Scroll down and you will
+- [00:07:43](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=463s) find the IP address here as well. Now
+- [00:07:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=466s) that you know the IP address, you can
+- [00:07:48](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=468s) manually add it via the WLED integration
+- [00:07:50](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=470s) here in Home Assistant. Now, normally
+- [00:07:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=472s) future devices will be automatically
+- [00:07:54](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=474s) discovered again unless you have network
+- [00:07:56](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=476s) settings that prevent it, but you can
+- [00:07:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=477s) always manually add WLED controllers via
+- [00:08:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=480s) the IP address in this manner. Once the
+- [00:08:03](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=483s) WLED controller has been added, you will
+- [00:08:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=485s) find a new device in Home Assistant. And
+- [00:08:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=487s) this device contains all of the related
+- [00:08:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=489s) entities that you can use on dashboards
+- [00:08:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=491s) or for scripts and automations. Now the
+- [00:08:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=493s) entities that are initially created will
+- [00:08:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=495s) depend somewhat upon the setup and
+- [00:08:18](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=498s) configuration that you did on the WLE
+- [00:08:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=500s) side. Here I have the WLE configuration
+- [00:08:23](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=503s) and the home assistant device
+- [00:08:25](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=505s) configuration for my WLED basement desk
+- [00:08:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=509s) install. Now note that I haven't defined
+- [00:08:31](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=511s) any segments here. I just have the
+- [00:08:33](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=513s) default master segment that includes the
+- [00:08:35](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=515s) entire LED strip. Over on the home
+- [00:08:38](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=518s) assistant side, that means I get a
+- [00:08:39](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=519s) single light entity that I can use to
+- [00:08:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=521s) simply turn the LEDs on and back off
+- [00:08:44](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=524s) again. Also notice I have a number of
+- [00:08:47](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=527s) presets here and those presets are
+- [00:08:49](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=529s) automatically populated right here into
+- [00:08:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=532s) the Home Assistant interface. I can
+- [00:08:54](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=534s) simply select one of these and again
+- [00:08:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=537s) change and apply presets to anything
+- [00:08:59](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=539s) that I want. Now in my particular case,
+- [00:09:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=542s) I don't have any playlist defined over
+- [00:09:04](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=544s) here. So note that the playlist is
+- [00:09:06](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=546s) currently disabled. As soon as I define
+- [00:09:08](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=548s) a playlist, then that would be available
+- [00:09:10](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=550s) in here as well. In addition to the
+- [00:09:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=553s) light playlist and preset entities, a
+- [00:09:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=555s) number of other entities are created as
+- [00:09:17](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=557s) well. This includes things like the
+- [00:09:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=559s) color palette, the intensity of the
+- [00:09:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=560s) brightness, and the speed. And since I
+- [00:09:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=562s) only have one segment defined up here
+- [00:09:24](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=564s) for WLED, when I make changes to these
+- [00:09:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=567s) items, it's going to impact the entire
+- [00:09:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=569s) LED strip. Note that if desired, I can
+- [00:09:32](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=572s) actually add these entity sections
+- [00:09:34](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=574s) directly to a dashboard by clicking the
+- [00:09:36](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=576s) add to dashboard, and I simply select
+- [00:09:39](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=579s) the page of the dashboard that I want
+- [00:09:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=581s) them to be added to. Then it's going to
+- [00:09:43](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=583s) come up with a recommended card. I could
+- [00:09:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=586s) pick a different card. I'm actually just
+- [00:09:47](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=587s) going to accept the original. It will
+- [00:09:50](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=590s) add that to my dashboard. And then I can
+- [00:09:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=592s) repeat this for the additional sections
+- [00:09:54](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=594s) if I also wish to include those on my
+- [00:09:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=597s) dashboard. Now with these entities here
+- [00:09:59](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=599s) on a dashboard, it gives me full control
+- [00:10:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=602s) of my LED
+- [00:10:04](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=604s) display right here within Home Assistant
+- [00:10:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=607s) and I can do all the things that I would
+- [00:10:08](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=608s) normally do through the WLED interface.
+- [00:10:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=611s) Of course, I could go in and I could now
+- [00:10:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=613s) edit these and modify them or I could
+- [00:10:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=615s) even add the entities manually onto a
+- [00:10:18](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=618s) dashboard if desired. But this does give
+- [00:10:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=620s) you a quick starting point of the way to
+- [00:10:21](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=621s) get all those entities from WLED
+- [00:10:23](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=623s) directly onto a dashboard. Of course,
+- [00:10:26](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=626s) you can do more with these entities
+- [00:10:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=627s) other than just display them on a
+- [00:10:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=629s) dashboard. You can use them in your
+- [00:10:30](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=630s) automations and scripts. Here are the
+- [00:10:33](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=633s) entities created when integrating a WLED
+- [00:10:35](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=635s) controller that has only a single
+- [00:10:37](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=637s) segment. Of course, your entity names
+- [00:10:38](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=638s) will be different. I'm just using a
+- [00:10:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=640s) generic WLED for the device name. The
+- [00:10:43](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=643s) main light entity is used to turn the
+- [00:10:45](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=645s) LEDs on or off. But note that when you
+- [00:10:48](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=648s) use the light turn on service in the
+- [00:10:50](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=650s) action of an automation or script, you
+- [00:10:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=652s) can also specify other starting values
+- [00:10:53](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=653s) like color, brightness, or intensity,
+- [00:10:56](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=656s) the effects, and more. You can also see
+- [00:10:58](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=658s) the YAML equivalent here on the right
+- [00:11:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=660s) for those of us that are still using old
+- [00:11:01](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=661s) school YAML for our automations and
+- [00:11:03](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=663s) scripts. Of course, you can use these
+- [00:11:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=665s) other entities to modify the LEDs in
+- [00:11:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=667s) your automations. Here, for example, are
+- [00:11:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=669s) the actions for one of my sterilite
+- [00:11:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=671s) automations. You can see that I'm
+- [00:11:12](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=672s) setting the effect speed by setting the
+- [00:11:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=675s) number speed entity. I then turn the
+- [00:11:17](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=677s) switch on to reverse the effect
+- [00:11:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=679s) direction. This allows me to control
+- [00:11:21](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=681s) whether the lights are running up or
+- [00:11:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=682s) down the stairs. So, the automation for
+- [00:11:24](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=684s) the top of the stairs turns this reverse
+- [00:11:26](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=686s) switch on, but the automation for the
+- [00:11:28](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=688s) bottom of the stairs turns this switch
+- [00:11:30](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=690s) back off. Finally, I turn on the LEDs
+- [00:11:32](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=692s) with the speed and direction already
+- [00:11:34](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=694s) set, but I also include the brightness,
+- [00:11:36](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=696s) color, and effect in this action. Note
+- [00:11:38](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=698s) that instead of specifying speed,
+- [00:11:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=700s) direction, color, and brightness
+- [00:11:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=701s) independently, I could create a preset
+- [00:11:44](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=704s) with all those settings and simply set
+- [00:11:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=706s) the value of the preset select entity to
+- [00:11:48](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=708s) the appropriate preset name. This is
+- [00:11:50](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=710s) probably the better way, but when I
+- [00:11:51](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=711s) created my stair lights a number of
+- [00:11:53](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=713s) years ago, presets from WLED were not
+- [00:11:55](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=715s) available in Home Assistant. Regardless,
+- [00:11:58](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=718s) these entities give you a lot of control
+- [00:12:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=720s) over the LEDs. But where it gets really
+- [00:12:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=722s) interesting is when you create multiple
+- [00:12:04](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=724s) segments for one of your LED displays.
+- [00:12:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=727s) Here I'm back to my kitchen cabinets
+- [00:12:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=729s) where I've created those two additional
+- [00:12:10](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=730s) segments for a total of three. So what
+- [00:12:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=733s) happens when this device is integrated
+- [00:12:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=735s) into Home Assistant? When more than one
+- [00:12:17](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=737s) segment is defined in WLED
+- [00:12:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=740s) on the Home Assistant side, additional
+- [00:12:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=742s) entities are created. First, an
+- [00:12:25](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=745s) additional light entity is created for
+- [00:12:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=747s) each segment. This allows you to toggle
+- [00:12:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=749s) each segment on or off individually.
+- [00:12:31](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=751s) Now, by default, a main entity is
+- [00:12:34](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=754s) created, which applies to the entire
+- [00:12:36](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=756s) strip. like if you have a single
+- [00:12:37](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=757s) segment. What's more, each segment also
+- [00:12:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=760s) has its own entities for things like
+- [00:12:42](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=762s) intensity or brightness, speed, color
+- [00:12:45](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=765s) palette, and that reverse switch. And
+- [00:12:47](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=767s) since you an effect is defined as part
+- [00:12:49](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=769s) of the light turn on service, each
+- [00:12:51](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=771s) segment can also have its own effect.
+- [00:12:53](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=773s) This gives you total control of the
+- [00:12:54](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=774s) display via home assistant. Not only on
+- [00:12:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=777s) a dashboard where we can create controls
+- [00:12:59](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=779s) for each segment, we can use all of
+- [00:13:01](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=781s) these entities in automations and
+- [00:13:03](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=783s) scripts. Let's take a peek at one way
+- [00:13:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=785s) that I use segments in automations for
+- [00:13:08](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=788s) my kitchen cabinet lights. Here's just
+- [00:13:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=791s) one example of how I can use segments in
+- [00:13:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=793s) an automation in Home Assistant. Recall
+- [00:13:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=795s) these kitchen cabinet lights had three
+- [00:13:17](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=797s) different segments. Now, the way that
+- [00:13:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=799s) they normally operate is that if the
+- [00:13:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=800s) overhead lights are on and it's before
+- [00:13:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=802s) 11 p.m. and presence is detected over
+- [00:13:25](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=805s) here by the counters, then these lights
+- [00:13:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=807s) will automatically come on. And as soon
+- [00:13:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=809s) as you leave the detected zone, those
+- [00:13:31](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=811s) lights will simply turn themselves back
+- [00:13:33](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=813s) off again.
+- [00:13:35](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=815s) But if the overhead lights are off and
+- [00:13:37](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=817s) it's after 11 p.m. and then presence is
+- [00:13:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=820s) detected in this particular area,
+- [00:13:44](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=824s) then what happens is just a the single
+- [00:13:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=826s) segment gets turned on at a much lower
+- [00:13:48](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=828s) brightness or intensity. So it more or
+- [00:13:50](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=830s) less serves as a nightlight. And again,
+- [00:13:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=832s) when presence is no longer detected in
+- [00:13:54](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=834s) that area, the lights simply turn
+- [00:13:56](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=836s) themselves back off again. So, it's just
+- [00:13:58](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=838s) one example of how you can use segments
+- [00:14:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=840s) in your home assistant automations.
+- [00:14:03](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=843s) And here is the action part of that
+- [00:14:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=845s) automation that I just showed. Now,
+- [00:14:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=847s) again, the trigger can be anything that
+- [00:14:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=849s) you want. It could be motion detection.
+- [00:14:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=851s) It could be presence detection. It could
+- [00:14:12](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=852s) be based on some other type of event
+- [00:14:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=855s) that happens. But this is the action
+- [00:14:17](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=857s) that runs. In my case, the first thing
+- [00:14:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=859s) I've done is I've added an if then else
+- [00:14:21](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=861s) block within my actions. And what I'm
+- [00:14:24](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=864s) saying is is if it's after 11 p.m. and
+- [00:14:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=867s) my main overhead kitchen lights are off,
+- [00:14:30](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=870s) then I want to turn on just a single
+- [00:14:32](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=872s) segment of that LED strip, I'm going to
+- [00:14:34](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=874s) set it to a very warm white color and a
+- [00:14:36](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=876s) brightness level of just 10%. However,
+- [00:14:39](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=879s) if it's before 11 p.m. or the main
+- [00:14:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=881s) overhead kitchen lights are on, then I
+- [00:14:43](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=883s) want to turn on the entire strip, and
+- [00:14:45](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=885s) that would be that main segment. In my
+- [00:14:48](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=888s) case, I've happened to rename that here,
+- [00:14:49](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=889s) but I'm going to set it to a full white
+- [00:14:51](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=891s) at a brightness level of 75%. So, in my
+- [00:14:54](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=894s) case, this one automation is going to
+- [00:14:56](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=896s) control whether the le full LED strip is
+- [00:14:58](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=898s) turned on at a bright level or a single
+- [00:15:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=900s) segment is turned on at a dim level,
+- [00:15:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=902s) like for a nightlight. And this is just
+- [00:15:05](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=905s) one simple example of how you can use
+- [00:15:06](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=906s) segments with your LED display. Here's
+- [00:15:10](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=910s) the action part of the automation that I
+- [00:15:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=911s) showed as a demo for my stair lights
+- [00:15:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=913s) earlier. And sorry, I'm just showing the
+- [00:15:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=915s) YAML here, but the logic is pretty easy
+- [00:15:18](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=918s) to recreate in the UI editor. In this
+- [00:15:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=920s) particular case, I'm simply turning on
+- [00:15:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=922s) the first segment at the top in my
+- [00:15:24](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=924s) particular instance, and I'm setting it
+- [00:15:26](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=926s) to solid red. I then delay for a half
+- [00:15:29](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=929s) second. Then I turn on the next segment,
+- [00:15:32](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=932s) in this case, in white. I again delay
+- [00:15:35](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=935s) for 500 milliseconds, and then turn on
+- [00:15:37](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=937s) the next segment in blue, and so on
+- [00:15:39](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=939s) until all the segments are lit. Now, if
+- [00:15:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=941s) I want these segments to light up from
+- [00:15:43](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=943s) the bottom up, all I've got to do is
+- [00:15:45](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=945s) simply reverse the order of the segments
+- [00:15:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=946s) in this automation. Now, this is a
+- [00:15:49](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=949s) pretty simple example, but it does show
+- [00:15:51](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=951s) another way of how segments can be used
+- [00:15:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=952s) as part of a longer linear WLED
+- [00:15:55](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=955s) installation.
+- [00:15:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=957s) Now, while this list doesn't include
+- [00:15:58](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=958s) every possible action or option for
+- [00:16:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=960s) interfacing with WLED, these are some of
+- [00:16:03](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=963s) the more common ones you're likely to
+- [00:16:04](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=964s) use in your automations or scripts. I've
+- [00:16:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=967s) already shown the light control options.
+- [00:16:10](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=970s) And again, in addition to turn on, there
+- [00:16:11](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=971s) is a turnoff and a toggle. But in the
+- [00:16:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=973s) turn on action, you can also optionally
+- [00:16:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=975s) include things like brightness, speed,
+- [00:16:17](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=977s) color, and effect. And I showed that in
+- [00:16:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=979s) one of my previous examples. But outside
+- [00:16:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=982s) of that, you can actually set the
+- [00:16:23](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=983s) brightness independently by finding the
+- [00:16:26](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=986s) number entity for the intensity of your
+- [00:16:28](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=988s) WLED and setting it to the desired
+- [00:16:30](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=990s) value. The same thing for speed. again
+- [00:16:33](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=993s) that is a number entity and we can just
+- [00:16:35](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=995s) set a value and this is that reverse
+- [00:16:37](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=997s) switch. So we can turn this switch on or
+- [00:16:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1000s) back off again to reverse the effect.
+- [00:16:42](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1002s) Now obviously that's going to be
+- [00:16:44](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1004s) dependent upon the effect you have
+- [00:16:45](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1005s) selected. If you have something like
+- [00:16:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1006s) solid then the reverse switch is going
+- [00:16:49](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1009s) to have no effect. And of course all
+- [00:16:51](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1011s) four of these particular actions can be
+- [00:16:53](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1013s) used with individual segments if you
+- [00:16:56](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1016s) have those defined in your WLED
+- [00:16:58](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1018s) controller. In addition to these, you
+- [00:17:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1020s) can also select and launch a particular
+- [00:17:03](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1023s) preset or playlist by finding the select
+- [00:17:06](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1026s) entity for the preset or playlist of
+- [00:17:08](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1028s) your WLE controller and then specifying
+- [00:17:10](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1030s) the actual name of the preset or
+- [00:17:12](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1032s) playlist in the data section. Still not
+- [00:17:16](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1036s) enough control? What if you need to
+- [00:17:18](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1038s) interact with WLED and an action isn't
+- [00:17:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1040s) available via the integrated entities?
+- [00:17:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1042s) Well, you can use the WLE JSON API and a
+- [00:17:25](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1045s) home assistant restful command for
+- [00:17:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1047s) additional control and options. WL
+- [00:17:31](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1051s) offers a JSON API that can be called
+- [00:17:33](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1053s) from any external system including Home
+- [00:17:35](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1055s) Assistant. This API offers a long list
+- [00:17:38](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1058s) of commands, options, and states that
+- [00:17:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1060s) can be used for the rare situations
+- [00:17:42](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1062s) where you want to automate some action
+- [00:17:44](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1064s) and it isn't available via the normal
+- [00:17:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1066s) entities. These commands are sent as a
+- [00:17:48](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1068s) special JSON payload to a special URL of
+- [00:17:51](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1071s) the WLED controller. So how do you use
+- [00:17:54](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1074s) this API from Home Assistant? For that
+- [00:17:56](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1076s) we can use a restful command. Now I'm
+- [00:17:59](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1079s) not going to go in depth regarding Home
+- [00:18:00](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1080s) Assistant REST commands in this video,
+- [00:18:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1082s) but they can be used to post or get data
+- [00:18:04](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1084s) from a devices URLbased API. In this
+- [00:18:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1087s) case, I'm going to post data to the IP
+- [00:18:10](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1090s) address of my WL controller to a special
+- [00:18:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1093s) JSON/state
+- [00:18:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1095s) URL. Now, the payload is delivered in a
+- [00:18:18](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1098s) JSON format per the documentation. And
+- [00:18:20](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1100s) in this particular example, I'm turning
+- [00:18:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1102s) on my LEDs. I'm setting a brightness
+- [00:18:24](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1104s) level, and then I'm selecting a random
+- [00:18:27](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1107s) preset between presets number two and
+- [00:18:30](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1110s) six. As a little side note, did you know
+- [00:18:33](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1113s) you can simply append JSON to the IP
+- [00:18:36](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1116s) address of your WLE controller in a
+- [00:18:38](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1118s) browser to return the complete state of
+- [00:18:40](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1120s) the controller in JSON format? And if
+- [00:18:42](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1122s) your browser offers it, you can click
+- [00:18:44](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1124s) this little pretty print button. Or you
+- [00:18:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1126s) can simply copy and paste the raw JSON
+- [00:18:49](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1129s) string into a utility to reformat the
+- [00:18:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1132s) payload and see how the JSON is
+- [00:18:53](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1133s) structured. This can help to structure
+- [00:18:55](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1135s) your own payload in the Home Assistant
+- [00:18:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1137s) REST command. And yes, you could use a
+- [00:18:59](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1139s) restful command to return this entire
+- [00:19:02](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1142s) JSON payload into a variable in Home
+- [00:19:04](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1144s) Assistant. You can then parse out the
+- [00:19:06](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1146s) JSON to get substantially more
+- [00:19:08](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1148s) information about the state of the WLED
+- [00:19:10](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1150s) display versus what you normally get
+- [00:19:13](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1153s) from the created entities. So once
+- [00:19:15](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1155s) you've created the desired REST command
+- [00:19:17](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1157s) in Home Assistant, you can then call
+- [00:19:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1159s) that command from an action section of
+- [00:19:21](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1161s) an automation or script. Now, in most
+- [00:19:24](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1164s) cases, you'll likely be able to use the
+- [00:19:26](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1166s) WLE integrated entities, but just note
+- [00:19:28](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1168s) the full WLE JSON API is available from
+- [00:19:32](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1172s) Home Assistant if needed for advanced or
+- [00:19:34](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1174s) special corner cases.
+- [00:19:36](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1176s) So, the Home Assistant WLED integration
+- [00:19:39](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1179s) provides a lot of local control for your
+- [00:19:41](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1181s) LED displays in Home Assistant that you
+- [00:19:44](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1184s) can show on a dashboard or use in
+- [00:19:46](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1186s) automations and scripts. And even if
+- [00:19:48](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1188s) something isn't available, you can
+- [00:19:50](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1190s) probably use the advanced options of the
+- [00:19:52](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1192s) WLE JSON API to get even more control
+- [00:19:55](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1195s) for your automations and scripts. And I
+- [00:19:57](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1197s) haven't even touched the surface on
+- [00:19:59](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1199s) doing things like adding peripherals or
+- [00:20:01](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1201s) other components to your WLED controller
+- [00:20:04](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1204s) that can also be integrated and used in
+- [00:20:06](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1206s) Home Assistant. But hopefully I've
+- [00:20:07](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1207s) inspired a few ideas on how you might
+- [00:20:09](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1209s) use Home Assistant and WLED together in
+- [00:20:12](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1212s) your own smart home projects. I'll be
+- [00:20:14](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1214s) back soon with more videos on DIY
+- [00:20:16](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1216s) electronics, LEDs, and Home Assistant.
+- [00:20:19](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1219s) But until that time, I'd like to say
+- [00:20:21](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1221s) thank you for watching, and I hope to
+- [00:20:22](https://www.youtube.com/watch?v=-pgU5KXqh7w&t=1222s) see you again soon.
