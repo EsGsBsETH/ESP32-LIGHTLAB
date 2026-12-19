@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED wiring step by step</title>
+<meta name="claude:search" content="Interactive step-by-step wiring guide for two ESP32 WLED LED lights: a 24 V dimmable white strip and a 12 V WS2815 strip. Step through the build one wire at a time on a colour-coded diagram, with the current wire highlighted and instructions below.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0b1f4b,#e8ecf6);--band:#0b1f4b;--part:light-dark(#eef2fa,#13234d);--edge:light-dark(#9aa8c7,#3a4d80);--muted:light-dark(#55627f,#a4b0cc);--acc:#e0115f;--red:#d62828;--org:#e8590c;--blu:#1c7ed6;--pur:#9c36b5;--gnd:light-dark(#1b1b1b,#cfd6e6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:18px 16px 14px}
+header div,main{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(26px,4vw,40px)/1.05 "Red Hat Display",system-ui,sans-serif;margin:0 0 6px}
+header p{margin:0;color:#c9d3ec;font-size:15px}
+main{padding:12px 16px 40px}
+.tabs{display:flex;gap:8px;margin:4px 0 10px;flex-wrap:wrap}
+.tabs button,.nav button{font:600 16px "Red Hat Text",sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid var(--band);background:transparent;color:var(--ink);cursor:pointer}
+:root .tabs button[aria-pressed=true]{background:var(--band);color:#fff}
+@media(prefers-color-scheme:dark){.tabs button,.nav button{border-color:#5b74b8}}
+:root[data-theme=dark] .tabs button,:root[data-theme=dark] .nav button{border-color:#5b74b8}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0}
+svg{width:100%;height:auto;display:block;font-family:"Red Hat Text",sans-serif}
+.panel{position:sticky;top:12px}
+.count{color:var(--muted);font-size:14px;margin:0}
+h2{font:700 24px/1.15 "Red Hat Display",sans-serif;margin:4px 0 8px}
+.desc p{margin:0 0 10px}
+.desc ul{margin:0 0 10px;padding-left:20px}
+.nav{display:flex;gap:8px;margin-top:12px}
+.nav button:last-child{background:var(--acc);border-color:var(--acc);color:#fff;flex:1}
+.bar{height:6px;background:var(--part);border-radius:3px;margin:10px 0 4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);transition:width .2s}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted);margin:8px 0 0}
+.legend span::before{content:"";display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle;background:var(--c)}
+.warn{border-left:4px solid var(--acc);padding:6px 10px;background:var(--part);border-radius:0 6px 6px 0;font-size:15px}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Wiring, one wire at a time</h1>
+<p>Draft design, not yet signed off and not tested on hardware. Power off while wiring.</p>
+</div></header>
+<main>
+<div class="tabs" role="group" aria-label="Choose light">
+<button id="t-dining" aria-pressed="true">Dining light (24 V)</button>
+<button id="t-mirror" aria-pressed="false">Mirror light (12 V WS2815)</button>
+</div>
+<div class="wrap">
+<figure>
+<svg id="dia" viewBox="0 0 1000 720" role="img" aria-label="Wiring diagram; the wire for the current step is highlighted"></svg>
+<div class="legend">
+<span style="--c:var(--red)">+24 V / +12 V</span>
+<span style="--c:var(--gnd)">GND (minus)</span>
+<span style="--c:var(--org)">+5 V</span>
+<span style="--c:var(--blu)">signal</span>
+<span style="--c:var(--pur)">switched minus to strip</span>
+</div>
+<p class="note">Crossing lines without a dot are not connected. A dot means the wires join. "5V" and "GND" tags on the chip mean a short jumper to that rail.</p>
+</figure>
+<section class="panel" aria-live="polite">
+<p class="count" id="count"></p>
+<div class="bar"><i id="prog"></i></div>
+<h2 id="title"></h2>
+<div class="desc" id="desc"></div>
+<div class="nav"><button id="prev">Back</button><button id="next">Next step</button></div>
+</section>
+</div>
+</main>
+<script>
+{
+const C={p:'var(--red)',g:'var(--gnd)',v:'var(--org)',s:'var(--blu)',w:'var(--pur)'};
+const xs=i=>320+28*i;
+const top=n=>[xs(14-n),410], bot=n=>[xs(n-1),560];
+
+// shared lower half: buck, chip, ESP32
+const lowParts=[
+ {id:'buck',x:430,y:245,w:150,h:105,ly:55,l:['LM2596 step-down','set to 5.0 V'],t:[['IN+',430,275,1],['IN−',430,325,1],['OUT+',580,275,-1],['OUT−',580,325,-1]]},
+ {id:'chip',x:300,y:430,w:210,h:110,chip:1,l:['74AHCT125','notch = pin 1 side']},
+ {id:'esp',x:720,y:400,w:160,h:240,esp:1,l:['ESP32','DevKit V1'],t:[['D26',720,470,1],['GND',720,560,1],['VIN',720,590,1]]},
+];
+const lowWires={
+ bgesp:{n:'g',p:[[[580,325],[660,325],[660,560],[720,560]]]},
+ b5esp:{n:'v',p:[[[580,275],[690,275],[690,590],[720,590]]]},
+ b5chip:{n:'v',p:[[[620,275],[620,380],[320,380],[320,410]]],d:[[620,275]]},
+ ccap:{n:'v',cap:[290,380],p:[[[320,380],[290,380],[290,392]],[[290,408],[290,425]]],tag:[[290,425,'GND']]},
+ p7:{n:'g',p:[[[488,560],[488,610],[660,610],[660,560]]],d:[[660,560]]},
+ ties:{n:'v',tie:1},
+ res:{n:'g',res:[540,645],p:[[[540,630],[540,645]],[[540,675],[540,688]]],d:[[540,630]],tag:[[540,700,'GND']]},
+ d26:{n:'s',p:[[[720,470],[560,470],[560,630],[348,630],[348,560]]]},
+};
+const ties=[[1,'GND','b'],[4,'5V','b'],[5,'GND','b'],[13,'5V','t'],[12,'GND','t'],[10,'5V','t'],[9,'GND','t']];
+
+const L={
+dining:{
+ parts:[
+  {id:'psu',x:20,y:40,w:150,h:130,l:['Mean Well','XLG-150-24','24 V supply'],t:[['V+',170,70,-1],['V−',170,150,-1]]},
+  {id:'f1',x:220,y:58,w:70,h:24,fuse:'F1 6.3 A'},
+  {id:'f3',x:330,y:263,w:60,h:24,fuse:'F3 1 A'},
+  {id:'xy',x:430,y:40,w:170,h:150,l:['XY-MOS','MOSFET board'],t:[['VIN+',430,70,1],['VIN−',430,150,1],['OUT+',600,70,-1],['OUT−',600,110,-1],['TRIG/PWM',480,190,0],['GND',552,190,0]]},
+  {id:'strip',x:780,y:45,w:200,h:80,strip:'24 V warm white 4.72 m',t:[['+',780,70,1],['−',780,110,1]]},
+  ...lowParts],
+ wires:{
+  vmxy:{n:'g',p:[[[170,150],[430,150]]]},
+  vmb:{n:'g',p:[[[200,150],[200,325],[430,325]]],d:[[200,150]]},
+  vpf:{n:'p',p:[[[170,70],[220,70]]]},
+  fxy:{n:'p',p:[[[290,70],[430,70]]]},
+  ff3:{n:'p',p:[[[310,70],[310,275],[330,275]],[[390,275],[430,275]]],d:[[310,70]]},
+  op:{n:'p',p:[[[600,70],[780,70]]]},
+  om:{n:'w',p:[[[600,110],[780,110]]]},
+  ...lowWires,
+  trig:{n:'s',p:[[[376,560],[376,655],[260,655],[260,215],[480,215],[480,190]]]},
+  xyg:{n:'g',p:[[[552,190],[552,228],[660,228],[660,325]]],d:[[660,325]]},
+ },
+ steps:[
+  {t:'The whole dining light',w:'*',d:'<p>This is everything wired. Use <b>Next step</b> to build it one wire at a time. The wire for each step lights up.</p><p class="warn">Mains side of the Mean Well: certified plug or an electrician only.</p>'},
+  {t:'Flash WLED onto the ESP32',parts:['esp'],d:'<p>USB only, nothing else connected. Open install.wled.me in Chrome or Edge, click Install, then connect it to your Wi-Fi via the WLED-AP network (password wled1234).</p><p>Unplug USB afterwards. Never connect USB and VIN power at the same time.</p>'},
+  {t:'Set the step-down converter to 5.0 V',parts:['buck'],d:'<p>Feed IN+ / IN− from the 24 V supply. Nothing on the output except the meter (DCV 50 first, then DCV 10).</p><p>Turn the brass screw counter-clockwise until the needle is halfway between 4 and 6. Power off.</p>'},
+  {t:'Supply minus to MOSFET board VIN−',w:['vmxy'],d:'<p>Ground first. Mean Well <b>V−</b> (black/blue lead) to XY-MOS <b>VIN−</b>.</p>'},
+  {t:'Supply minus to converter IN−',w:['vmb'],d:'<p>From the same V− point, a second wire to LM2596 <b>IN−</b>.</p>'},
+  {t:'Supply plus into fuse F1',w:['vpf'],d:'<p>Mean Well <b>V+</b> (red/brown lead) into one side of the <b>6.3 A</b> fuse holder.</p>'},
+  {t:'Fuse F1 to MOSFET board VIN+',w:['fxy'],d:'<p>Other side of F1 to XY-MOS <b>VIN+</b>. Use ≥ 0.75 mm² wire for this whole power path.</p>'},
+  {t:'Fuse F1 to converter, through F3',w:['ff3'],d:'<p>From the F1 output, a thin wire through the <b>1 A</b> fuse F3 into LM2596 <b>IN+</b>.</p>'},
+  {t:'MOSFET OUT+ to strip plus',w:['op'],d:'<p>XY-MOS <b>OUT+</b> to the strip\'s <b>+</b> pad or wire.</p>'},
+  {t:'MOSFET OUT− to strip minus',w:['om'],d:'<p>XY-MOS <b>OUT−</b> to the strip\'s <b>−</b>.</p><p class="warn">The strip minus never goes straight to the supply. This is the wire the MOSFET switches.</p>'},
+  {t:'Converter OUT− to ESP32 GND',w:['bgesp'],d:'<p>LM2596 <b>OUT−</b> to ESP32 <b>GND</b> (pin next to VIN).</p>'},
+  {t:'Converter OUT+ to ESP32 VIN',w:['b5esp'],d:'<p>LM2596 <b>OUT+</b> (5.0 V) to ESP32 <b>VIN</b>. Never to the 3V3 pin.</p>'},
+  {t:'Power the 74AHCT125',w:['b5chip','ccap','p7'],d:'<ul><li>5 V from converter OUT+ to <b>pin 14</b>.</li><li><b>Pin 7</b> to GND.</li><li>0.1 µF ceramic capacitor directly from pin 14 to pin 7.</li></ul><p>Pin 1 is next to the notch / dot on the chip.</p>'},
+  {t:'Tie off the unused chip pins',w:['ties'],d:'<ul><li><b>Pin 1</b> → GND (turns on buffer 1).</li><li><b>Pins 4, 10, 13</b> → 5 V (pin 14).</li><li><b>Pins 5, 9, 12</b> → GND (pin 7).</li></ul><p>Pins 6, 8, 11 stay empty.</p>'},
+  {t:'10 kΩ pull-down on pin 2',w:['res'],d:'<p>10 kΩ resistor from <b>pin 2</b> to GND. Keeps the light off while the ESP32 boots.</p>'},
+  {t:'ESP32 D26 to chip pin 2',w:['d26'],d:'<p>ESP32 <b>D26</b> to 74AHCT125 <b>pin 2</b> (input, 3.3 V).</p>'},
+  {t:'Chip pin 3 to MOSFET TRIG/PWM',w:['trig'],d:'<p>74AHCT125 <b>pin 3</b> (output, 5 V) to XY-MOS <b>TRIG/PWM</b>.</p>'},
+  {t:'MOSFET signal GND to common ground',w:['xyg'],d:'<p>XY-MOS <b>GND</b> (next to TRIG/PWM) to the ground of the converter / ESP32.</p>'},
+  {t:'Check, then power on',w:'*',d:'<ul><li>Meter on Ω: XY-MOS VIN+ ↔ OUT+ and VIN− ↔ signal GND should read 0 Ω. Tell Claude the result.</li><li>Recheck 5.0 V at ESP32 VIN after power-on.</li><li>WLED → Config → LED Preferences: type <b>PWM White</b>, GPIO <b>26</b>.</li><li>Home Assistant: Settings → Devices → Discovered → WLED.</li></ul>'},
+ ]},
+mirror:{
+ parts:[
+  {id:'psu',x:20,y:30,w:150,h:140,l:['LETARON','AED15-12V','12 V · 15 W'],t:[['+',170,60,-1],['−',170,150,-1]]},
+  {id:'f2',x:220,y:48,w:70,h:24,fuse:'F2 1.6 A'},
+  {id:'f3',x:330,y:263,w:60,h:24,fuse:'F4 1 A'},
+  {id:'strip',x:700,y:40,w:280,h:110,strip:'WS2815 2.1 m · 126 LEDs',t:[['+12V',700,60,1],['DI',700,85,1],['BI',700,110,1],['GND',700,135,1]]},
+  ...lowParts],
+ wires:{
+  gs:{n:'g',p:[[[170,150],[680,150],[680,135],[700,135]]]},
+  gb:{n:'g',p:[[[200,150],[200,325],[430,325]]],d:[[200,150]]},
+  pf:{n:'p',p:[[[170,60],[220,60]]]},
+  fs:{n:'p',p:[[[290,60],[700,60]]]},
+  ff4:{n:'p',p:[[[310,60],[310,275],[330,275]],[[390,275],[430,275]]],d:[[310,60]]},
+  bulk:{n:'p',cap:[640,105],big:1,p:[[[640,60],[640,97]]],p2:[[[640,113],[640,150]]],d:[[640,60],[640,150]]},
+  bi:{n:'g',p:[[[700,110],[690,110],[690,135]]],d:[[690,135]]},
+  ...lowWires,
+  di:{n:'s',p:[[[376,560],[376,650],[260,650],[260,200],[670,200],[670,85],[700,85]]]},
+  dig:{n:'g',p:[[[488,610],[488,665],[248,665],[248,188],[682,188],[682,135]]],d:[[488,610],[682,135]]},
+ },
+ steps:[
+  {t:'The whole mirror light',w:'*',d:'<p>Everything wired. Step through with <b>Next step</b>. The driver\'s mains side stays exactly as it is in the mirror.</p>'},
+  {t:'Measure the mirror driver first',parts:['psu','strip'],d:'<p>Connect only strip <b>+12V</b> and <b>GND</b> to the driver, switch on with the LEDs dark, and measure (DCV 50).</p><p class="warn">Continue only if it reads 12.6 V or less. Above that, stop and tell Claude: the WS2815 maximum is 13.5 V.</p>'},
+  {t:'Flash WLED onto the ESP32',parts:['esp'],d:'<p>USB only, nothing else connected, via install.wled.me. Unplug afterwards.</p>'},
+  {t:'Set the step-down converter to 5.0 V',parts:['buck'],d:'<p>Feed it 12 V, meter on OUT+/OUT−, screw counter-clockwise until halfway between 4 and 6 on DCV 10.</p>'},
+  {t:'Driver minus to strip GND',w:['gs'],d:'<p>Ground first. Driver <b>−</b> to the strip\'s <b>GND</b> (white wire, or as printed on the strip).</p>'},
+  {t:'Driver minus to converter IN−',w:['gb'],d:'<p>Second wire from driver − to LM2596 <b>IN−</b>.</p>'},
+  {t:'Driver plus into fuse F2',w:['pf'],d:'<p>Driver <b>+</b> into the <b>1.6 A</b> fuse holder.</p>'},
+  {t:'Fuse F2 to strip +12V',w:['fs'],d:'<p>F2 output to the strip\'s <b>+12V</b> (red).</p>'},
+  {t:'Fuse F2 to converter, through F4',w:['ff4'],d:'<p>From F2 output through the <b>1 A</b> fuse F4 to LM2596 <b>IN+</b>.</p>'},
+  {t:'470 µF capacitor at the strip start',w:['bulk'],d:'<p>Across +12V and GND, right at the strip\'s input.</p><p class="warn">The leg on the side with the stripe is minus: it goes to GND.</p>'},
+  {t:'Strip BI to GND',w:['bi'],d:'<p>The strip\'s <b>BI</b> (backup data in) at the first LED goes to GND. Check the labels printed on your strip.</p>'},
+  {t:'Converter OUT− to ESP32 GND',w:['bgesp'],d:'<p>LM2596 <b>OUT−</b> to ESP32 <b>GND</b>.</p>'},
+  {t:'Converter OUT+ to ESP32 VIN',w:['b5esp'],d:'<p>LM2596 <b>OUT+</b> (5.0 V) to ESP32 <b>VIN</b>. Never 3V3.</p>'},
+  {t:'Power the 74AHCT125',w:['b5chip','ccap','p7'],d:'<ul><li>5 V to <b>pin 14</b>, <b>pin 7</b> to GND.</li><li>0.1 µF ceramic from pin 14 to pin 7.</li></ul>'},
+  {t:'Tie off the unused chip pins',w:['ties'],d:'<ul><li><b>Pin 1</b> → GND.</li><li><b>Pins 4, 10, 13</b> → 5 V.</li><li><b>Pins 5, 9, 12</b> → GND.</li></ul>'},
+  {t:'10 kΩ pull-down on pin 2',w:['res'],d:'<p>10 kΩ from <b>pin 2</b> to GND, so the strip shows no garbage while the ESP32 boots.</p>'},
+  {t:'ESP32 D26 to chip pin 2',w:['d26'],d:'<p>ESP32 <b>D26</b> to 74AHCT125 <b>pin 2</b>.</p>'},
+  {t:'Chip pin 3 to strip DI',w:['di'],d:'<p>74AHCT125 <b>pin 3</b> to the strip\'s <b>DI</b> (green). Keep it as short as you can.</p>'},
+  {t:'GND wire alongside the data wire',w:['dig'],d:'<p>From chip <b>pin 7</b> a GND wire run right next to the DI wire, to the strip\'s GND. Twisting them together is ideal.</p>'},
+  {t:'Configure WLED before full brightness',w:'*',d:'<ul><li>LED Preferences: type <b>WS281x</b>, order <b>GRB</b>, length <b>126</b>, GPIO <b>26</b>.</li><li>Brightness limiter on: LED current custom <b>25 mA</b>, max current <b>550 mA</b>.</li><li>Measure the 12 V line current at full white, red, green and blue: each must stay <b>below 1.0 A</b>.</li></ul>'},
+ ]}
+};
+
+const svg=document.getElementById('dia');
+let cur='dining',step=0;
+try{const s=JSON.parse(localStorage.getItem('wiring-step')||'{}');if(L[s.l]){cur=s.l;step=Math.min(s.s|0,L[s.l].steps.length-1)}}catch(e){}
+
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pl=pts=>pts.map(p=>p.join(',')).join(' ');
+
+function partSVG(p,hl){
+ const st=hl?'stroke:var(--acc);stroke-width:3':'stroke:var(--edge);stroke-width:1.5';
+ let o='';
+ if(p.fuse){
+  o+=`<rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="12" style="fill:var(--part);${st}"/><text x="${p.x+p.w/2}" y="${p.y-6}" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">${p.fuse}</text>`;
+  return o;
+ }
+ o+=`<rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="8" style="fill:var(--part);${st}"/>`;
+ if(p.strip){
+  for(let i=0;i<Math.floor((p.w-70)/28);i++)o+=`<rect x="${p.x+50+i*28}" y="${p.y+p.h/2-8}" width="14" height="14" rx="2" fill="#ffd43b" stroke="#c99a00"/>`;
+  o+=`<text x="${p.x+p.w/2+15}" y="${p.y+20}" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">${p.strip}</text>`;
+ }
+ if(p.esp){
+  o+=`<rect x="${p.x+30}" y="${p.y+8}" width="${p.w-60}" height="34" rx="3" fill="none" stroke="var(--edge)"/><text x="${p.x+p.w/2}" y="${p.y+30}" text-anchor="middle" font-size="11" fill="var(--muted)">antenna</text>`;
+  for(let y=p.y+55;y<p.y+p.h-10;y+=15)if(![470,560,590].some(v=>Math.abs(v-y)<7))o+=`<circle cx="${p.x+8}" cy="${y}" r="2.5" fill="var(--edge)"/>`;
+  o+=`<rect x="${p.x+p.w/2-16}" y="${p.y+p.h-10}" width="32" height="14" rx="2" fill="var(--edge)"/><text x="${p.x+p.w/2}" y="${p.y+p.h-16}" text-anchor="middle" font-size="11" fill="var(--muted)">USB</text>`;
+ }
+ if(p.chip){
+  o+=`<path d="M${p.x} ${p.y+p.h/2-12} a12 12 0 0 1 0 24" style="fill:var(--bg);stroke:var(--edge)"/>`;
+  for(let n=1;n<=14;n++){const [x,y]=n<=7?bot(n):top(n);const ys=n<=7?540:430;
+   o+=`<line x1="${x}" y1="${ys}" x2="${x}" y2="${y}" stroke="var(--edge)" stroke-width="3"/><text x="${x}" y="${n<=7?527:449}" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">${n}</text>`;}
+ }
+ const lx=p.x+p.w/2, ly=p.chip?p.y+p.h/2+4:p.esp?p.y+p.h/2-10:p.y+(p.ly||28);
+ if(p.l&&!p.strip)p.l.forEach((s,i)=>o+=`<text x="${lx}" y="${ly+i*17}" text-anchor="middle" font-size="${i?12:14}" font-weight="${i?400:600}" fill="${i?'var(--muted)':'currentColor'}">${s}</text>`);
+ (p.t||[]).forEach(([n,x,y,a])=>{
+  const anc=a===1?'start':a===-1?'end':'middle',dx=a===1?8:a===-1?-8:0,dy=a===0?-8:4;
+  o+=`<circle cx="${x}" cy="${y}" r="4.5" fill="var(--bg)" stroke="currentColor" stroke-width="2"/><text x="${x+dx}" y="${y+dy}" text-anchor="${anc}" font-size="12.5" font-weight="600" fill="currentColor">${n}</text>`;
+ });
+ return o;
+}
+function wireSVG(w,mode){
+ const col=C[w.n],sw=mode==='hl'?6:2.6,op=mode==='future'?0.13:1;
+ let o=`<g opacity="${op}">`;
+ const lines=[...(w.p||[]),...(w.p2||[])];
+ if(mode==='hl')lines.forEach(p=>o+=`<polyline points="${pl(p)}" fill="none" stroke="var(--acc)" stroke-opacity=".28" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>`);
+ lines.forEach(p=>o+=`<polyline points="${pl(p)}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linejoin="round" stroke-linecap="round"/>`);
+ if(w.cap){const [x,y]=w.cap,h=w.big?8:8;
+  o+=`<line x1="${x-14}" y1="${y-h}" x2="${x+14}" y2="${y-h}" stroke="currentColor" stroke-width="3"/>`+(w.big?`<path d="M${x-14} ${y+h} q14 -8 28 0" fill="none" stroke="currentColor" stroke-width="3"/><text x="${x-20}" y="${y-12}" font-size="13" font-weight="600" fill="currentColor">+</text><text x="${x+18}" y="${y+4}" font-size="12" fill="currentColor">470 µF</text>`:`<line x1="${x-14}" y1="${y+h}" x2="${x+14}" y2="${y+h}" stroke="currentColor" stroke-width="3"/><text x="${x-18}" y="${y+4}" text-anchor="end" font-size="12" fill="currentColor">0.1 µF</text>`);}
+ if(w.res){const [x,y]=w.res;o+=`<rect x="${x-7}" y="${y}" width="14" height="30" rx="2" fill="var(--part)" stroke="currentColor" stroke-width="2"/><text x="${x+12}" y="${y+20}" font-size="12" fill="currentColor">10 kΩ</text>`;}
+ (w.tag||[]).forEach(([x,y,t])=>o+=`<text x="${x}" y="${y}" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">${t}</text>`);
+ if(w.tie)ties.forEach(([n,t,s])=>{const [x,y]=s==='b'?bot(n):top(n),y2=s==='b'?574:396,c=t==='5V'?C.v:C.g;
+  if(mode==='hl')o+=`<line x1="${x}" y1="${y}" x2="${x}" y2="${y2}" stroke="var(--acc)" stroke-opacity=".28" stroke-width="14"/>`;
+  o+=`<line x1="${x}" y1="${y}" x2="${x}" y2="${y2}" stroke="${c}" stroke-width="${sw}"/><text x="${x}" y="${s==='b'?588:391}" text-anchor="middle" font-size="11" font-weight="600" fill="${c}">${t}</text>`;});
+ (w.d||[]).forEach(([x,y])=>o+=`<circle cx="${x}" cy="${y}" r="${mode==='hl'?6:4.5}" fill="${col}"/>`);
+ return o+'</g>';
+}
+function render(){
+ const D=L[cur],S=D.steps[step];
+ const done=new Set();D.steps.slice(0,step).forEach(s=>Array.isArray(s.w)&&s.w.forEach(i=>done.add(i)));
+ const all=S.w==='*'||(step===D.steps.length-1);
+ let o='';
+ D.parts.forEach(p=>o+=partSVG(p,(S.parts||[]).includes(p.id)));
+ Object.entries(D.wires).forEach(([id,w])=>{
+  const mode=all?'done':Array.isArray(S.w)&&S.w.includes(id)?'hl':done.has(id)?'done':'future';
+  if(mode!=='hl')o+=wireSVG(w,mode);});
+ if(Array.isArray(S.w))S.w.forEach(id=>o+=wireSVG(D.wires[id],'hl'));
+ svg.innerHTML=o;
+ document.getElementById('count').textContent=`Step ${step} of ${D.steps.length-1}`;
+ document.getElementById('prog').style.width=(100*step/(D.steps.length-1))+'%';
+ document.getElementById('title').textContent=S.t;
+ document.getElementById('desc').innerHTML=S.d;
+ document.getElementById('prev').disabled=step===0;
+ document.getElementById('next').textContent=step===D.steps.length-1?'Start over':'Next step';
+ ['dining','mirror'].forEach(k=>document.getElementById('t-'+k).setAttribute('aria-pressed',k===cur));
+ try{localStorage.setItem('wiring-step',JSON.stringify({l:cur,s:step}))}catch(e){}
+}
+const go=d=>{const n=L[cur].steps.length;step=d>0&&step===n-1?0:Math.max(0,Math.min(n-1,step+d));render()};
+document.getElementById('next').addEventListener('click',()=>go(1));
+document.getElementById('prev').addEventListener('click',()=>go(-1));
+['dining','mirror'].forEach(k=>document.getElementById('t-'+k).addEventListener('click',()=>{cur=k;step=0;render()}));
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+render();
+}
+</script>
+</body>
+</html>
