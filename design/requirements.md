@@ -60,6 +60,7 @@ Nothing else is assumed.
 | D-03 | Maximum brightness required, and may firmware cap brightness/current? | Sizing PSU vs current limiting in software. | OPEN |
 | D-04 | Is the ESP32 powered from the same supply as the LEDs or via USB? | Grounding, regulator choice, back-feeding risk. | OPEN |
 | D-05 | Fusing and wire gauges already planned or owned? | Protection design. | OPEN |
+| D-06 | Must LED standby power be cut when the light is off (relay/MOSFET on the strip supply)? | Tutorials report notable standby draw for some strips (`sources/youtube/F33oj_lJlhQ/notes.md`). | OPEN |
 
 ### E. Controller (ESP32)
 
@@ -81,6 +82,7 @@ text answers E-01 to E-03.
 | F-03 | Any sensors or inputs (microphone, PIR, light sensor, buttons, rotary encoder)? | GPIO plan, ADC constraints. | OPEN |
 | F-04 | Behaviour on power-up and Wi-Fi loss? | Defaults, safe states. | OPEN |
 | F-05 | Should it integrate with Home Assistant (e.g. schedules, automations)? Is a Home Assistant server already running? | Owner supplied HA/WLED references (`sources/web/`); WLED integrates natively. | OPEN |
+| F-06 | Is a ready-made WLED controller (integrated regulator, level shifting, relay, fusing) acceptable instead of building around the owned ESP32 DevKit? | Shown as the simpler route in `sources/youtube/6AtTGjd1bj4/notes.md`; changes the scope of electrical design. | OPEN |
 
 ### G. Tools and environment
 
@@ -107,7 +109,7 @@ text answers E-01 to E-03.
 
 ## 4. Next inputs that unblock the most work
 
-1. The YouTube tutorial URLs (A-05, informs B and C).
+1. Which tutorial is closest to the intended result (A-05). All 7 are reviewed in `sources/youtube/SYNTHESIS.md`. They all use WLED with addressable strips.
 2. Photo of the ESP32 board (E-01..E-03).
 3. Intended purpose, size and location (A-01, A-02, C-01).
 4. Amazon listings for LEDs and PSU once chosen (B-05, D-02).
