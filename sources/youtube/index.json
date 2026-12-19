@@ -1,0 +1,114 @@
+{
+  "-pgU5KXqh7w": {
+    "id": "-pgU5KXqh7w",
+    "url": "https://www.youtube.com/watch?v=-pgU5KXqh7w",
+    "title": "WLED & Home Assistant: The Complete Setup & Automation Guide",
+    "status": "ingested",
+    "captions": {
+      "kind": "auto",
+      "lang": "en-orig"
+    },
+    "segments": 547,
+    "findings": 96,
+    "frames": 32,
+    "frame_error": null,
+    "notes": "notes.md",
+    "retrieved": "2026-12-19"
+  },
+  "6AtTGjd1bj4": {
+    "id": "6AtTGjd1bj4",
+    "url": "https://www.youtube.com/watch?v=6AtTGjd1bj4",
+    "title": "WLED mit 12 V & 24 V / Controller und ESP 32",
+    "status": "ingested",
+    "captions": {
+      "kind": "auto",
+      "lang": "de-orig"
+    },
+    "segments": 901,
+    "findings": 137,
+    "frames": 40,
+    "frame_error": null,
+    "notes": "notes.md",
+    "retrieved": "2026-12-19"
+  },
+  "F33oj_lJlhQ": {
+    "id": "F33oj_lJlhQ",
+    "url": "https://www.youtube.com/watch?v=F33oj_lJlhQ",
+    "title": "Alles um WLED -  GÜNSTIGE Smart-Home Beleuchtung SELBST bauen 🔥",
+    "status": "ingested",
+    "captions": {
+      "kind": "auto",
+      "lang": "de-orig"
+    },
+    "segments": 894,
+    "findings": 96,
+    "frames": 40,
+    "frame_error": null,
+    "notes": "notes.md",
+    "retrieved": "2026-12-19"
+  },
+  "TOEnFKLm9Sw": {
+    "id": "TOEnFKLm9Sw",
+    "url": "https://www.youtube.com/watch?v=TOEnFKLm9Sw",
+    "title": "How To Install WLED on an ESP32 Board and Connect / Control Addressable LEDs",
+    "status": "ingested",
+    "captions": {
+      "kind": "auto",
+      "lang": "en-orig"
+    },
+    "segments": 190,
+    "findings": 49,
+    "frames": 22,
+    "frame_error": null,
+    "notes": "notes.md",
+    "retrieved": "2026-12-19"
+  },
+  "eFPBkX-jPag": {
+    "id": "eFPBkX-jPag",
+    "url": "https://www.youtube.com/watch?v=eFPBkX-jPag",
+    "title": "How To Control LED Strip In Home Assistant Using WLED 🔥 | WS2812B LED | ESP32 & D1 Mini",
+    "status": "ingested",
+    "captions": {
+      "kind": "auto",
+      "lang": "en-orig"
+    },
+    "segments": 296,
+    "findings": 47,
+    "frames": 28,
+    "frame_error": null,
+    "notes": "notes.md",
+    "retrieved": "2026-12-19"
+  },
+  "exAWzMfmwQ8": {
+    "id": "exAWzMfmwQ8",
+    "url": "https://www.youtube.com/watch?v=exAWzMfmwQ8",
+    "title": "How to Set Up And Control Addressable LEDs - The ULTIMATE WLED Beginners Guide!",
+    "status": "ingested",
+    "captions": {
+      "kind": "auto",
+      "lang": "en-orig"
+    },
+    "segments": 425,
+    "findings": 80,
+    "frames": 40,
+    "frame_error": null,
+    "notes": "notes.md",
+    "retrieved": "2026-12-19"
+  },
+  "ulNlJqxUN0s": {
+    "id": "ulNlJqxUN0s",
+    "url": "https://www.youtube.com/watch?v=ulNlJqxUN0s",
+    "title": "ESP32 Projekt: Schöne LED-Streifen Lichteffekte, ganz einfach mit WLED erstellen",
+    "status": "ingested",
+    "captions": {
+      "kind": "auto",
+      "lang": "de-orig"
+    },
+    "segments": 329,
+    "findings": 17,
+    "frames": 19,
+    "frame_error": null,
+    "notes": "notes.md",
+    "retrieved": "2026-12-19"
+  }
+}

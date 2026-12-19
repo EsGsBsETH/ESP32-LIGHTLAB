@@ -1,0 +1,72 @@
+{
+  "id": "6AtTGjd1bj4",
+  "title": "WLED mit 12 V & 24 V / Controller und ESP 32",
+  "channel": "Dies & Das",
+  "channel_url": "https://www.youtube.com/channel/UCl0fHGL6sITToEM6KyZHxRw",
+  "uploader": "Dies & Das",
+  "upload_date": "2024-04-20",
+  "duration": 2148,
+  "language": "de",
+  "description": "Es ist oft Sinnvoll, seine LED-Projekt anstatt mit 5 V, mit 12 V oder 24 V zu betreiben. In diesem Video zeige ich euch 2 Wege dies umzusetzen. Einmal einen sehr einfachen mit einem fertigen Controller und einmal den alt bekannten Weg mit einem ESP 8266 / ESP 32.\n\nWie verbinde und installiere ich den ESP, auch für 12 V / 24 V?\n- Teil 1 - Die Hardware:\nhttps://www.youtube.com/watch?v=yWLANsJIvt4&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi\n- Teil 2 - Die Software:\nhttps://www.youtube.com/watch?v=sTvzEnFVyps&list=PLdhx5VkRBp1IOagWDPkID-YaEfqgXZfPi&index=2 \n_________________________________________________________________\nAlle Teile aus dem Video und mehr:\n🛒 Spannungswandler 12 V/24 V auf 5 V: https://amzn.to/444QuRX\n🛒 Level-Shifter: https://amzn.to/3w8BHcb\n🛒 Atom Controller: https://s.click.aliexpress.com/e/_DmljjPh\n🛒 ESP-32 Modul: https://amzn.to/3ODCCr4\n🛒 LED-Streifen COB 12V / 24V: https://amzn.to/3JpdZeS\n🛒 LED-Streifen COB 12V / 24V: https://s.click.aliexpress.com/e/_DllgVwB\n🛒 Wago Kabelverbinder: https://amzn.to/3Uau8Kf\n🛒 Litzen: https://amzn.to/3UoVw8B\n_________________________________________________________________\nEmpfohlene Produkte aus allen Bereichen:\n🛒 https://www.amazon.de/shop/diesdas\n_________________________________________________________________\nMeine YouTube Ausrüstung:\n🛒 Sony ZV-E10: https://amzn.to/3kmC3po\n🛒 Rode smartLav + Lavalier Mikrofon: https://amzn.to/3pFWFaY\n🛒 LED-Videoleuchten: https://amzn.to/3w2WdLs\n🛒 Lötstation: https://amzn.to/49PAapg\n_________________________________________________________________\n\nFalls euch das Video gefallen hat, würde ich mich über einen  👍 und ein Abo sehr freuen. Damit ihr keine weiteren Videos verpasst, aktiviert auch gleich die  🔔\n\n😘 Kanal abonnieren: https://bit.ly/3rfhwBH\n 📷 Instagram: https://www.instagram.com/diesudas_youtube/\n\n📋 Inhalt:\n00:00 - Worum es heute geht\n00:51 - Warum 12 V / 24 V?\n04:46 - 12 V / 24 V mit fertigem Controller\n14:34 - 12 V / 24 V mit ESP32 selbst bauen\n33:08 - Zusätzliche Bauteile / Der Schaltplan wird eingeblendet\n34:43 - Schlusswort und Ausschau auf nächstes Video\n\n\nAlle hier gelisteten Amazon und AliExpress Links, sind Affiliate Links. Wenn  ihr diese nutzt, bekomme ich beim Kauf eine kleine Provision. Ihr habt dadurch  keine Nachteile unterstützt aber meinen Kanal.\n\n#WLED #ESP32 #12V/24V",
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Worum es heute geht",
+      "end_time": 51
+    },
+    {
+      "start_time": 51,
+      "title": "Warum 12 V / 24 V?",
+      "end_time": 286
+    },
+    {
+      "start_time": 286,
+      "title": "12 V / 24 V mit fertigem Controller",
+      "end_time": 874
+    },
+    {
+      "start_time": 874,
+      "title": "12 V / 24 V mit ESP32 selbst bauen",
+      "end_time": 1988
+    },
+    {
+      "start_time": 1988,
+      "title": "Zusätzliche Bauteile / Der Schaltplan wird eingeblendet",
+      "end_time": 2083
+    },
+    {
+      "start_time": 2083,
+      "title": "Schlusswort und Ausschau auf nächstes Video",
+      "end_time": 2148
+    }
+  ],
+  "tags": [
+    "WLED",
+    "ESP32",
+    "ATHOM",
+    "12 VDC",
+    "24 VDC",
+    "DIY",
+    "WS 2811",
+    "WS 2812",
+    "WS 2815",
+    "Anleitung",
+    "Bauen",
+    "Basteln",
+    "Beleuchtung",
+    "LED Streifen"
+  ],
+  "url": "https://www.youtube.com/watch?v=6AtTGjd1bj4",
+  "source_url_as_given": "https://youtu.be/6AtTGjd1bj4",
+  "retrieved": "2026-12-19",
+  "manual_caption_langs": [],
+  "auto_caption_available": true,
+  "captions_used": {
+    "kind": "auto",
+    "lang": "de-orig"
+  },
+  "frames": {
+    "count": 40,
+    "error": null
+  }
+}

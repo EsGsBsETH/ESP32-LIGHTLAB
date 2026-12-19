@@ -1,0 +1,161 @@
+{
+  "id": "F33oj_lJlhQ",
+  "title": "Alles um WLED -  GÜNSTIGE Smart-Home Beleuchtung SELBST bauen 🔥",
+  "channel": "simon42",
+  "channel_url": "https://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g",
+  "uploader": "simon42",
+  "upload_date": "2025-03-19",
+  "duration": 1638,
+  "language": "de",
+  "description": "Du möchtest dein Zuhause mit smarter LED-Beleuchtung aufpeppen, ohne ein Vermögen auszugeben? In diesem Video zeige ich dir, wie du mit WLED günstige und leistungsstarke LED-Stripes selbst installierst & Effekte abspielst ✅\n\nHinweis: Wenn du keinen Bock auf Löten hast 👉 https://www.youtube.com/watch?v=nCZTEh2kASY\n\nVon der Auswahl der richtigen Hardware bis zur Einrichtung in Home Assistant - hier erfährst du alles, was du wissen musst! 🚀💡\n\n\n🔥 Reolink Frühlings-Deals! 🌸 Hol dir die neue Argus 4 Pro mit 4K, 180° & Farb-Nachtsicht – jetzt zum Top-Preis! 🚀 🛒  👉 https://go.simon42.com/Reolink_Fruehling_2025 *\n\n\n🔗 == Zum *Blog-Beitrag mit Hardware, Links* & noch mehr Infos =⇒ \nhttps://www.simon42.com/wled-tutorial/\n\n\n👑 Kanalmitglied werden = Mich unterstützten und exklusive Vorteile erhalten 🙏\nhttps://www.youtube.com/channel/UCiU--5PKQOMdfMTG7dTKc7g/join\n\n======== VIDEOS & PLAYLISTS ========\n📹 https://www.youtube.com/watch?v=WaCwT9DISDw\n📹 https://youtu.be/QnvircC22hU\n📹 https://www.youtube.com/watch?v=9YkICApObvo\n📹 https://www.youtube.com/watch?v=hZkJl8zMzII\n📹 https://youtu.be/KrZ2tXSNviY\n\n📋 https://www.youtube.com/playlist?list=PLnQ5CgUMCvdaSYdHGQoQBwIjVQJrzgFRl\n\n\n🛟 Du benötigst Hilfe bei Home Assistant Themen?\n→ https://community.simon42.com\n\n\n-- Kapitel 🎥 -- \n00:00 - Intro\n00:28 - Was ist WLED überhaupt?\n01:27 - Vorwissen zum Kanal simon42\n02:00 - Was sind adressierbare LED-Streifen?\n03:04 - Welche LED-Streifen gibt es?\n04:00 - Meine Wahl: WS2815 RGB-LED Streifen\n04:16 - Vorteile vom WS2815\n05:19 - Nachteile des WS2815\n06:13 - Hardware, LED-Stripes, Kabel & Co.\n06:52 - Welchen ESP sollte man nehmen?\n08:04 - Berechnung der LED-Anzahl und erforderlichen Kabel\n11:25 - Wichtiger Tipp für die Kabel\n12:19 - Reolink Argus 4 Pro\n13:53 - Flashen von WLED auf den ESP-Controller & Verkabelung\n15:07 - Kurzer Hinweis zum löten\n15:34 - Übersicht: Welche Teile brauch man zum verkabeln?\n16:23 - Verkabelung des ESP32 mit dem WS2815 Stripe für WLED\n19:47 - Relais anschließen\n21:12 - Warum so kompliziert?\n21:57 - Integration in Home Assistant\n26:37 - Outro\n\n\nBei den Links mit * handelt es sich um Partnerlinks (Werbung). Wenn du über diese Links einkaufst, erhalte ich eine kleine Provision & du unterstützt damit meinen Kanal, ohne dass sich für dich was am Preis ändert… Vielen Dank für deine Unterstützung 💙\n\n#homeassistant #smarthome #iot",
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Intro",
+      "end_time": 28
+    },
+    {
+      "start_time": 28,
+      "title": "Was ist WLED überhaupt?",
+      "end_time": 87
+    },
+    {
+      "start_time": 87,
+      "title": "Vorwissen zum Kanal simon42",
+      "end_time": 120
+    },
+    {
+      "start_time": 120,
+      "title": "Was sind adressierbare LED-Streifen?",
+      "end_time": 184
+    },
+    {
+      "start_time": 184,
+      "title": "Welche LED-Streifen gibt es?",
+      "end_time": 240
+    },
+    {
+      "start_time": 240,
+      "title": "Meine Wahl: WS2815 RGB-LED Streifen",
+      "end_time": 256
+    },
+    {
+      "start_time": 256,
+      "title": "Vorteile vom WS2815",
+      "end_time": 319
+    },
+    {
+      "start_time": 319,
+      "title": "Nachteile des WS2815",
+      "end_time": 373
+    },
+    {
+      "start_time": 373,
+      "title": "Hardware, LED-Stripes, Kabel & Co.",
+      "end_time": 412
+    },
+    {
+      "start_time": 412,
+      "title": "Welchen ESP sollte man nehmen?",
+      "end_time": 484
+    },
+    {
+      "start_time": 484,
+      "title": "Berechnung der LED-Anzahl und erforderlichen Kabel",
+      "end_time": 685
+    },
+    {
+      "start_time": 685,
+      "title": "Wichtiger Tipp für die Kabel",
+      "end_time": 739
+    },
+    {
+      "start_time": 739,
+      "title": "Reolink Argus 4 Pro",
+      "end_time": 833
+    },
+    {
+      "start_time": 833,
+      "title": "Flashen von WLED auf den ESP-Controller & Verkabelung",
+      "end_time": 907
+    },
+    {
+      "start_time": 907,
+      "title": "Kurzer Hinweis zum löten",
+      "end_time": 934
+    },
+    {
+      "start_time": 934,
+      "title": "Übersicht: Welche Teile brauch man zum verkabeln?",
+      "end_time": 983
+    },
+    {
+      "start_time": 983,
+      "title": "Verkabelung des ESP32 mit dem WS2815 Stripe für WLED",
+      "end_time": 1187
+    },
+    {
+      "start_time": 1187,
+      "title": "Relais anschließen",
+      "end_time": 1272
+    },
+    {
+      "start_time": 1272,
+      "title": "Warum so kompliziert?",
+      "end_time": 1317
+    },
+    {
+      "start_time": 1317,
+      "title": "Integration in Home Assistant",
+      "end_time": 1597
+    },
+    {
+      "start_time": 1597,
+      "title": "Outro",
+      "end_time": 1638
+    }
+  ],
+  "tags": [
+    "wled tutorial deutsch",
+    "ws2815",
+    "ws2811",
+    "ws2812b",
+    "ws2812b led strip",
+    "ws2812",
+    "ws2815 led strip",
+    "ws2815 wiring",
+    "ws2815 vs ws2812b",
+    "ws2815 controller",
+    "ws2815 white",
+    "wled",
+    "wled esp32",
+    "wled tutorial",
+    "wled controller",
+    "wled home assistant",
+    "wled setup",
+    "wled segments",
+    "wled projects",
+    "wled effects",
+    "wled ws2815",
+    "wled ws2811 12v",
+    "wled ws2815 wiring",
+    "homeassistant wled integration",
+    "wled controller homeassistant",
+    "home assistant",
+    "smart home 2024",
+    "Simon42"
+  ],
+  "url": "https://www.youtube.com/watch?v=F33oj_lJlhQ",
+  "source_url_as_given": "https://youtu.be/F33oj_lJlhQ",
+  "retrieved": "2026-12-19",
+  "manual_caption_langs": [],
+  "auto_caption_available": true,
+  "captions_used": {
+    "kind": "auto",
+    "lang": "de-orig"
+  },
+  "frames": {
+    "count": 40,
+    "error": null
+  }
+}

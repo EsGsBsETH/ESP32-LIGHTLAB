@@ -1,0 +1,429 @@
+# Transcript — How to Set Up And Control Addressable LEDs - The ULTIMATE WLED Beginners Guide!
+
+Source: https://www.youtube.com/watch?v=exAWzMfmwQ8 · Captions: auto en-orig
+
+- [00:00:01](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=1s) so there are a ton of amazing videos out
+- [00:00:01](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=1s) there on how to set up addressable LEDs
+- [00:00:03](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=3s) but if you're a beginner like I was a
+- [00:00:05](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=5s) couple years ago many of those tutorials
+- [00:00:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=7s) unfortunately went way over my head in
+- [00:00:08](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=8s) this video I'm going to go over the
+- [00:00:10](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=10s) complete steps on how to get up and
+- [00:00:11](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=11s) running but try to present it in a way
+- [00:00:12](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=12s) that's as simple stripped back and easy
+- [00:00:14](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=14s) to follow as possible to get started
+- [00:00:16](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=16s) you're going to need a micro USB cable
+- [00:00:18](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=18s) that supports data transfer and a wall
+- [00:00:20](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=20s) plug like you're seeing here now if you
+- [00:00:21](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=21s) don't have something like this laying
+- [00:00:22](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=22s) around at home I'll leave a link to
+- [00:00:23](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=23s) everything I'm using in the description
+- [00:00:25](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=25s) in case you wanted to follow along
+- [00:00:26](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=26s) exactly next I'll be using something
+- [00:00:28](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=28s) called an esp32 development board and
+- [00:00:30](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=30s) fortunately these are not expensive and
+- [00:00:32](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=32s) they're very easy to use but before we
+- [00:00:34](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=34s) can control the lights we're going to
+- [00:00:35](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=35s) install W LED on this module and if
+- [00:00:37](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=37s) you're not familiar with W LED it's by
+- [00:00:39](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=39s) far the most popular program out there
+- [00:00:41](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=41s) which allows you to control addressable
+- [00:00:42](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=42s) LEDs and the best part is it's
+- [00:00:44](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=44s) completely free so to get that set up go
+- [00:00:46](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=46s) ahead and plug the esp32 into one of
+- [00:00:48](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=48s) your computer's USB slots using the
+- [00:00:50](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=50s) micro USB
+- [00:00:59](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=59s) cable now pull up a web browser and type
+- [00:00:59](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=59s) in install
+- [00:01:00](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=60s) wed. me and you should come to a page
+- [00:01:02](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=62s) that looks like this it's going to
+- [00:01:04](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=64s) default to have the most recent version
+- [00:01:05](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=65s) of wld selected from the dropdown which
+- [00:01:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=67s) is what we want so we can now hit
+- [00:01:09](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=69s) install this white screen should
+- [00:01:11](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=71s) automatically pop up and this is where I
+- [00:01:12](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=72s) recommend you unplug and plug back in
+- [00:01:14](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=74s) the esp32 a couple times since you
+- [00:01:16](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=76s) should see something show up and
+- [00:01:17](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=77s) disappear which lets you know the
+- [00:01:19](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=79s) computer is recognizing the module
+- [00:01:21](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=81s) however if nothing happens when you
+- [00:01:22](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=82s) unplug it and plug it back in that means
+- [00:01:24](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=84s) either a your micro USB cable doesn't
+- [00:01:26](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=86s) support data or B your computer doesn't
+- [00:01:28](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=88s) have the driver installed so if nothing
+- [00:01:30](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=90s) is happening I first recommend trying to
+- [00:01:32](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=92s) install the driver to do this exit out
+- [00:01:34](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=94s) of the screen and click on no device
+- [00:01:35](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=95s) found and for the esp32 that I'm using
+- [00:01:38](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=98s) select
+- [00:01:39](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=99s) cp2102 you'll automatically be
+- [00:01:41](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=101s) redirected here go to downloads and
+- [00:01:43](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=103s) assuming you're running Windows 10 or 11
+- [00:01:46](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=106s) cp210x Universal Windows driver then
+- [00:01:48](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=108s) you'll have to choose a place for the
+- [00:01:49](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=109s) zip file to be downloaded once
+- [00:01:51](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=111s) downloaded go to the folder right click
+- [00:01:53](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=113s) on the zip file and extract all and
+- [00:01:55](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=115s) choose where you want it
+- [00:01:56](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=116s) extracted and finally go to the folder
+- [00:01:59](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=119s) where you sent the file right click on s
+- [00:02:01](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=121s) i l a b r.in NF and click install open
+- [00:02:05](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=125s) wait a moment and you're all set so
+- [00:02:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=127s) assuming your micro USB cable does
+- [00:02:09](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=129s) support data transfer when you unplug
+- [00:02:11](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=131s) and plug in the module you should now
+- [00:02:12](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=132s) see something similar to this show up as
+- [00:02:14](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=134s) an option to select click it and hit
+- [00:02:15](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=135s) connect the device dashboard should
+- [00:02:17](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=137s) appear where you're going to choose
+- [00:02:18](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=138s) install wled and again install it'll
+- [00:02:21](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=141s) probably take about a minute to go
+- [00:02:22](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=142s) through the process and once complete go
+- [00:02:24](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=144s) to
+- [00:02:25](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=145s) next here you certainly can configure
+- [00:02:27](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=147s) things to your home network but I'm
+- [00:02:28](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=148s) going to hold off doing this now now
+- [00:02:30](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=150s) since I want to go over this a little
+- [00:02:31](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=151s) bit later on tied in with something else
+- [00:02:33](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=153s) so for now I'm going to hit skip exit
+- [00:02:35](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=155s) out and then
+- [00:02:37](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=157s) unplug moving on let's go over what
+- [00:02:39](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=159s) could very well be the most confusing
+- [00:02:40](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=160s) part of the entire process if you're
+- [00:02:42](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=162s) just getting started and that's choosing
+- [00:02:43](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=163s) what LEDs to use now for almost every
+- [00:02:46](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=166s) project I've done I've either gone with
+- [00:02:47](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=167s) some ws2812b or sk6812 strips from BTF
+- [00:02:51](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=171s) lighting and I've yet to have a bad
+- [00:02:52](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=172s) experience and really the only
+- [00:02:54](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=174s) difference between these two strips is
+- [00:02:55](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=175s) that the SK 682s do have a separate
+- [00:02:57](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=177s) dedicated white LED built in for a
+- [00:02:59](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=179s) better quality white light than what the
+- [00:03:01](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=181s) Ws 20182 B strips can achieve now
+- [00:03:03](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=183s) another thing that could potentially
+- [00:03:05](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=185s) lead to confusion with LED strips
+- [00:03:06](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=186s) revolves around where exactly should you
+- [00:03:08](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=188s) buy them from I personally get mine from
+- [00:03:10](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=190s) Amazon since in the US it's usually one
+- [00:03:11](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=191s) or two day free shipping and free
+- [00:03:13](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=193s) returns but you do pay more compared to
+- [00:03:15](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=195s) getting them on AliExpress I will leave
+- [00:03:17](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=197s) links to both platforms but it's
+- [00:03:18](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=198s) important to note that AliExpress unlike
+- [00:03:21](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=201s) Amazon that allows me to link you
+- [00:03:22](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=202s) directly to a specific product and
+- [00:03:24](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=204s) variation AliExpress currently only lets
+- [00:03:26](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=206s) me link you to a specific product and
+- [00:03:28](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=208s) not the specific Vari of that product
+- [00:03:30](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=210s) I'll quickly show you what to look for
+- [00:03:32](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=212s) so you don't end up ordering the wrong
+- [00:03:33](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=213s) thing if you go the AliExpress route so
+- [00:03:35](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=215s) right now we're on the sk6812 product
+- [00:03:37](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=217s) page on AliExpress and if you remember
+- [00:03:39](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=219s) this is the version that has the
+- [00:03:40](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=220s) separate LED for a better quality white
+- [00:03:42](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=222s) light now this top part right here is
+- [00:03:44](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=224s) asking if you want that separate led to
+- [00:03:46](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=226s) be a cool white warm white or neutral
+- [00:03:48](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=228s) white I personally like the warm or
+- [00:03:50](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=230s) neutral the best and that is
+- [00:03:51](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=231s) traditionally what I end up going with
+- [00:03:53](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=233s) the next section is going to have you
+- [00:03:54](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=234s) choose the length of the strip the
+- [00:03:55](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=235s) number of LEDs that strip will have per
+- [00:03:57](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=237s) meter and if you want it to have any
+- [00:03:58](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=238s) water resistant coating or protection
+- [00:04:00](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=240s) ip30 is not water resistant and looks
+- [00:04:02](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=242s) like this and for anything inside not
+- [00:04:04](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=244s) around water this is what I'd use ip65
+- [00:04:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=247s) has a silicone coating over the LEDs and
+- [00:04:09](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=249s) is water resistant and something I would
+- [00:04:10](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=250s) use in the bathroom or near sink IP67 is
+- [00:04:13](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=253s) completely enclosed and considered
+- [00:04:15](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=255s) waterproof in case you ever need
+- [00:04:16](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=256s) something that calls for this level of
+- [00:04:18](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=258s) protection and finally you can choose
+- [00:04:19](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=259s) between a white or black strip depending
+- [00:04:21](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=261s) on your personal preference so in a
+- [00:04:23](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=263s) video if you hear me say I'm using a
+- [00:04:24](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=264s) warm White sk6812 Strip that's 5 m long
+- [00:04:28](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=268s) at 60 LEDs per meter with with an ip30
+- [00:04:30](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=270s) rating this is the one you'd order if
+- [00:04:31](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=271s) you wanted to buy the same thing now
+- [00:04:33](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=273s) there is a specific reason why I almost
+- [00:04:35](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=275s) always go with a strip that has 60 LEDs
+- [00:04:37](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=277s) per meter which I will cover later on in
+- [00:04:39](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=279s) this video now before moving on I want
+- [00:04:40](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=280s) to thank the sponsor of today's video
+- [00:04:42](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=282s) Aura so this is me signing up for their
+- [00:04:44](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=284s) free 14-day trial and during the setup
+- [00:04:46](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=286s) process one of the many things they do
+- [00:04:47](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=287s) is scan the internet for data Brokers
+- [00:04:49](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=289s) that have your personal information
+- [00:04:51](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=291s) these data Brokers then make a fortune
+- [00:04:53](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=293s) selling your information to spammers
+- [00:04:55](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=295s) scammers and other entities that want to
+- [00:04:56](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=296s) know more about you now Ora was able to
+- [00:04:58](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=298s) find 30 such instances of my personal
+- [00:05:00](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=300s) information being in the hands of these
+- [00:05:02](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=302s) companies then with one click Ora sends
+- [00:05:04](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=304s) out a notice to have my information
+- [00:05:06](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=306s) removed from their systems which they
+- [00:05:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=307s) are legally required to do when asked
+- [00:05:09](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=309s) their all-in-one platform offers anti
+- [00:05:11](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=311s) virus protection credit monitoring
+- [00:05:13](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=313s) credit lock financial transaction alerts
+- [00:05:15](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=315s) secure VPN identity protection parental
+- [00:05:18](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=318s) controls 24/7 us-based customer service
+- [00:05:20](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=320s) and much much more I'll leave a link in
+- [00:05:22](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=322s) the description for you to start your
+- [00:05:23](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=323s) own free 14-day trial so please make
+- [00:05:25](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=325s) sure to check them out thank you all so
+- [00:05:27](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=327s) much and now back to the video moving on
+- [00:05:29](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=329s) it's time to get our esp32 device that
+- [00:05:31](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=331s) now has W LED installed on it connected
+- [00:05:33](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=333s) to our LED strip there's a lot of
+- [00:05:35](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=335s) different ways you could go about doing
+- [00:05:36](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=336s) this but what I feel is the quickest and
+- [00:05:38](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=338s) easiest is to use something called
+- [00:05:39](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=339s) breadboard jumper wires these are going
+- [00:05:41](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=341s) to allow us to get everything set up
+- [00:05:42](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=342s) without having to do any cutting
+- [00:05:43](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=343s) stripping or soldering now the color of
+- [00:05:45](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=345s) these wires don't actually make any
+- [00:05:47](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=347s) difference but to make things easier to
+- [00:05:48](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=348s) follow I'll be using red to represent
+- [00:05:50](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=350s) voltage green for our data line and
+- [00:05:52](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=352s) white for the ground I'll first take the
+- [00:05:53](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=353s) esp32 and insert the female end of the
+- [00:05:56](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=356s) red jumper wire into the VIN pin of the
+- [00:05:58](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=358s) module like I'm doing here
+- [00:06:04](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=364s) I'll then take my white wire and connect
+- [00:06:04](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=364s) it to the g& D pin of the ESP right next
+- [00:06:06](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=366s) to our red
+- [00:06:13](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=373s) one and finally I'll use the green cable
+- [00:06:13](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=373s) and attach it to the D2 pin on the
+- [00:06:17](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=377s) module now that we have that set up
+- [00:06:19](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=379s) let's turn our attention back to the
+- [00:06:20](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=380s) LEDs this is a 5 m roll of ws2812b
+- [00:06:24](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=384s) lights that have 60 LEDs per meter and
+- [00:06:26](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=386s) an ip30 rating and every new strip you
+- [00:06:28](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=388s) get is going to look like this at at the
+- [00:06:29](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=389s) beginning right here is What's called
+- [00:06:30](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=390s) the jst connector that has the same red
+- [00:06:32](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=392s) green and white color scheme as the
+- [00:06:34](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=394s) jumper cables we Ed for the esp32 and
+- [00:06:36](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=396s) then you have additional red and white
+- [00:06:38](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=398s) wires hanging loose that I'll touch on
+- [00:06:39](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=399s) later but for now we're only going to
+- [00:06:40](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=400s) focus on the jst connector part now
+- [00:06:43](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=403s) since we color coordinated our wires
+- [00:06:44](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=404s) this is very easy to follow the red
+- [00:06:46](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=406s) jumper wire connected to the VIN pin on
+- [00:06:48](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=408s) our esp32 device will get plugged into
+- [00:06:50](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=410s) the slot on the jst connector going to
+- [00:06:52](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=412s) the red wire on the LED strip like I'm
+- [00:06:54](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=414s) doing
+- [00:06:59](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=419s) now then we can finish out by doing
+- [00:06:59](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=419s) green to green and finally white to
+- [00:07:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=427s) white at this point we can now go ahead
+- [00:07:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=427s) and fire up the esp32 using our micro
+- [00:07:09](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=429s) USB cable and charger once plugged in
+- [00:07:12](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=432s) and powered on open up your Wi-Fi menu
+- [00:07:13](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=433s) and look for the W leed-ap Network and
+- [00:07:16](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=436s) connect if it asks for a password type
+- [00:07:18](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=438s) in all lowercase w led12 3 4 and then
+- [00:07:21](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=441s) hit to the controls next go to configure
+- [00:07:24](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=444s) and then into LED
+- [00:07:25](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=445s) preferences now since we're powering
+- [00:07:27](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=447s) these lights directly from the micro USB
+- [00:07:29](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=449s) B Port these boards aren't designed to
+- [00:07:31](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=451s) handle a lot of current so make sure to
+- [00:07:32](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=452s) set your brightness limiter to 1,000
+- [00:07:34](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=454s) milliamps or below further down you can
+- [00:07:35](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=455s) select the type of Lights we have since
+- [00:07:37](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=457s) I'm using some ws2812b I can keep it at
+- [00:07:40](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=460s) the Ws 281 X but if we're using some SK
+- [00:07:43](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=463s) 682s like I mentioned earlier this is
+- [00:07:45](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=465s) where you could select those then input
+- [00:07:47](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=467s) the number of LEDs that you have I know
+- [00:07:49](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=469s) I have 5 m at 60 LEDs per meter so I
+- [00:07:51](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=471s) would take 5 multiplied by 60 which
+- [00:07:53](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=473s) gives me a total of 300 LEDs on this
+- [00:07:55](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=475s) strip and since we use the D2 pin on the
+- [00:07:57](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=477s) module for our data I have to enter two
+- [00:07:59](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=479s) in the gpio field right here hit save at
+- [00:08:03](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=483s) the top and all the lights should now be
+- [00:08:04](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=484s) on and ready to be controlled all while
+- [00:08:05](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=485s) never having to connect it to a separate
+- [00:08:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=487s) home Wi-Fi network this means it's a
+- [00:08:09](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=489s) perfect solution if you're ever wanted
+- [00:08:10](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=490s) to add some color at a cabin a festival
+- [00:08:13](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=493s) your bike a car or anywhere else that
+- [00:08:15](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=495s) doesn't have available Wi-Fi but if you
+- [00:08:17](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=497s) are at home and want to get these set up
+- [00:08:18](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=498s) to your home network go to configure and
+- [00:08:20](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=500s) Wi-Fi setup you can scan or enter in
+- [00:08:22](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=502s) your home network and then put in your
+- [00:08:24](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=504s) password and hit save and
+- [00:08:27](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=507s) connect next make sure your phone or
+- [00:08:29](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=509s) tablet gets reconnected back to your
+- [00:08:30](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=510s) home internet and download and install
+- [00:08:32](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=512s) the wled app at the top click the plus
+- [00:08:35](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=515s) icon and then discover lights it should
+- [00:08:36](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=516s) find the es device we just added so now
+- [00:08:38](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=518s) you can hit the check mark click on the
+- [00:08:40](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=520s) results and you should be taken to the
+- [00:08:41](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=521s) main screen it looks like they have a
+- [00:08:43](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=523s) nice Christmas background automatically
+- [00:08:44](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=524s) applied but if it is a little too noisy
+- [00:08:46](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=526s) go into configure user interface scroll
+- [00:08:48](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=528s) down to background opacity and change it
+- [00:08:50](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=530s) to zero and hit save so I will go over
+- [00:08:53](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=533s) some of my favorite animations and
+- [00:08:54](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=534s) effects later on with the studio lights
+- [00:08:56](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=536s) turned off so you can see better but for
+- [00:08:57](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=537s) now let's move on next I want to show
+- [00:08:59](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=539s) you how you can quickly modify this
+- [00:09:01](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=541s) setup if you wanted to add a little bit
+- [00:09:02](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=542s) more power and run these brighter than
+- [00:09:03](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=543s) the 1,000 milliamp brightness limiter I
+- [00:09:05](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=545s) currently have it set to go ahead and
+- [00:09:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=547s) unplug the micro USB cable then I'm
+- [00:09:09](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=549s) going to take the LEDs and if you
+- [00:09:10](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=550s) remember there are those two separate
+- [00:09:12](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=552s) red and white wires at the beginning
+- [00:09:13](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=553s) that I'm going to strip back like I'm
+- [00:09:14](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=554s) doing
+- [00:09:17](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=557s) now I picked up this 5volt 10 amp power
+- [00:09:19](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=559s) block and pretty much all these come
+- [00:09:21](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=561s) with this Barrel plug adapter that has
+- [00:09:22](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=562s) screw terminals for our positive and
+- [00:09:24](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=564s) negative
+- [00:09:25](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=565s) wires I'll insert the red wire from the
+- [00:09:27](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=567s) LED strip into the plus terminal and
+- [00:09:29](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=569s) then the white wire from the LED strip
+- [00:09:30](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=570s) into the negative terminal and make sure
+- [00:09:32](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=572s) to screw them down nice and
+- [00:09:34](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=574s) tight plug it in and with these type of
+- [00:09:37](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=577s) connectors they're generally rated for
+- [00:09:38](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=578s) around 5 amps so I'll change the limiter
+- [00:09:40](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=580s) to 4,000 mamps to keep it just a little
+- [00:09:42](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=582s) bit below this is going to allow our
+- [00:09:43](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=583s) lights to run brighter compared to our
+- [00:09:45](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=585s) previous example where we only use the
+- [00:09:47](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=587s) micro USB charger and for the last power
+- [00:09:50](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=590s) example I'll show you what you can do to
+- [00:09:51](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=591s) run these even brighter remove the red
+- [00:09:53](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=593s) and white wires from the barrel plug and
+- [00:09:54](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=594s) I'm going to strip them back a little
+- [00:09:55](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=595s) bit
+- [00:09:57](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=597s) more then to make things easy I'll
+- [00:10:00](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=600s) connect a waggo to each
+- [00:10:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=607s) wire next take the power supply that we
+- [00:10:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=607s) just used and cut off the barrel
+- [00:10:08](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=608s) connector piece right around here once
+- [00:10:10](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=610s) you strip back the outer black wire you
+- [00:10:12](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=612s) should see two smaller red and white
+- [00:10:13](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=613s) wires that you can also strip back to
+- [00:10:15](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=615s) look something like this then connect
+- [00:10:16](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=616s) the red voltage wire to our red
+- [00:10:18](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=618s) injection wire on the strip and then the
+- [00:10:19](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=619s) same with the white ground
+- [00:10:27](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=627s) wires now when powering things this way
+- [00:10:27](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=627s) I'll generally bump up my brightness to
+- [00:10:29](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=629s) 7,000 milliamps and I've never had any
+- [00:10:31](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=631s) issues now if everything I just went
+- [00:10:32](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=632s) over still seems extremely complex
+- [00:10:34](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=634s) that's okay thankfully there's some
+- [00:10:36](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=636s) awesome products that you can get that
+- [00:10:37](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=637s) turn this entire process into a plug-in
+- [00:10:39](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=639s) playay solution since they ship with
+- [00:10:41](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=641s) wled pre-installed so that all you need
+- [00:10:43](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=643s) to do is plug in your lights connected
+- [00:10:44](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=644s) to power and you're ready to go and I
+- [00:10:46](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=646s) already made a full length video going
+- [00:10:47](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=647s) over this particular controller that you
+- [00:10:49](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=649s) can check out if interested but before
+- [00:10:51](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=651s) moving on I'm going to go back and
+- [00:10:52](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=652s) reconnect our micro USB charger so make
+- [00:10:54](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=654s) sure to change the limiter back down to
+- [00:10:56](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=656s) 1,000 milliamps and keep the waggle
+- [00:10:58](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=658s) connectors on the injection wires since
+- [00:11:00](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=660s) otherwise they'd be exposed so next I
+- [00:11:02](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=662s) want to bring up how to best diffuse
+- [00:11:03](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=663s) LEDs since very few applications call
+- [00:11:05](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=665s) for you to be looking directly at the
+- [00:11:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=667s) lights now this goes back to what I
+- [00:11:08](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=668s) mentioned before as to why I generally
+- [00:11:10](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=670s) use strips that have 60 LEDs per meter
+- [00:11:12](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=672s) the reason is because strips that only
+- [00:11:13](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=673s) have 30 LEDs per meter are nearly
+- [00:11:15](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=675s) impossible to perfectly diffuse since
+- [00:11:17](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=677s) the lights are too far spaced out
+- [00:11:18](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=678s) leaving you with what's commonly
+- [00:11:19](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=679s) referred to as hotpots and for Led
+- [00:11:21](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=681s) strips that have 100 or more dials per
+- [00:11:23](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=683s) meter while they do look awesome they
+- [00:11:24](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=684s) require too much power especially if
+- [00:11:26](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=686s) you're considering doing a big install
+- [00:11:28](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=688s) so 60 is the Sweet Spot while it's still
+- [00:11:30](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=690s) not common there are two diffuser
+- [00:11:31](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=691s) channels I found that'll perfectly
+- [00:11:33](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=693s) diffuse an LED strip that has 60 pixels
+- [00:11:35](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=695s) per meter the first one I have here is
+- [00:11:36](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=696s) my favorite because you can get them in
+- [00:11:38](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=698s) one or 2 meter long sections making it
+- [00:11:39](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=699s) easier for larger installs plus they
+- [00:11:41](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=701s) come in different colors now these are
+- [00:11:43](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=703s) what I've used in many of my projects
+- [00:11:44](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=704s) including my gaming room that I recently
+- [00:11:46](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=706s) built and I did make a video of that
+- [00:11:47](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=707s) entire process that I'll leave a link
+- [00:11:48](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=708s) for in the description that you can
+- [00:11:50](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=710s) check out if interested and second is a
+- [00:11:52](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=712s) corner profile that comes in 1 or 2 m
+- [00:11:53](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=713s) long sections I use this to make a
+- [00:11:55](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=715s) couple Corner floor lamps but it would
+- [00:11:57](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=717s) also be great for putting around the
+- [00:11:58](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=718s) perimeter of your ceiling
+- [00:11:59](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=719s) next I want to show you how these LEDs
+- [00:12:01](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=721s) look using only the micro USB power
+- [00:12:03](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=723s) option in one of these diffuser channels
+- [00:12:05](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=725s) now you could use the clips that they
+- [00:12:06](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=726s) come with but I'll be using some 3M
+- [00:12:07](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=727s) sticky pads and I would probably use
+- [00:12:09](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=729s) something bigger than the ones I'm using
+- [00:12:10](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=730s) here but this is all I had at the moment
+- [00:12:12](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=732s) and I always put these at a slight angle
+- [00:12:14](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=734s) like you're seeing here because if I
+- [00:12:15](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=735s) ever want to take them down I can pull
+- [00:12:16](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=736s) on the little exposed tab to easily
+- [00:12:18](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=738s) remove them without ripping the paint
+- [00:12:19](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=739s) off my wall next I'm going to go ahead
+- [00:12:21](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=741s) and attach these profiles right above my
+- [00:12:23](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=743s) baseboard underneath my gaming setup and
+- [00:12:25](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=745s) once it's up I can stick my ws2812b LEDs
+- [00:12:28](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=748s) in the profile then snap on the diffuser
+- [00:12:36](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=756s) cover now I did end up using about 250
+- [00:12:36](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=756s) of the 300 LED so I went in and updated
+- [00:12:39](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=759s) the LED field and once that's done I can
+- [00:12:40](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=760s) get everything fired up and from here
+- [00:12:42](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=762s) I'll go through just a couple of my
+- [00:12:43](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=763s) favorite animations but if you're
+- [00:12:45](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=765s) wanting a more complete breakdown of the
+- [00:12:46](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=766s) W LED program I made a video going over
+- [00:12:49](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=769s) some of the best effects and settings
+- [00:12:50](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=770s) that I highly recommend checking out if
+- [00:12:52](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=772s) you're curious to learn a little bit
+- [00:12:53](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=773s) more so that about does it for this one
+- [00:12:55](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=775s) but I hope after watching the video you
+- [00:12:56](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=776s) realize that a it doesn't look that
+- [00:12:58](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=778s) difficult to do and B you'll have the
+- [00:13:00](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=780s) confidence to try doing it yourself
+- [00:13:02](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=782s) thank you all for watching and as always
+- [00:13:03](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=783s) I hope you have a blessed
+- [00:13:27](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=807s) [Music]
+- [00:13:27](https://www.youtube.com/watch?v=exAWzMfmwQ8&t=807s) day

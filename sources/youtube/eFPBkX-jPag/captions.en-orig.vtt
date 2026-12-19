@@ -1,0 +1,2368 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.120 --> 00:00:01.750 align:start position:0%
+ 
+hey<00:00:00.280><c> folks</c><00:00:00.680><c> and</c><00:00:00.840><c> welcome</c><00:00:01.240><c> back</c><00:00:01.480><c> and</c><00:00:01.599><c> in</c>
+
+00:00:01.750 --> 00:00:01.760 align:start position:0%
+hey folks and welcome back and in
+ 
+
+00:00:01.760 --> 00:00:03.470 align:start position:0%
+hey folks and welcome back and in
+today's<00:00:02.120><c> video</c><00:00:02.320><c> we'll</c><00:00:02.520><c> be</c><00:00:02.679><c> looking</c><00:00:02.960><c> at</c><00:00:03.240><c> how</c>
+
+00:00:03.470 --> 00:00:03.480 align:start position:0%
+today's video we'll be looking at how
+ 
+
+00:00:03.480 --> 00:00:06.030 align:start position:0%
+today's video we'll be looking at how
+actually<00:00:03.800><c> we</c><00:00:03.919><c> can</c><00:00:04.160><c> control</c><00:00:04.640><c> this</c><00:00:04.880><c> LED</c><00:00:05.319><c> strip</c>
+
+00:00:06.030 --> 00:00:06.040 align:start position:0%
+actually we can control this LED strip
+ 
+
+00:00:06.040 --> 00:00:07.590 align:start position:0%
+actually we can control this LED strip
+using<00:00:06.399><c> home</c><00:00:06.680><c> assistant</c><00:00:07.160><c> with</c><00:00:07.319><c> something</c>
+
+00:00:07.590 --> 00:00:07.600 align:start position:0%
+using home assistant with something
+ 
+
+00:00:07.600 --> 00:00:10.110 align:start position:0%
+using home assistant with something
+called<00:00:07.839><c> as</c><00:00:08.120><c> W</c><00:00:08.400><c> LED</c><00:00:09.200><c> so</c><00:00:09.360><c> for</c><00:00:09.599><c> this</c><00:00:09.719><c> we'll</c><00:00:09.960><c> be</c>
+
+00:00:10.110 --> 00:00:10.120 align:start position:0%
+called as W LED so for this we'll be
+ 
+
+00:00:10.120 --> 00:00:12.990 align:start position:0%
+called as W LED so for this we'll be
+using<00:00:10.519><c> this</c><00:00:10.679><c> chip</c><00:00:10.960><c> called</c><00:00:11.200><c> as</c><00:00:11.400><c> D1</c><00:00:11.880><c> mini</c><00:00:12.679><c> but</c>
+
+00:00:12.990 --> 00:00:13.000 align:start position:0%
+using this chip called as D1 mini but
+ 
+
+00:00:13.000 --> 00:00:16.189 align:start position:0%
+using this chip called as D1 mini but
+you<00:00:13.120><c> can</c><00:00:13.360><c> also</c><00:00:13.639><c> use</c><00:00:13.839><c> an</c><00:00:14.440><c> esp32</c><00:00:15.440><c> this</c><00:00:15.639><c> setup</c><00:00:16.080><c> is</c>
+
+00:00:16.189 --> 00:00:16.199 align:start position:0%
+you can also use an esp32 this setup is
+ 
+
+00:00:16.199 --> 00:00:18.390 align:start position:0%
+you can also use an esp32 this setup is
+the<00:00:16.359><c> same</c><00:00:16.600><c> for</c><00:00:16.920><c> both</c><00:00:17.199><c> these</c><00:00:17.359><c> chips</c><00:00:17.920><c> finally</c><00:00:18.279><c> we</c>
+
+00:00:18.390 --> 00:00:18.400 align:start position:0%
+the same for both these chips finally we
+ 
+
+00:00:18.400 --> 00:00:19.990 align:start position:0%
+the same for both these chips finally we
+will<00:00:18.600><c> look</c><00:00:18.760><c> into</c><00:00:19.080><c> this</c><00:00:19.279><c> project</c><00:00:19.600><c> that</c><00:00:19.720><c> I</c><00:00:19.840><c> was</c>
+
+00:00:19.990 --> 00:00:20.000 align:start position:0%
+will look into this project that I was
+ 
+
+00:00:20.000 --> 00:00:22.710 align:start position:0%
+will look into this project that I was
+working<00:00:20.279><c> on</c><00:00:20.720><c> in</c><00:00:20.920><c> which</c><00:00:21.199><c> I</c><00:00:21.320><c> used</c><00:00:21.680><c> wled</c><00:00:22.519><c> to</c>
+
+00:00:22.710 --> 00:00:22.720 align:start position:0%
+working on in which I used wled to
+ 
+
+00:00:22.720 --> 00:00:25.189 align:start position:0%
+working on in which I used wled to
+control<00:00:23.080><c> an</c><00:00:23.240><c> LED</c><00:00:23.599><c> strip</c><00:00:24.359><c> and</c><00:00:24.560><c> let's</c><00:00:24.720><c> see</c><00:00:25.000><c> how</c>
+
+00:00:25.189 --> 00:00:25.199 align:start position:0%
+control an LED strip and let's see how
+ 
+
+00:00:25.199 --> 00:00:28.950 align:start position:0%
+control an LED strip and let's see how
+it<00:00:25.359><c> looks</c><00:00:25.680><c> like</c><00:00:26.240><c> so</c><00:00:26.439><c> with</c><00:00:26.640><c> this</c><00:00:27.279><c> let's</c><00:00:27.560><c> get</c>
+
+00:00:28.950 --> 00:00:28.960 align:start position:0%
+it looks like so with this let's get
+ 
+
+00:00:28.960 --> 00:00:33.560 align:start position:0%
+it looks like so with this let's get
+started
+
+00:00:33.560 --> 00:00:33.570 align:start position:0%
+ 
+ 
+
+00:00:33.570 --> 00:00:35.470 align:start position:0%
+ 
+[Music]
+
+00:00:35.470 --> 00:00:35.480 align:start position:0%
+[Music]
+ 
+
+00:00:35.480 --> 00:00:37.270 align:start position:0%
+[Music]
+so<00:00:35.640><c> today</c><00:00:35.879><c> we'll</c><00:00:36.079><c> be</c><00:00:36.239><c> looking</c><00:00:36.480><c> into</c><00:00:36.760><c> this</c><00:00:36.960><c> W</c>
+
+00:00:37.270 --> 00:00:37.280 align:start position:0%
+so today we'll be looking into this W
+ 
+
+00:00:37.280 --> 00:00:39.310 align:start position:0%
+so today we'll be looking into this W
+LED<00:00:37.680><c> project</c><00:00:38.280><c> with</c><00:00:38.480><c> which</c><00:00:38.640><c> we</c><00:00:38.760><c> can</c><00:00:38.960><c> control</c>
+
+00:00:39.310 --> 00:00:39.320 align:start position:0%
+LED project with which we can control
+ 
+
+00:00:39.320 --> 00:00:42.830 align:start position:0%
+LED project with which we can control
+our<00:00:39.480><c> LEDs</c><00:00:40.360><c> now</c><00:00:40.640><c> it</c><00:00:40.840><c> supports</c><00:00:41.520><c> this</c><00:00:42.239><c> individual</c>
+
+00:00:42.830 --> 00:00:42.840 align:start position:0%
+our LEDs now it supports this individual
+ 
+
+00:00:42.840 --> 00:00:44.830 align:start position:0%
+our LEDs now it supports this individual
+addressable<00:00:43.480><c> LEDs</c><00:00:44.039><c> which</c><00:00:44.239><c> of</c><00:00:44.520><c> this</c>
+
+00:00:44.830 --> 00:00:44.840 align:start position:0%
+addressable LEDs which of this
+ 
+
+00:00:44.840 --> 00:00:46.990 align:start position:0%
+addressable LEDs which of this
+particular<00:00:45.320><c> type</c><00:00:45.520><c> so</c><00:00:45.719><c> ws</c>
+
+00:00:46.990 --> 00:00:47.000 align:start position:0%
+particular type so ws
+ 
+
+00:00:47.000 --> 00:00:49.069 align:start position:0%
+particular type so ws
+2812b
+
+00:00:49.069 --> 00:00:49.079 align:start position:0%
+2812b
+ 
+
+00:00:49.079 --> 00:00:53.750 align:start position:0%
+2812b
+ws2811<00:00:50.079><c> and</c><00:00:50.360><c> SK</c><00:00:51.440><c> 6812</c><00:00:52.440><c> LEDs</c><00:00:53.039><c> so</c><00:00:53.280><c> these</c><00:00:53.440><c> are</c>
+
+00:00:53.750 --> 00:00:53.760 align:start position:0%
+ws2811 and SK 6812 LEDs so these are
+ 
+
+00:00:53.760 --> 00:00:56.229 align:start position:0%
+ws2811 and SK 6812 LEDs so these are
+individual<00:00:54.440><c> addressable</c><00:00:55.079><c> LEDs</c><00:00:55.719><c> that</c><00:00:56.000><c> this</c>
+
+00:00:56.229 --> 00:00:56.239 align:start position:0%
+individual addressable LEDs that this
+ 
+
+00:00:56.239 --> 00:00:58.709 align:start position:0%
+individual addressable LEDs that this
+particular<00:00:56.680><c> project</c><00:00:57.039><c> supports</c><00:00:58.039><c> so</c><00:00:58.239><c> here</c><00:00:58.559><c> I</c>
+
+00:00:58.709 --> 00:00:58.719 align:start position:0%
+particular project supports so here I
+ 
+
+00:00:58.719 --> 00:01:00.509 align:start position:0%
+particular project supports so here I
+have<00:00:58.920><c> this</c><00:00:59.120><c> particular</c><00:00:59.480><c> strip</c><00:01:00.039><c> which</c><00:01:00.239><c> has</c>
+
+00:01:00.509 --> 00:01:00.519 align:start position:0%
+have this particular strip which has
+ 
+
+00:01:00.519 --> 00:01:01.389 align:start position:0%
+have this particular strip which has
+this
+
+00:01:01.389 --> 00:01:01.399 align:start position:0%
+this
+ 
+
+00:01:01.399 --> 00:01:04.350 align:start position:0%
+this
+2812b<00:01:02.399><c> LEDs</c><00:01:03.039><c> here</c><00:01:03.680><c> and</c><00:01:03.960><c> these</c><00:01:04.119><c> are</c>
+
+00:01:04.350 --> 00:01:04.360 align:start position:0%
+2812b LEDs here and these are
+ 
+
+00:01:04.360 --> 00:01:05.990 align:start position:0%
+2812b LEDs here and these are
+individually<00:01:04.920><c> addressable</c><00:01:05.479><c> so</c><00:01:05.680><c> that's</c><00:01:05.840><c> the</c>
+
+00:01:05.990 --> 00:01:06.000 align:start position:0%
+individually addressable so that's the
+ 
+
+00:01:06.000 --> 00:01:08.469 align:start position:0%
+individually addressable so that's the
+reason<00:01:06.280><c> you</c><00:01:06.400><c> can</c><00:01:06.600><c> see</c><00:01:06.880><c> here</c><00:01:07.479><c> you</c><00:01:07.600><c> can</c><00:01:07.920><c> cut</c><00:01:08.119><c> out</c>
+
+00:01:08.469 --> 00:01:08.479 align:start position:0%
+reason you can see here you can cut out
+ 
+
+00:01:08.479 --> 00:01:10.910 align:start position:0%
+reason you can see here you can cut out
+these<00:01:08.720><c> LEDs</c><00:01:09.280><c> at</c><00:01:09.520><c> this</c><00:01:09.720><c> particular</c><00:01:10.400><c> location</c>
+
+00:01:10.910 --> 00:01:10.920 align:start position:0%
+these LEDs at this particular location
+ 
+
+00:01:10.920 --> 00:01:14.550 align:start position:0%
+these LEDs at this particular location
+here<00:01:11.320><c> now</c><00:01:11.560><c> this</c><00:01:11.680><c> is</c><00:01:11.880><c> a</c><00:01:12.119><c> 1</c><00:01:12.439><c> m</c><00:01:13.119><c> 30</c><00:01:13.520><c> LED</c><00:01:14.000><c> strip</c><00:01:14.400><c> that</c>
+
+00:01:14.550 --> 00:01:14.560 align:start position:0%
+here now this is a 1 m 30 LED strip that
+ 
+
+00:01:14.560 --> 00:01:17.710 align:start position:0%
+here now this is a 1 m 30 LED strip that
+we<00:01:14.759><c> have</c><00:01:15.040><c> here</c><00:01:15.960><c> so</c><00:01:16.200><c> now</c><00:01:16.960><c> how</c><00:01:17.159><c> you</c><00:01:17.280><c> need</c><00:01:17.479><c> to</c>
+
+00:01:17.710 --> 00:01:17.720 align:start position:0%
+we have here so now how you need to
+ 
+
+00:01:17.720 --> 00:01:20.230 align:start position:0%
+we have here so now how you need to
+actually<00:01:18.040><c> connect</c><00:01:18.520><c> this</c><00:01:18.840><c> is</c><00:01:19.080><c> that</c><00:01:19.799><c> you</c><00:01:19.960><c> will</c>
+
+00:01:20.230 --> 00:01:20.240 align:start position:0%
+actually connect this is that you will
+ 
+
+00:01:20.240 --> 00:01:22.830 align:start position:0%
+actually connect this is that you will
+have<00:01:20.400><c> to</c><00:01:20.680><c> actually</c><00:01:21.400><c> connect</c><00:01:21.840><c> this</c><00:01:22.159><c> from</c><00:01:22.600><c> this</c>
+
+00:01:22.830 --> 00:01:22.840 align:start position:0%
+have to actually connect this from this
+ 
+
+00:01:22.840 --> 00:01:24.990 align:start position:0%
+have to actually connect this from this
+direction<00:01:23.280><c> so</c><00:01:23.720><c> if</c><00:01:23.920><c> you</c><00:01:24.079><c> see</c><00:01:24.400><c> here</c><00:01:24.759><c> there's</c>
+
+00:01:24.990 --> 00:01:25.000 align:start position:0%
+direction so if you see here there's
+ 
+
+00:01:25.000 --> 00:01:26.630 align:start position:0%
+direction so if you see here there's
+this<00:01:25.240><c> small</c><00:01:25.600><c> Arrow</c><00:01:25.960><c> telling</c><00:01:26.240><c> you</c><00:01:26.439><c> the</c>
+
+00:01:26.630 --> 00:01:26.640 align:start position:0%
+this small Arrow telling you the
+ 
+
+00:01:26.640 --> 00:01:28.990 align:start position:0%
+this small Arrow telling you the
+direction<00:01:27.079><c> of</c><00:01:27.240><c> the</c><00:01:27.400><c> signal</c><00:01:28.240><c> and</c><00:01:28.520><c> this</c><00:01:28.640><c> is</c><00:01:28.840><c> the</c>
+
+00:01:28.990 --> 00:01:29.000 align:start position:0%
+direction of the signal and this is the
+ 
+
+00:01:29.000 --> 00:01:32.710 align:start position:0%
+direction of the signal and this is the
+side<00:01:29.280><c> that</c><00:01:29.400><c> we</c><00:01:29.479><c> will</c><00:01:30.119><c> connected</c><00:01:30.600><c> to</c><00:01:30.840><c> a</c><00:01:31.600><c> D1</c><00:01:32.119><c> mini</c>
+
+00:01:32.710 --> 00:01:32.720 align:start position:0%
+side that we will connected to a D1 mini
+ 
+
+00:01:32.720 --> 00:01:35.069 align:start position:0%
+side that we will connected to a D1 mini
+so<00:01:32.880><c> we</c><00:01:33.000><c> will</c><00:01:33.159><c> be</c><00:01:33.360><c> using</c><00:01:33.799><c> the</c><00:01:34.000><c> D1</c><00:01:34.439><c> mini</c><00:01:34.840><c> which</c><00:01:34.960><c> is</c>
+
+00:01:35.069 --> 00:01:35.079 align:start position:0%
+so we will be using the D1 mini which is
+ 
+
+00:01:35.079 --> 00:01:37.270 align:start position:0%
+so we will be using the D1 mini which is
+a<00:01:35.240><c> modified</c><00:01:35.720><c> version</c><00:01:36.000><c> of</c><00:01:36.159><c> the</c>
+
+00:01:37.270 --> 00:01:37.280 align:start position:0%
+a modified version of the
+ 
+
+00:01:37.280 --> 00:01:39.990 align:start position:0%
+a modified version of the
+esp8266<00:01:38.280><c> it</c><00:01:38.479><c> only</c><00:01:38.840><c> supports</c><00:01:39.320><c> Wi-Fi</c><00:01:39.680><c> it</c><00:01:39.799><c> does</c>
+
+00:01:39.990 --> 00:01:40.000 align:start position:0%
+esp8266 it only supports Wi-Fi it does
+ 
+
+00:01:40.000 --> 00:01:43.109 align:start position:0%
+esp8266 it only supports Wi-Fi it does
+not<00:01:40.240><c> have</c><00:01:40.399><c> any</c><00:01:40.640><c> Bluetooth</c><00:01:41.399><c> the</c><00:01:41.640><c> esp32</c><00:01:42.640><c> one</c>
+
+00:01:43.109 --> 00:01:43.119 align:start position:0%
+not have any Bluetooth the esp32 one
+ 
+
+00:01:43.119 --> 00:01:45.230 align:start position:0%
+not have any Bluetooth the esp32 one
+supports<00:01:43.720><c> Bluetooth</c><00:01:44.280><c> as</c><00:01:44.399><c> well</c><00:01:44.520><c> as</c><00:01:44.680><c> Wi-Fi</c><00:01:45.040><c> so</c>
+
+00:01:45.230 --> 00:01:45.240 align:start position:0%
+supports Bluetooth as well as Wi-Fi so
+ 
+
+00:01:45.240 --> 00:01:47.550 align:start position:0%
+supports Bluetooth as well as Wi-Fi so
+this<00:01:45.320><c> one</c><00:01:45.520><c> supports</c><00:01:45.920><c> only</c><00:01:46.280><c> Wi-Fi</c><00:01:47.040><c> and</c><00:01:47.360><c> that's</c>
+
+00:01:47.550 --> 00:01:47.560 align:start position:0%
+this one supports only Wi-Fi and that's
+ 
+
+00:01:47.560 --> 00:01:49.630 align:start position:0%
+this one supports only Wi-Fi and that's
+more<00:01:47.759><c> than</c><00:01:47.960><c> enough</c><00:01:48.159><c> for</c><00:01:48.320><c> our</c><00:01:48.520><c> case</c><00:01:48.840><c> right</c><00:01:49.000><c> now</c>
+
+00:01:49.630 --> 00:01:49.640 align:start position:0%
+more than enough for our case right now
+ 
+
+00:01:49.640 --> 00:01:51.310 align:start position:0%
+more than enough for our case right now
+so<00:01:49.799><c> let's</c><00:01:50.040><c> look</c><00:01:50.200><c> at</c><00:01:50.360><c> how</c><00:01:50.520><c> we</c><00:01:50.640><c> have</c><00:01:50.759><c> to</c><00:01:50.880><c> do</c><00:01:51.119><c> these</c>
+
+00:01:51.310 --> 00:01:51.320 align:start position:0%
+so let's look at how we have to do these
+ 
+
+00:01:51.320 --> 00:01:54.069 align:start position:0%
+so let's look at how we have to do these
+particular<00:01:51.719><c> connections</c><00:01:52.320><c> now</c><00:01:52.960><c> so</c><00:01:53.600><c> let's</c><00:01:53.920><c> go</c>
+
+00:01:54.069 --> 00:01:54.079 align:start position:0%
+particular connections now so let's go
+ 
+
+00:01:54.079 --> 00:01:56.670 align:start position:0%
+particular connections now so let's go
+to<00:01:54.240><c> this</c><00:01:54.439><c> diagram</c><00:01:55.000><c> here</c><00:01:55.640><c> so</c><00:01:55.880><c> this</c><00:01:56.000><c> is</c><00:01:56.119><c> the</c><00:01:56.280><c> D1</c>
+
+00:01:56.670 --> 00:01:56.680 align:start position:0%
+to this diagram here so this is the D1
+ 
+
+00:01:56.680 --> 00:01:58.469 align:start position:0%
+to this diagram here so this is the D1
+mini<00:01:57.079><c> that</c><00:01:57.240><c> I</c><00:01:57.399><c> have</c><00:01:57.920><c> and</c><00:01:58.039><c> I'm</c><00:01:58.200><c> going</c><00:01:58.320><c> to</c>
+
+00:01:58.469 --> 00:01:58.479 align:start position:0%
+mini that I have and I'm going to
+ 
+
+00:01:58.479 --> 00:02:00.670 align:start position:0%
+mini that I have and I'm going to
+connect<00:01:58.920><c> the</c><00:01:59.159><c> 5V</c><00:01:59.640><c> from</c><00:01:59.840><c> from</c><00:02:00.079><c> here</c><00:02:00.399><c> I'm</c><00:02:00.520><c> going</c>
+
+00:02:00.670 --> 00:02:00.680 align:start position:0%
+connect the 5V from from here I'm going
+ 
+
+00:02:00.680 --> 00:02:03.350 align:start position:0%
+connect the 5V from from here I'm going
+to<00:02:00.799><c> connect</c><00:02:01.119><c> it</c><00:02:01.240><c> to</c><00:02:01.360><c> the</c><00:02:01.560><c> 5V</c><00:02:02.399><c> here</c><00:02:02.840><c> the</c><00:02:03.000><c> ground</c>
+
+00:02:03.350 --> 00:02:03.360 align:start position:0%
+to connect it to the 5V here the ground
+ 
+
+00:02:03.360 --> 00:02:05.830 align:start position:0%
+to connect it to the 5V here the ground
+will<00:02:03.520><c> be</c><00:02:03.680><c> connected</c><00:02:04.200><c> to</c><00:02:04.360><c> the</c><00:02:04.520><c> ground</c><00:02:04.840><c> pin</c><00:02:05.159><c> here</c>
+
+00:02:05.830 --> 00:02:05.840 align:start position:0%
+will be connected to the ground pin here
+ 
+
+00:02:05.840 --> 00:02:08.150 align:start position:0%
+will be connected to the ground pin here
+and<00:02:06.119><c> the</c><00:02:06.280><c> D4</c><00:02:06.880><c> pin</c><00:02:07.159><c> will</c><00:02:07.280><c> be</c><00:02:07.439><c> connected</c><00:02:07.840><c> to</c><00:02:08.000><c> the</c>
+
+00:02:08.150 --> 00:02:08.160 align:start position:0%
+and the D4 pin will be connected to the
+ 
+
+00:02:08.160 --> 00:02:11.309 align:start position:0%
+and the D4 pin will be connected to the
+D<00:02:08.399><c> in</c><00:02:09.080><c> so</c><00:02:09.399><c> this</c><00:02:09.520><c> is</c><00:02:09.720><c> the</c><00:02:09.879><c> D</c><00:02:10.160><c> in</c><00:02:10.479><c> here</c><00:02:11.039><c> and</c><00:02:11.239><c> this</c>
+
+00:02:11.309 --> 00:02:11.319 align:start position:0%
+D in so this is the D in here and this
+ 
+
+00:02:11.319 --> 00:02:12.869 align:start position:0%
+D in so this is the D in here and this
+is<00:02:11.480><c> the</c><00:02:11.599><c> D</c><00:02:11.879><c> out</c><00:02:12.280><c> so</c><00:02:12.480><c> that's</c><00:02:12.640><c> why</c><00:02:12.760><c> I'm</c>
+
+00:02:12.869 --> 00:02:12.879 align:start position:0%
+is the D out so that's why I'm
+ 
+
+00:02:12.879 --> 00:02:15.030 align:start position:0%
+is the D out so that's why I'm
+connecting<00:02:13.239><c> to</c><00:02:13.440><c> the</c><00:02:13.560><c> D</c><00:02:13.840><c> in</c><00:02:14.519><c> from</c><00:02:14.840><c> this</c>
+
+00:02:15.030 --> 00:02:15.040 align:start position:0%
+connecting to the D in from this
+ 
+
+00:02:15.040 --> 00:02:17.630 align:start position:0%
+connecting to the D in from this
+particular<00:02:15.599><c> LED</c><00:02:16.599><c> okay</c><00:02:16.959><c> now</c><00:02:17.200><c> this</c><00:02:17.280><c> is</c><00:02:17.400><c> the</c>
+
+00:02:17.630 --> 00:02:17.640 align:start position:0%
+particular LED okay now this is the
+ 
+
+00:02:17.640 --> 00:02:20.190 align:start position:0%
+particular LED okay now this is the
+configuration<00:02:18.440><c> that</c><00:02:18.599><c> we</c><00:02:18.800><c> have</c><00:02:18.959><c> for</c><00:02:19.200><c> D1</c><00:02:19.560><c> mini</c>
+
+00:02:20.190 --> 00:02:20.200 align:start position:0%
+configuration that we have for D1 mini
+ 
+
+00:02:20.200 --> 00:02:23.030 align:start position:0%
+configuration that we have for D1 mini
+now<00:02:20.480><c> if</c><00:02:20.599><c> you</c><00:02:20.840><c> have</c><00:02:21.040><c> an</c><00:02:21.599><c> esp32</c><00:02:22.599><c> then</c><00:02:22.800><c> this</c><00:02:22.920><c> is</c>
+
+00:02:23.030 --> 00:02:23.040 align:start position:0%
+now if you have an esp32 then this is
+ 
+
+00:02:23.040 --> 00:02:25.070 align:start position:0%
+now if you have an esp32 then this is
+the<00:02:23.200><c> configuration</c><00:02:23.800><c> that</c><00:02:23.920><c> you'll</c><00:02:24.160><c> have</c><00:02:24.280><c> to</c><00:02:24.400><c> do</c>
+
+00:02:25.070 --> 00:02:25.080 align:start position:0%
+the configuration that you'll have to do
+ 
+
+00:02:25.080 --> 00:02:28.070 align:start position:0%
+the configuration that you'll have to do
+so<00:02:25.640><c> this</c><00:02:25.760><c> is</c><00:02:25.879><c> an</c><00:02:26.120><c> esp32</c><00:02:27.120><c> Dev</c><00:02:27.400><c> board</c><00:02:27.720><c> that</c><00:02:27.920><c> I</c>
+
+00:02:28.070 --> 00:02:28.080 align:start position:0%
+so this is an esp32 Dev board that I
+ 
+
+00:02:28.080 --> 00:02:31.309 align:start position:0%
+so this is an esp32 Dev board that I
+have<00:02:28.599><c> now</c><00:02:28.840><c> in</c><00:02:29.080><c> this</c><00:02:29.840><c> I'm</c><00:02:29.959><c> connecting</c><00:02:30.319><c> the</c><00:02:30.519><c> 5V</c>
+
+00:02:31.309 --> 00:02:31.319 align:start position:0%
+have now in this I'm connecting the 5V
+ 
+
+00:02:31.319 --> 00:02:34.390 align:start position:0%
+have now in this I'm connecting the 5V
+input<00:02:32.040><c> to</c><00:02:32.400><c> the</c><00:02:32.560><c> VN</c><00:02:33.239><c> because</c><00:02:33.640><c> I'm</c><00:02:33.840><c> powering</c>
+
+00:02:34.390 --> 00:02:34.400 align:start position:0%
+input to the VN because I'm powering
+ 
+
+00:02:34.400 --> 00:02:37.430 align:start position:0%
+input to the VN because I'm powering
+this<00:02:34.640><c> using</c><00:02:34.959><c> the</c><00:02:35.160><c> micro</c><00:02:35.640><c> USB</c><00:02:36.239><c> port</c><00:02:36.720><c> for</c><00:02:36.959><c> the</c>
+
+00:02:37.430 --> 00:02:37.440 align:start position:0%
+this using the micro USB port for the
+ 
+
+00:02:37.440 --> 00:02:40.509 align:start position:0%
+this using the micro USB port for the
+es32<00:02:38.440><c> board</c><00:02:38.800><c> here</c><00:02:39.400><c> so</c><00:02:39.640><c> this</c><00:02:39.720><c> is</c><00:02:39.840><c> the</c><00:02:40.000><c> dev</c><00:02:40.239><c> board</c>
+
+00:02:40.509 --> 00:02:40.519 align:start position:0%
+es32 board here so this is the dev board
+ 
+
+00:02:40.519 --> 00:02:43.270 align:start position:0%
+es32 board here so this is the dev board
+that<00:02:40.680><c> I</c><00:02:40.840><c> have</c><00:02:41.120><c> that</c><00:02:41.400><c> that</c><00:02:41.519><c> is</c><00:02:41.599><c> a</c><00:02:41.800><c> esp32</c><00:02:42.800><c> board</c>
+
+00:02:43.270 --> 00:02:43.280 align:start position:0%
+that I have that that is a esp32 board
+ 
+
+00:02:43.280 --> 00:02:45.350 align:start position:0%
+that I have that that is a esp32 board
+I'm<00:02:43.480><c> providing</c><00:02:43.920><c> links</c><00:02:44.239><c> to</c><00:02:44.440><c> these</c><00:02:44.720><c> particular</c>
+
+00:02:45.350 --> 00:02:45.360 align:start position:0%
+I'm providing links to these particular
+ 
+
+00:02:45.360 --> 00:02:47.550 align:start position:0%
+I'm providing links to these particular
+boards<00:02:46.200><c> into</c><00:02:46.440><c> the</c><00:02:46.640><c> description</c><00:02:47.080><c> below</c><00:02:47.400><c> so</c>
+
+00:02:47.550 --> 00:02:47.560 align:start position:0%
+boards into the description below so
+ 
+
+00:02:47.560 --> 00:02:50.350 align:start position:0%
+boards into the description below so
+both<00:02:47.840><c> es32</c><00:02:48.840><c> as</c><00:02:48.959><c> well</c><00:02:49.120><c> as</c><00:02:49.239><c> the</c><00:02:49.360><c> D1</c><00:02:49.720><c> mini</c><00:02:50.040><c> will</c><00:02:50.200><c> be</c>
+
+00:02:50.350 --> 00:02:50.360 align:start position:0%
+both es32 as well as the D1 mini will be
+ 
+
+00:02:50.360 --> 00:02:53.350 align:start position:0%
+both es32 as well as the D1 mini will be
+provided<00:02:50.840><c> into</c><00:02:51.120><c> the</c><00:02:51.640><c> description</c><00:02:52.200><c> below</c><00:02:53.200><c> as</c>
+
+00:02:53.350 --> 00:02:53.360 align:start position:0%
+provided into the description below as
+ 
+
+00:02:53.360 --> 00:02:55.430 align:start position:0%
+provided into the description below as
+well<00:02:53.519><c> as</c><00:02:54.040><c> the</c><00:02:54.159><c> ground</c><00:02:54.480><c> is</c><00:02:54.640><c> now</c><00:02:54.879><c> connected</c><00:02:55.280><c> to</c>
+
+00:02:55.430 --> 00:02:55.440 align:start position:0%
+well as the ground is now connected to
+ 
+
+00:02:55.440 --> 00:02:58.030 align:start position:0%
+well as the ground is now connected to
+the<00:02:55.560><c> ground</c><00:02:55.879><c> pin</c><00:02:56.280><c> and</c><00:02:56.599><c> the</c><00:02:57.159><c> signal</c><00:02:57.640><c> pin</c><00:02:57.920><c> that</c>
+
+00:02:58.030 --> 00:02:58.040 align:start position:0%
+the ground pin and the signal pin that
+ 
+
+00:02:58.040 --> 00:03:02.110 align:start position:0%
+the ground pin and the signal pin that
+is<00:02:58.159><c> a</c><00:02:58.360><c> DN</c><00:02:58.840><c> pin</c><00:02:59.159><c> is</c><00:02:59.319><c> connected</c><00:02:59.920><c> to</c><00:03:00.040><c> the</c><00:03:00.480><c> rx2</c><00:03:01.480><c> pin</c>
+
+00:03:02.110 --> 00:03:02.120 align:start position:0%
+is a DN pin is connected to the rx2 pin
+ 
+
+00:03:02.120 --> 00:03:03.630 align:start position:0%
+is a DN pin is connected to the rx2 pin
+so<00:03:02.319><c> this</c><00:03:02.440><c> is</c><00:03:02.560><c> the</c><00:03:02.760><c> pin</c><00:03:02.959><c> that</c><00:03:03.080><c> you</c><00:03:03.200><c> will</c><00:03:03.360><c> have</c><00:03:03.480><c> to</c>
+
+00:03:03.630 --> 00:03:03.640 align:start position:0%
+so this is the pin that you will have to
+ 
+
+00:03:03.640 --> 00:03:06.190 align:start position:0%
+so this is the pin that you will have to
+connect<00:03:04.040><c> in</c><00:03:04.159><c> order</c><00:03:04.480><c> for</c><00:03:04.799><c> this</c><00:03:04.959><c> thing</c><00:03:05.159><c> to</c><00:03:05.360><c> work</c>
+
+00:03:06.190 --> 00:03:06.200 align:start position:0%
+connect in order for this thing to work
+ 
+
+00:03:06.200 --> 00:03:09.750 align:start position:0%
+connect in order for this thing to work
+now<00:03:06.760><c> this</c><00:03:07.000><c> entire</c><00:03:07.480><c> diagram</c><00:03:07.959><c> for</c><00:03:08.280><c> both</c><00:03:08.959><c> this</c><00:03:09.280><c> D1</c>
+
+00:03:09.750 --> 00:03:09.760 align:start position:0%
+now this entire diagram for both this D1
+ 
+
+00:03:09.760 --> 00:03:12.589 align:start position:0%
+now this entire diagram for both this D1
+mini<00:03:10.239><c> as</c><00:03:10.360><c> well</c><00:03:10.519><c> as</c><00:03:10.640><c> the</c><00:03:11.040><c> esp32</c><00:03:12.040><c> I</c><00:03:12.120><c> will</c><00:03:12.319><c> provide</c>
+
+00:03:12.589 --> 00:03:12.599 align:start position:0%
+mini as well as the esp32 I will provide
+ 
+
+00:03:12.599 --> 00:03:14.309 align:start position:0%
+mini as well as the esp32 I will provide
+it<00:03:12.799><c> into</c><00:03:13.040><c> the</c><00:03:13.239><c> article</c><00:03:13.720><c> that</c><00:03:13.840><c> I</c><00:03:13.920><c> will</c><00:03:14.080><c> link</c>
+
+00:03:14.309 --> 00:03:14.319 align:start position:0%
+it into the article that I will link
+ 
+
+00:03:14.319 --> 00:03:16.350 align:start position:0%
+it into the article that I will link
+into<00:03:14.560><c> the</c><00:03:14.720><c> description</c><00:03:15.200><c> below</c><00:03:15.720><c> now</c><00:03:15.959><c> with</c><00:03:16.120><c> this</c>
+
+00:03:16.350 --> 00:03:16.360 align:start position:0%
+into the description below now with this
+ 
+
+00:03:16.360 --> 00:03:18.110 align:start position:0%
+into the description below now with this
+what<00:03:16.480><c> we</c><00:03:16.599><c> are</c><00:03:16.680><c> going</c><00:03:16.840><c> to</c><00:03:17.000><c> do</c><00:03:17.280><c> is</c><00:03:17.680><c> we</c><00:03:17.799><c> are</c><00:03:17.959><c> going</c>
+
+00:03:18.110 --> 00:03:18.120 align:start position:0%
+what we are going to do is we are going
+ 
+
+00:03:18.120 --> 00:03:22.869 align:start position:0%
+what we are going to do is we are going
+to<00:03:18.360><c> now</c><00:03:18.760><c> Flash</c><00:03:19.400><c> The</c><00:03:19.680><c> W</c><00:03:20.000><c> LED</c><00:03:20.840><c> onto</c><00:03:21.319><c> our</c><00:03:21.799><c> D1</c><00:03:22.280><c> mini</c>
+
+00:03:22.869 --> 00:03:22.879 align:start position:0%
+to now Flash The W LED onto our D1 mini
+ 
+
+00:03:22.879 --> 00:03:25.030 align:start position:0%
+to now Flash The W LED onto our D1 mini
+so<00:03:23.120><c> let's</c><00:03:23.360><c> go</c><00:03:23.519><c> to</c><00:03:23.840><c> this</c><00:03:24.000><c> particular</c><00:03:24.480><c> link</c><00:03:24.799><c> so</c>
+
+00:03:25.030 --> 00:03:25.040 align:start position:0%
+so let's go to this particular link so
+ 
+
+00:03:25.040 --> 00:03:27.869 align:start position:0%
+so let's go to this particular link so
+this<00:03:25.200><c> link</c><00:03:25.640><c> that</c><00:03:25.760><c> is</c><00:03:25.879><c> installed.</c><00:03:26.560><c> wed.</c><00:03:27.519><c> me</c><00:03:27.799><c> I</c>
+
+00:03:27.869 --> 00:03:27.879 align:start position:0%
+this link that is installed. wed. me I
+ 
+
+00:03:27.879 --> 00:03:30.869 align:start position:0%
+this link that is installed. wed. me I
+will<00:03:28.120><c> provide</c><00:03:28.400><c> it</c><00:03:28.599><c> also</c><00:03:28.840><c> into</c><00:03:29.120><c> the</c><00:03:29.879><c> article</c>
+
+00:03:30.869 --> 00:03:30.879 align:start position:0%
+will provide it also into the article
+ 
+
+00:03:30.879 --> 00:03:34.229 align:start position:0%
+will provide it also into the article
+once<00:03:31.200><c> you</c><00:03:31.480><c> connect</c><00:03:31.920><c> your</c><00:03:32.200><c> D1</c><00:03:32.680><c> mini</c><00:03:33.080><c> chip</c><00:03:34.000><c> to</c>
+
+00:03:34.229 --> 00:03:34.239 align:start position:0%
+once you connect your D1 mini chip to
+ 
+
+00:03:34.239 --> 00:03:36.630 align:start position:0%
+once you connect your D1 mini chip to
+your<00:03:34.760><c> computer</c><00:03:35.760><c> what</c><00:03:35.879><c> you</c><00:03:36.000><c> need</c><00:03:36.159><c> to</c><00:03:36.319><c> do</c><00:03:36.480><c> is</c>
+
+00:03:36.630 --> 00:03:36.640 align:start position:0%
+your computer what you need to do is
+ 
+
+00:03:36.640 --> 00:03:38.630 align:start position:0%
+your computer what you need to do is
+click<00:03:36.840><c> on</c><00:03:37.040><c> this</c><00:03:37.239><c> install</c><00:03:37.599><c> button</c><00:03:38.360><c> and</c><00:03:38.480><c> then</c>
+
+00:03:38.630 --> 00:03:38.640 align:start position:0%
+click on this install button and then
+ 
+
+00:03:38.640 --> 00:03:41.990 align:start position:0%
+click on this install button and then
+after<00:03:39.319><c> select</c><00:03:39.840><c> this</c><00:03:40.080><c> particular</c><00:03:40.599><c> USB</c><00:03:41.519><c> serial</c>
+
+00:03:41.990 --> 00:03:42.000 align:start position:0%
+after select this particular USB serial
+ 
+
+00:03:42.000 --> 00:03:43.589 align:start position:0%
+after select this particular USB serial
+Port<00:03:42.400><c> which</c><00:03:42.560><c> is</c><00:03:42.760><c> actually</c><00:03:43.200><c> right</c><00:03:43.360><c> now</c>
+
+00:03:43.589 --> 00:03:43.599 align:start position:0%
+Port which is actually right now
+ 
+
+00:03:43.599 --> 00:03:46.149 align:start position:0%
+Port which is actually right now
+connected<00:03:43.959><c> to</c><00:03:44.120><c> my</c><00:03:44.239><c> D1</c><00:03:44.840><c> mini</c><00:03:45.840><c> and</c><00:03:46.000><c> then</c>
+
+00:03:46.149 --> 00:03:46.159 align:start position:0%
+connected to my D1 mini and then
+ 
+
+00:03:46.159 --> 00:03:47.589 align:start position:0%
+connected to my D1 mini and then
+afterwards<00:03:46.560><c> it's</c><00:03:46.680><c> going</c><00:03:46.840><c> to</c><00:03:47.000><c> ask</c><00:03:47.200><c> you</c><00:03:47.400><c> whether</c>
+
+00:03:47.589 --> 00:03:47.599 align:start position:0%
+afterwards it's going to ask you whether
+ 
+
+00:03:47.599 --> 00:03:49.589 align:start position:0%
+afterwards it's going to ask you whether
+you<00:03:47.680><c> want</c><00:03:47.840><c> to</c><00:03:48.000><c> install</c><00:03:48.480><c> W</c><00:03:49.120><c> so</c><00:03:49.239><c> I'm</c><00:03:49.360><c> going</c><00:03:49.480><c> to</c>
+
+00:03:49.589 --> 00:03:49.599 align:start position:0%
+you want to install W so I'm going to
+ 
+
+00:03:49.599 --> 00:03:52.910 align:start position:0%
+you want to install W so I'm going to
+say<00:03:49.799><c> install</c><00:03:50.439><c> wed</c><00:03:51.439><c> and</c><00:03:51.680><c> this</c><00:03:51.879><c> will</c><00:03:52.439><c> now</c><00:03:52.720><c> tell</c>
+
+00:03:52.910 --> 00:03:52.920 align:start position:0%
+say install wed and this will now tell
+ 
+
+00:03:52.920 --> 00:03:54.710 align:start position:0%
+say install wed and this will now tell
+you<00:03:53.040><c> the</c><00:03:53.200><c> version</c><00:03:53.959><c> and</c><00:03:54.159><c> I'm</c><00:03:54.280><c> going</c><00:03:54.400><c> to</c><00:03:54.560><c> click</c>
+
+00:03:54.710 --> 00:03:54.720 align:start position:0%
+you the version and I'm going to click
+ 
+
+00:03:54.720 --> 00:03:58.550 align:start position:0%
+you the version and I'm going to click
+on<00:03:55.280><c> install</c><00:03:56.280><c> now</c><00:03:56.560><c> in</c><00:03:56.799><c> this</c><00:03:57.079><c> case</c><00:03:57.760><c> if</c><00:03:58.239><c> after</c>
+
+00:03:58.550 --> 00:03:58.560 align:start position:0%
+on install now in this case if after
+ 
+
+00:03:58.560 --> 00:04:00.789 align:start position:0%
+on install now in this case if after
+this<00:03:58.799><c> preparing</c><00:03:59.280><c> install</c><00:03:59.840><c> ation</c><00:04:00.280><c> if</c><00:04:00.400><c> it</c><00:04:00.599><c> does</c>
+
+00:04:00.789 --> 00:04:00.799 align:start position:0%
+this preparing install ation if it does
+ 
+
+00:04:00.799 --> 00:04:03.390 align:start position:0%
+this preparing install ation if it does
+not<00:04:01.040><c> move</c><00:04:01.360><c> into</c><00:04:01.640><c> this</c><00:04:01.879><c> erasing</c><00:04:02.400><c> mode</c><00:04:03.200><c> that</c>
+
+00:04:03.390 --> 00:04:03.400 align:start position:0%
+not move into this erasing mode that
+ 
+
+00:04:03.400 --> 00:04:05.830 align:start position:0%
+not move into this erasing mode that
+means<00:04:03.840><c> your</c><00:04:04.079><c> D1</c><00:04:04.480><c> mini</c><00:04:04.920><c> is</c><00:04:05.120><c> not</c><00:04:05.360><c> into</c><00:04:05.680><c> this</c>
+
+00:04:05.830 --> 00:04:05.840 align:start position:0%
+means your D1 mini is not into this
+ 
+
+00:04:05.840 --> 00:04:07.910 align:start position:0%
+means your D1 mini is not into this
+particular<00:04:06.200><c> flashing</c><00:04:06.560><c> mode</c><00:04:07.319><c> now</c><00:04:07.560><c> I</c><00:04:07.760><c> have</c>
+
+00:04:07.910 --> 00:04:07.920 align:start position:0%
+particular flashing mode now I have
+ 
+
+00:04:07.920 --> 00:04:10.190 align:start position:0%
+particular flashing mode now I have
+found<00:04:08.319><c> certain</c><00:04:08.720><c> D1</c><00:04:09.120><c> minis</c><00:04:09.640><c> for</c><00:04:09.879><c> which</c><00:04:10.079><c> you</c>
+
+00:04:10.190 --> 00:04:10.200 align:start position:0%
+found certain D1 minis for which you
+ 
+
+00:04:10.200 --> 00:04:13.149 align:start position:0%
+found certain D1 minis for which you
+will<00:04:10.439><c> have</c><00:04:10.599><c> to</c><00:04:10.879><c> actually</c><00:04:11.239><c> connect</c><00:04:11.680><c> the</c><00:04:11.959><c> D3</c><00:04:12.560><c> pin</c>
+
+00:04:13.149 --> 00:04:13.159 align:start position:0%
+will have to actually connect the D3 pin
+ 
+
+00:04:13.159 --> 00:04:15.630 align:start position:0%
+will have to actually connect the D3 pin
+to<00:04:13.439><c> the</c><00:04:13.640><c> ground</c><00:04:14.000><c> pin</c><00:04:14.400><c> so</c><00:04:14.599><c> that</c><00:04:14.840><c> you</c><00:04:14.959><c> can</c><00:04:15.159><c> enable</c>
+
+00:04:15.630 --> 00:04:15.640 align:start position:0%
+to the ground pin so that you can enable
+ 
+
+00:04:15.640 --> 00:04:17.870 align:start position:0%
+to the ground pin so that you can enable
+the<00:04:15.720><c> flashing</c><00:04:16.120><c> mode</c><00:04:16.759><c> in</c><00:04:16.959><c> my</c><00:04:17.199><c> case</c><00:04:17.479><c> I</c><00:04:17.600><c> didn't</c>
+
+00:04:17.870 --> 00:04:17.880 align:start position:0%
+the flashing mode in my case I didn't
+ 
+
+00:04:17.880 --> 00:04:19.909 align:start position:0%
+the flashing mode in my case I didn't
+have<00:04:18.000><c> to</c><00:04:18.160><c> do</c><00:04:18.359><c> this</c><00:04:18.519><c> for</c><00:04:18.759><c> this</c><00:04:18.959><c> particular</c><00:04:19.359><c> chip</c>
+
+00:04:19.909 --> 00:04:19.919 align:start position:0%
+have to do this for this particular chip
+ 
+
+00:04:19.919 --> 00:04:21.830 align:start position:0%
+have to do this for this particular chip
+but<00:04:20.079><c> I</c><00:04:20.280><c> found</c><00:04:20.600><c> out</c><00:04:20.959><c> that</c><00:04:21.160><c> there</c><00:04:21.280><c> were</c><00:04:21.479><c> certain</c>
+
+00:04:21.830 --> 00:04:21.840 align:start position:0%
+but I found out that there were certain
+ 
+
+00:04:21.840 --> 00:04:24.590 align:start position:0%
+but I found out that there were certain
+D1<00:04:22.240><c> mini</c><00:04:22.520><c> chips</c><00:04:22.880><c> for</c><00:04:23.120><c> which</c><00:04:23.320><c> I</c><00:04:23.440><c> had</c><00:04:23.680><c> to</c><00:04:24.199><c> connect</c>
+
+00:04:24.590 --> 00:04:24.600 align:start position:0%
+D1 mini chips for which I had to connect
+ 
+
+00:04:24.600 --> 00:04:27.710 align:start position:0%
+D1 mini chips for which I had to connect
+the<00:04:24.919><c> D3</c><00:04:25.600><c> pin</c><00:04:25.880><c> to</c><00:04:26.120><c> the</c><00:04:26.360><c> ground</c><00:04:26.720><c> pin</c><00:04:27.280><c> and</c><00:04:27.479><c> then</c>
+
+00:04:27.710 --> 00:04:27.720 align:start position:0%
+the D3 pin to the ground pin and then
+ 
+
+00:04:27.720 --> 00:04:30.350 align:start position:0%
+the D3 pin to the ground pin and then
+connect<00:04:28.240><c> the</c><00:04:28.400><c> chip</c><00:04:28.720><c> to</c><00:04:28.960><c> my</c><00:04:29.680><c> computer</c><00:04:30.080><c> using</c>
+
+00:04:30.350 --> 00:04:30.360 align:start position:0%
+connect the chip to my computer using
+ 
+
+00:04:30.360 --> 00:04:32.870 align:start position:0%
+connect the chip to my computer using
+the<00:04:30.520><c> USB</c><00:04:30.960><c> port</c><00:04:31.680><c> so</c><00:04:31.919><c> if</c><00:04:32.120><c> that</c><00:04:32.240><c> is</c><00:04:32.360><c> the</c><00:04:32.560><c> case</c><00:04:32.720><c> in</c>
+
+00:04:32.870 --> 00:04:32.880 align:start position:0%
+the USB port so if that is the case in
+ 
+
+00:04:32.880 --> 00:04:35.189 align:start position:0%
+the USB port so if that is the case in
+your<00:04:33.120><c> case</c><00:04:33.600><c> you</c><00:04:33.720><c> will</c><00:04:33.919><c> have</c><00:04:34.039><c> to</c><00:04:34.199><c> do</c><00:04:34.400><c> this</c><00:04:34.880><c> so</c>
+
+00:04:35.189 --> 00:04:35.199 align:start position:0%
+your case you will have to do this so
+ 
+
+00:04:35.199 --> 00:04:36.790 align:start position:0%
+your case you will have to do this so
+let's<00:04:35.400><c> wait</c><00:04:35.600><c> for</c><00:04:35.880><c> this</c><00:04:36.039><c> thing</c><00:04:36.240><c> to</c><00:04:36.479><c> actually</c>
+
+00:04:36.790 --> 00:04:36.800 align:start position:0%
+let's wait for this thing to actually
+ 
+
+00:04:36.800 --> 00:04:39.469 align:start position:0%
+let's wait for this thing to actually
+start<00:04:37.360><c> installing</c><00:04:38.360><c> so</c><00:04:38.680><c> as</c><00:04:38.880><c> soon</c><00:04:39.160><c> as</c><00:04:39.360><c> the</c>
+
+00:04:39.469 --> 00:04:39.479 align:start position:0%
+start installing so as soon as the
+ 
+
+00:04:39.479 --> 00:04:42.150 align:start position:0%
+start installing so as soon as the
+installation<00:04:40.280><c> completed</c><00:04:41.280><c> this</c><00:04:41.479><c> light</c><00:04:41.919><c> came</c>
+
+00:04:42.150 --> 00:04:42.160 align:start position:0%
+installation completed this light came
+ 
+
+00:04:42.160 --> 00:04:44.310 align:start position:0%
+installation completed this light came
+on<00:04:42.560><c> right</c><00:04:42.759><c> now</c><00:04:43.320><c> so</c><00:04:43.560><c> now</c><00:04:43.720><c> I'm</c><00:04:43.840><c> going</c><00:04:43.960><c> to</c><00:04:44.120><c> click</c>
+
+00:04:44.310 --> 00:04:44.320 align:start position:0%
+on right now so now I'm going to click
+ 
+
+00:04:44.320 --> 00:04:46.430 align:start position:0%
+on right now so now I'm going to click
+on<00:04:44.560><c> next</c><00:04:45.120><c> and</c><00:04:45.240><c> I'm</c><00:04:45.360><c> going</c><00:04:45.560><c> to</c><00:04:45.840><c> provide</c><00:04:46.280><c> this</c>
+
+00:04:46.430 --> 00:04:46.440 align:start position:0%
+on next and I'm going to provide this
+ 
+
+00:04:46.440 --> 00:04:48.590 align:start position:0%
+on next and I'm going to provide this
+particular<00:04:46.880><c> Wi-Fi</c><00:04:47.280><c> configuration</c><00:04:48.199><c> so</c><00:04:48.400><c> you</c>
+
+00:04:48.590 --> 00:04:48.600 align:start position:0%
+particular Wi-Fi configuration so you
+ 
+
+00:04:48.600 --> 00:04:52.230 align:start position:0%
+particular Wi-Fi configuration so you
+need<00:04:48.800><c> to</c><00:04:49.000><c> select</c><00:04:49.440><c> your</c><00:04:50.080><c> WiFi</c><00:04:51.080><c> SS</c><00:04:51.479><c> ID</c><00:04:51.960><c> and</c>
+
+00:04:52.230 --> 00:04:52.240 align:start position:0%
+need to select your WiFi SS ID and
+ 
+
+00:04:52.240 --> 00:04:55.310 align:start position:0%
+need to select your WiFi SS ID and
+provide<00:04:52.919><c> the</c><00:04:53.199><c> password</c><00:04:53.759><c> here</c><00:04:54.520><c> so</c><00:04:54.960><c> and</c><00:04:55.120><c> then</c>
+
+00:04:55.310 --> 00:04:55.320 align:start position:0%
+provide the password here so and then
+ 
+
+00:04:55.320 --> 00:04:57.390 align:start position:0%
+provide the password here so and then
+click<00:04:55.560><c> on</c><00:04:55.759><c> connect</c><00:04:56.639><c> and</c><00:04:56.800><c> now</c><00:04:57.039><c> this</c><00:04:57.160><c> will</c>
+
+00:04:57.390 --> 00:04:57.400 align:start position:0%
+click on connect and now this will
+ 
+
+00:04:57.400 --> 00:04:59.550 align:start position:0%
+click on connect and now this will
+actually<00:04:57.880><c> configure</c><00:04:58.520><c> your</c><00:04:58.919><c> Wi-Fi</c><00:04:59.320><c> cont</c>
+
+00:04:59.550 --> 00:04:59.560 align:start position:0%
+actually configure your Wi-Fi cont
+ 
+
+00:04:59.560 --> 00:05:01.590 align:start position:0%
+actually configure your Wi-Fi cont
+configurations<00:05:00.080><c> for</c><00:05:00.320><c> this</c><00:05:00.520><c> device</c><00:05:01.240><c> and</c><00:05:01.440><c> then</c>
+
+00:05:01.590 --> 00:05:01.600 align:start position:0%
+configurations for this device and then
+ 
+
+00:05:01.600 --> 00:05:03.510 align:start position:0%
+configurations for this device and then
+you<00:05:01.759><c> get</c><00:05:01.960><c> this</c><00:05:02.199><c> options</c><00:05:02.600><c> of</c><00:05:02.880><c> visiting</c><00:05:03.320><c> the</c>
+
+00:05:03.510 --> 00:05:03.520 align:start position:0%
+you get this options of visiting the
+ 
+
+00:05:03.520 --> 00:05:05.350 align:start position:0%
+you get this options of visiting the
+device<00:05:04.039><c> that</c><00:05:04.199><c> you</c><00:05:04.320><c> can</c><00:05:04.840><c> visit</c><00:05:05.199><c> this</c>
+
+00:05:05.350 --> 00:05:05.360 align:start position:0%
+device that you can visit this
+ 
+
+00:05:05.360 --> 00:05:07.950 align:start position:0%
+device that you can visit this
+particular<00:05:05.840><c> device</c><00:05:06.320><c> using</c><00:05:06.639><c> the</c><00:05:06.840><c> UI</c><00:05:07.680><c> as</c><00:05:07.800><c> well</c>
+
+00:05:07.950 --> 00:05:07.960 align:start position:0%
+particular device using the UI as well
+ 
+
+00:05:07.960 --> 00:05:09.909 align:start position:0%
+particular device using the UI as well
+as<00:05:08.080><c> you</c><00:05:08.199><c> can</c><00:05:08.400><c> add</c><00:05:08.560><c> it</c><00:05:08.680><c> to</c><00:05:08.840><c> the</c><00:05:08.960><c> home</c><00:05:09.199><c> assistant</c>
+
+00:05:09.909 --> 00:05:09.919 align:start position:0%
+as you can add it to the home assistant
+ 
+
+00:05:09.919 --> 00:05:11.350 align:start position:0%
+as you can add it to the home assistant
+so<00:05:10.160><c> first</c><00:05:10.400><c> thing</c><00:05:10.560><c> what</c><00:05:10.680><c> we're</c><00:05:10.800><c> going</c><00:05:10.919><c> to</c><00:05:11.080><c> do</c><00:05:11.240><c> is</c>
+
+00:05:11.350 --> 00:05:11.360 align:start position:0%
+so first thing what we're going to do is
+ 
+
+00:05:11.360 --> 00:05:12.430 align:start position:0%
+so first thing what we're going to do is
+we're<00:05:11.520><c> just</c><00:05:11.680><c> going</c><00:05:11.800><c> to</c><00:05:12.000><c> visit</c><00:05:12.280><c> this</c>
+
+00:05:12.430 --> 00:05:12.440 align:start position:0%
+we're just going to visit this
+ 
+
+00:05:12.440 --> 00:05:15.070 align:start position:0%
+we're just going to visit this
+particular<00:05:12.880><c> device</c><00:05:13.320><c> and</c><00:05:13.560><c> see</c><00:05:14.000><c> actually</c><00:05:14.919><c> what</c>
+
+00:05:15.070 --> 00:05:15.080 align:start position:0%
+particular device and see actually what
+ 
+
+00:05:15.080 --> 00:05:17.870 align:start position:0%
+particular device and see actually what
+it<00:05:15.240><c> looks</c><00:05:15.560><c> like</c><00:05:16.160><c> so</c><00:05:16.400><c> this</c><00:05:16.520><c> is</c><00:05:16.800><c> the</c><00:05:17.120><c> UI</c><00:05:17.560><c> that</c><00:05:17.680><c> you</c>
+
+00:05:17.870 --> 00:05:17.880 align:start position:0%
+it looks like so this is the UI that you
+ 
+
+00:05:17.880 --> 00:05:20.189 align:start position:0%
+it looks like so this is the UI that you
+get<00:05:18.360><c> after</c><00:05:18.759><c> visiting</c><00:05:19.240><c> that</c><00:05:19.440><c> particular</c><00:05:19.880><c> IP</c>
+
+00:05:20.189 --> 00:05:20.199 align:start position:0%
+get after visiting that particular IP
+ 
+
+00:05:20.199 --> 00:05:22.870 align:start position:0%
+get after visiting that particular IP
+address<00:05:20.520><c> for</c><00:05:20.759><c> this</c><00:05:20.960><c> particular</c><00:05:21.280><c> D1</c><00:05:21.639><c> minu</c><00:05:22.600><c> here</c>
+
+00:05:22.870 --> 00:05:22.880 align:start position:0%
+address for this particular D1 minu here
+ 
+
+00:05:22.880 --> 00:05:25.150 align:start position:0%
+address for this particular D1 minu here
+I<00:05:23.000><c> can</c><00:05:23.199><c> actually</c><00:05:23.560><c> turn</c><00:05:23.800><c> off</c><00:05:24.039><c> the</c><00:05:24.160><c> LED</c><00:05:24.880><c> as</c><00:05:25.000><c> well</c>
+
+00:05:25.150 --> 00:05:25.160 align:start position:0%
+I can actually turn off the LED as well
+ 
+
+00:05:25.160 --> 00:05:27.469 align:start position:0%
+I can actually turn off the LED as well
+as<00:05:25.319><c> turn</c><00:05:25.520><c> it</c><00:05:25.680><c> on</c><00:05:26.400><c> and</c><00:05:26.560><c> then</c><00:05:26.720><c> afterwards</c><00:05:27.160><c> I</c><00:05:27.240><c> can</c>
+
+00:05:27.469 --> 00:05:27.479 align:start position:0%
+as turn it on and then afterwards I can
+ 
+
+00:05:27.479 --> 00:05:30.309 align:start position:0%
+as turn it on and then afterwards I can
+also<00:05:27.800><c> change</c><00:05:28.240><c> a</c><00:05:28.520><c> lot</c><00:05:28.759><c> of</c><00:05:28.960><c> modes</c><00:05:29.319><c> here</c><00:05:29.680><c> so</c><00:05:30.039><c> I</c><00:05:30.120><c> can</c>
+
+00:05:30.309 --> 00:05:30.319 align:start position:0%
+also change a lot of modes here so I can
+ 
+
+00:05:30.319 --> 00:05:32.950 align:start position:0%
+also change a lot of modes here so I can
+change<00:05:30.560><c> this</c><00:05:30.759><c> to</c><00:05:31.039><c> this</c><00:05:31.560><c> Android</c><00:05:32.080><c> mode</c><00:05:32.520><c> I</c><00:05:32.680><c> like</c>
+
+00:05:32.950 --> 00:05:32.960 align:start position:0%
+change this to this Android mode I like
+ 
+
+00:05:32.960 --> 00:05:34.629 align:start position:0%
+change this to this Android mode I like
+this<00:05:33.120><c> particular</c><00:05:33.520><c> mode</c><00:05:33.800><c> because</c><00:05:34.000><c> of</c><00:05:34.199><c> its</c>
+
+00:05:34.629 --> 00:05:34.639 align:start position:0%
+this particular mode because of its
+ 
+
+00:05:34.639 --> 00:05:37.510 align:start position:0%
+this particular mode because of its
+continuous<00:05:35.240><c> LED</c><00:05:35.639><c> flow</c><00:05:36.600><c> you</c><00:05:36.720><c> can</c><00:05:36.919><c> change</c><00:05:37.240><c> the</c>
+
+00:05:37.510 --> 00:05:37.520 align:start position:0%
+continuous LED flow you can change the
+ 
+
+00:05:37.520 --> 00:05:39.790 align:start position:0%
+continuous LED flow you can change the
+colors<00:05:37.919><c> also</c><00:05:38.560><c> and</c><00:05:38.720><c> if</c><00:05:38.840><c> you</c><00:05:38.960><c> see</c><00:05:39.280><c> the</c><00:05:39.440><c> changing</c>
+
+00:05:39.790 --> 00:05:39.800 align:start position:0%
+colors also and if you see the changing
+ 
+
+00:05:39.800 --> 00:05:41.950 align:start position:0%
+colors also and if you see the changing
+of<00:05:39.919><c> the</c><00:05:40.039><c> colors</c><00:05:40.360><c> is</c><00:05:40.560><c> so</c><00:05:40.919><c> instantaneous</c><00:05:41.720><c> it's</c>
+
+00:05:41.950 --> 00:05:41.960 align:start position:0%
+of the colors is so instantaneous it's
+ 
+
+00:05:41.960 --> 00:05:45.150 align:start position:0%
+of the colors is so instantaneous it's
+like<00:05:42.360><c> within</c><00:05:42.880><c> a</c><00:05:43.440><c> millisecond</c><00:05:44.440><c> let</c><00:05:44.680><c> me</c><00:05:44.880><c> show</c>
+
+00:05:45.150 --> 00:05:45.160 align:start position:0%
+like within a millisecond let me show
+ 
+
+00:05:45.160 --> 00:05:47.870 align:start position:0%
+like within a millisecond let me show
+this<00:05:45.319><c> using</c><00:05:45.680><c> the</c><00:05:45.960><c> solid</c><00:05:46.360><c> mode</c><00:05:47.240><c> here</c><00:05:47.520><c> I</c><00:05:47.639><c> change</c>
+
+00:05:47.870 --> 00:05:47.880 align:start position:0%
+this using the solid mode here I change
+ 
+
+00:05:47.880 --> 00:05:50.150 align:start position:0%
+this using the solid mode here I change
+it<00:05:48.000><c> to</c><00:05:48.160><c> green</c><00:05:48.440><c> and</c><00:05:48.560><c> it's</c><00:05:48.759><c> green</c><00:05:49.039><c> already</c><00:05:49.919><c> it's</c>
+
+00:05:50.150 --> 00:05:50.160 align:start position:0%
+it to green and it's green already it's
+ 
+
+00:05:50.160 --> 00:05:54.029 align:start position:0%
+it to green and it's green already it's
+blue<00:05:50.840><c> it's</c><00:05:51.160><c> red</c><00:05:51.840><c> it's</c><00:05:52.280><c> purple</c><00:05:52.680><c> or</c><00:05:52.919><c> pink</c><00:05:53.240><c> here</c>
+
+00:05:54.029 --> 00:05:54.039 align:start position:0%
+blue it's red it's purple or pink here
+ 
+
+00:05:54.039 --> 00:05:56.029 align:start position:0%
+blue it's red it's purple or pink here
+so<00:05:54.520><c> this</c><00:05:54.639><c> is</c><00:05:54.840><c> the</c><00:05:55.039><c> thing</c><00:05:55.280><c> that</c><00:05:55.400><c> I</c><00:05:55.560><c> like</c><00:05:55.759><c> about</c>
+
+00:05:56.029 --> 00:05:56.039 align:start position:0%
+so this is the thing that I like about
+ 
+
+00:05:56.039 --> 00:05:58.150 align:start position:0%
+so this is the thing that I like about
+this<00:05:56.240><c> this</c><00:05:56.400><c> is</c><00:05:56.520><c> so</c><00:05:56.800><c> instantaneous</c><00:05:57.639><c> it</c><00:05:57.840><c> just</c>
+
+00:05:58.150 --> 00:05:58.160 align:start position:0%
+this this is so instantaneous it just
+ 
+
+00:05:58.160 --> 00:06:00.430 align:start position:0%
+this this is so instantaneous it just
+updates<00:05:58.639><c> really</c><00:05:58.919><c> fast</c><00:05:59.800><c> so</c><00:06:00.000><c> I</c><00:06:00.120><c> like</c><00:06:00.319><c> this</c>
+
+00:06:00.430 --> 00:06:00.440 align:start position:0%
+updates really fast so I like this
+ 
+
+00:06:00.440 --> 00:06:02.230 align:start position:0%
+updates really fast so I like this
+particular<00:06:00.840><c> Android</c><00:06:01.199><c> mode</c><00:06:01.479><c> so</c><00:06:01.840><c> this</c><00:06:01.960><c> is</c><00:06:02.080><c> the</c>
+
+00:06:02.230 --> 00:06:02.240 align:start position:0%
+particular Android mode so this is the
+ 
+
+00:06:02.240 --> 00:06:04.390 align:start position:0%
+particular Android mode so this is the
+mode<00:06:02.520><c> that</c><00:06:02.680><c> is</c><00:06:02.880><c> there</c><00:06:03.560><c> let's</c><00:06:03.800><c> go</c><00:06:04.000><c> back</c><00:06:04.120><c> to</c><00:06:04.240><c> the</c>
+
+00:06:04.390 --> 00:06:04.400 align:start position:0%
+mode that is there let's go back to the
+ 
+
+00:06:04.400 --> 00:06:06.189 align:start position:0%
+mode that is there let's go back to the
+solid<00:06:04.759><c> mode</c><00:06:05.160><c> and</c><00:06:05.360><c> then</c><00:06:05.560><c> what</c><00:06:05.720><c> we</c><00:06:05.800><c> are</c><00:06:05.919><c> going</c><00:06:06.039><c> to</c>
+
+00:06:06.189 --> 00:06:06.199 align:start position:0%
+solid mode and then what we are going to
+ 
+
+00:06:06.199 --> 00:06:08.990 align:start position:0%
+solid mode and then what we are going to
+do<00:06:06.440><c> is</c><00:06:06.639><c> we</c><00:06:06.759><c> are</c><00:06:06.840><c> going</c><00:06:07.000><c> to</c><00:06:07.199><c> go</c><00:06:07.720><c> to</c><00:06:08.039><c> now</c><00:06:08.680><c> this</c>
+
+00:06:08.990 --> 00:06:09.000 align:start position:0%
+do is we are going to go to now this
+ 
+
+00:06:09.000 --> 00:06:11.029 align:start position:0%
+do is we are going to go to now this
+place<00:06:09.400><c> here</c><00:06:10.039><c> and</c><00:06:10.280><c> then</c><00:06:10.440><c> we're</c><00:06:10.599><c> going</c><00:06:10.680><c> to</c><00:06:10.840><c> click</c>
+
+00:06:11.029 --> 00:06:11.039 align:start position:0%
+place here and then we're going to click
+ 
+
+00:06:11.039 --> 00:06:13.469 align:start position:0%
+place here and then we're going to click
+on<00:06:11.319><c> add</c><00:06:11.560><c> to</c><00:06:11.759><c> home</c><00:06:12.039><c> assistant</c><00:06:12.880><c> so</c><00:06:13.039><c> now</c><00:06:13.240><c> when</c><00:06:13.360><c> I</c>
+
+00:06:13.469 --> 00:06:13.479 align:start position:0%
+on add to home assistant so now when I
+ 
+
+00:06:13.479 --> 00:06:15.430 align:start position:0%
+on add to home assistant so now when I
+click<00:06:13.720><c> on</c><00:06:13.919><c> this</c><00:06:14.160><c> it</c><00:06:14.280><c> will</c><00:06:14.479><c> actually</c><00:06:15.000><c> ask</c><00:06:15.199><c> me</c>
+
+00:06:15.430 --> 00:06:15.440 align:start position:0%
+click on this it will actually ask me
+ 
+
+00:06:15.440 --> 00:06:17.189 align:start position:0%
+click on this it will actually ask me
+the<00:06:15.599><c> Home</c><00:06:15.840><c> assistant</c><00:06:16.280><c> link</c><00:06:16.599><c> that</c><00:06:16.720><c> I</c><00:06:16.840><c> have</c><00:06:17.000><c> so</c>
+
+00:06:17.189 --> 00:06:17.199 align:start position:0%
+the Home assistant link that I have so
+ 
+
+00:06:17.199 --> 00:06:18.550 align:start position:0%
+the Home assistant link that I have so
+I'm<00:06:17.319><c> going</c><00:06:17.479><c> to</c><00:06:17.639><c> provide</c><00:06:17.919><c> it</c><00:06:18.120><c> my</c><00:06:18.319><c> home</c>
+
+00:06:18.550 --> 00:06:18.560 align:start position:0%
+I'm going to provide it my home
+ 
+
+00:06:18.560 --> 00:06:20.749 align:start position:0%
+I'm going to provide it my home
+assistant<00:06:19.039><c> URL</c><00:06:19.560><c> here</c><00:06:19.759><c> you</c><00:06:19.880><c> can</c><00:06:20.120><c> change</c><00:06:20.520><c> this</c>
+
+00:06:20.749 --> 00:06:20.759 align:start position:0%
+assistant URL here you can change this
+ 
+
+00:06:20.759 --> 00:06:23.270 align:start position:0%
+assistant URL here you can change this
+by<00:06:20.919><c> clicking</c><00:06:21.639><c> the</c><00:06:21.800><c> edit</c><00:06:22.120><c> button</c><00:06:22.919><c> and</c><00:06:23.039><c> then</c><00:06:23.160><c> I'm</c>
+
+00:06:23.270 --> 00:06:23.280 align:start position:0%
+by clicking the edit button and then I'm
+ 
+
+00:06:23.280 --> 00:06:25.430 align:start position:0%
+by clicking the edit button and then I'm
+going<00:06:23.400><c> to</c><00:06:23.560><c> click</c><00:06:23.759><c> on</c><00:06:23.960><c> open</c><00:06:24.840><c> so</c><00:06:25.000><c> when</c><00:06:25.160><c> I'm</c><00:06:25.319><c> going</c>
+
+00:06:25.430 --> 00:06:25.440 align:start position:0%
+going to click on open so when I'm going
+ 
+
+00:06:25.440 --> 00:06:26.909 align:start position:0%
+going to click on open so when I'm going
+to<00:06:25.560><c> click</c><00:06:25.759><c> on</c><00:06:25.919><c> open</c><00:06:26.160><c> I</c><00:06:26.280><c> have</c><00:06:26.400><c> to</c><00:06:26.520><c> provide</c><00:06:26.800><c> the</c>
+
+00:06:26.909 --> 00:06:26.919 align:start position:0%
+to click on open I have to provide the
+ 
+
+00:06:26.919 --> 00:06:29.550 align:start position:0%
+to click on open I have to provide the
+username<00:06:27.319><c> and</c><00:06:27.639><c> password</c><00:06:28.639><c> and</c><00:06:28.800><c> now</c><00:06:29.039><c> this</c><00:06:29.160><c> will</c>
+
+00:06:29.550 --> 00:06:29.560 align:start position:0%
+username and password and now this will
+ 
+
+00:06:29.560 --> 00:06:31.589 align:start position:0%
+username and password and now this will
+actually<00:06:29.840><c> automatically</c><00:06:30.520><c> bring</c><00:06:30.800><c> me</c><00:06:31.000><c> to</c><00:06:31.240><c> the</c>
+
+00:06:31.589 --> 00:06:31.599 align:start position:0%
+actually automatically bring me to the
+ 
+
+00:06:31.599 --> 00:06:34.749 align:start position:0%
+actually automatically bring me to the
+configuration<00:06:32.199><c> for</c><00:06:32.400><c> the</c><00:06:32.639><c> W</c><00:06:32.960><c> LED</c><00:06:33.880><c> now</c><00:06:34.280><c> if</c><00:06:34.440><c> you</c>
+
+00:06:34.749 --> 00:06:34.759 align:start position:0%
+configuration for the W LED now if you
+ 
+
+00:06:34.759 --> 00:06:37.589 align:start position:0%
+configuration for the W LED now if you
+have<00:06:35.160><c> not</c><00:06:35.960><c> found</c><00:06:36.400><c> this</c><00:06:36.639><c> particular</c><00:06:37.080><c> option</c>
+
+00:06:37.589 --> 00:06:37.599 align:start position:0%
+have not found this particular option
+ 
+
+00:06:37.599 --> 00:06:39.909 align:start position:0%
+have not found this particular option
+what<00:06:37.720><c> you</c><00:06:37.800><c> could</c><00:06:38.000><c> do</c><00:06:38.240><c> is</c><00:06:38.440><c> always</c><00:06:38.840><c> go</c><00:06:39.000><c> to</c><00:06:39.680><c> add</c>
+
+00:06:39.909 --> 00:06:39.919 align:start position:0%
+what you could do is always go to add
+ 
+
+00:06:39.919 --> 00:06:42.270 align:start position:0%
+what you could do is always go to add
+Integrations<00:06:40.680><c> here</c><00:06:40.960><c> in</c><00:06:41.240><c> home</c><00:06:41.520><c> assistant</c><00:06:42.120><c> and</c>
+
+00:06:42.270 --> 00:06:42.280 align:start position:0%
+Integrations here in home assistant and
+ 
+
+00:06:42.280 --> 00:06:45.110 align:start position:0%
+Integrations here in home assistant and
+search<00:06:42.599><c> for</c><00:06:43.240><c> wed</c><00:06:44.240><c> now</c><00:06:44.479><c> right</c><00:06:44.639><c> now</c><00:06:44.800><c> it</c><00:06:44.960><c> has</c>
+
+00:06:45.110 --> 00:06:45.120 align:start position:0%
+search for wed now right now it has
+ 
+
+00:06:45.120 --> 00:06:47.350 align:start position:0%
+search for wed now right now it has
+found<00:06:45.479><c> out</c><00:06:45.680><c> that</c><00:06:45.880><c> there</c><00:06:46.039><c> is</c><00:06:46.759><c> it</c><00:06:46.919><c> has</c>
+
+00:06:47.350 --> 00:06:47.360 align:start position:0%
+found out that there is it has
+ 
+
+00:06:47.360 --> 00:06:49.830 align:start position:0%
+found out that there is it has
+discovered<00:06:47.680><c> W</c><00:06:47.960><c> LEDs</c><00:06:48.560><c> here</c><00:06:48.880><c> so</c><00:06:49.319><c> that's</c><00:06:49.560><c> what</c><00:06:49.720><c> it</c>
+
+00:06:49.830 --> 00:06:49.840 align:start position:0%
+discovered W LEDs here so that's what it
+ 
+
+00:06:49.840 --> 00:06:52.670 align:start position:0%
+discovered W LEDs here so that's what it
+has<00:06:50.240><c> discovered</c><00:06:51.080><c> you</c><00:06:51.240><c> can</c><00:06:51.520><c> set</c><00:06:51.759><c> it</c><00:06:51.919><c> up</c><00:06:52.120><c> from</c>
+
+00:06:52.670 --> 00:06:52.680 align:start position:0%
+has discovered you can set it up from
+ 
+
+00:06:52.680 --> 00:06:54.870 align:start position:0%
+has discovered you can set it up from
+this<00:06:52.880><c> direction</c><00:06:53.240><c> also</c><00:06:53.919><c> but</c><00:06:54.120><c> let's</c><00:06:54.360><c> go</c><00:06:54.599><c> back</c>
+
+00:06:54.870 --> 00:06:54.880 align:start position:0%
+this direction also but let's go back
+ 
+
+00:06:54.880 --> 00:06:57.430 align:start position:0%
+this direction also but let's go back
+here<00:06:55.599><c> and</c><00:06:55.800><c> then</c><00:06:56.039><c> if</c><00:06:56.160><c> you</c><00:06:56.319><c> see</c><00:06:56.800><c> it</c><00:06:56.919><c> says</c><00:06:57.240><c> do</c><00:06:57.360><c> you</c>
+
+00:06:57.430 --> 00:06:57.440 align:start position:0%
+here and then if you see it says do you
+ 
+
+00:06:57.440 --> 00:06:59.070 align:start position:0%
+here and then if you see it says do you
+want<00:06:57.560><c> to</c><00:06:57.720><c> set</c><00:06:57.879><c> up</c><00:06:58.000><c> your</c><00:06:58.199><c> W</c><00:06:58.440><c> LED</c><00:06:58.759><c> I'm</c><00:06:58.879><c> going</c><00:06:59.000><c> to</c>
+
+00:06:59.070 --> 00:06:59.080 align:start position:0%
+want to set up your W LED I'm going to
+ 
+
+00:06:59.080 --> 00:07:01.550 align:start position:0%
+want to set up your W LED I'm going to
+say<00:06:59.240><c> okay</c><00:06:59.479><c> okay</c><00:07:00.280><c> and</c><00:07:00.479><c> now</c><00:07:00.680><c> it's</c><00:07:00.840><c> going</c><00:07:01.000><c> to</c><00:07:01.240><c> ask</c>
+
+00:07:01.550 --> 00:07:01.560 align:start position:0%
+say okay okay and now it's going to ask
+ 
+
+00:07:01.560 --> 00:07:04.150 align:start position:0%
+say okay okay and now it's going to ask
+you<00:07:01.759><c> for</c><00:07:02.039><c> this</c><00:07:02.240><c> particular</c><00:07:02.680><c> IP</c><00:07:03.000><c> address</c><00:07:03.720><c> so</c><00:07:03.960><c> in</c>
+
+00:07:04.150 --> 00:07:04.160 align:start position:0%
+you for this particular IP address so in
+ 
+
+00:07:04.160 --> 00:07:06.589 align:start position:0%
+you for this particular IP address so in
+case<00:07:04.360><c> if</c><00:07:04.520><c> it</c><00:07:04.680><c> has</c><00:07:04.879><c> not</c><00:07:05.120><c> autod</c><00:07:05.520><c> detected</c><00:07:06.400><c> this</c>
+
+00:07:06.589 --> 00:07:06.599 align:start position:0%
+case if it has not autod detected this
+ 
+
+00:07:06.599 --> 00:07:08.749 align:start position:0%
+case if it has not autod detected this
+particular<00:07:07.000><c> screen</c><00:07:07.360><c> will</c><00:07:07.520><c> pop</c><00:07:07.759><c> up</c><00:07:08.000><c> asking</c><00:07:08.400><c> you</c>
+
+00:07:08.749 --> 00:07:08.759 align:start position:0%
+particular screen will pop up asking you
+ 
+
+00:07:08.759 --> 00:07:11.189 align:start position:0%
+particular screen will pop up asking you
+the<00:07:09.080><c> IP</c><00:07:09.400><c> address</c><00:07:09.759><c> of</c><00:07:10.000><c> this</c><00:07:10.240><c> particular</c><00:07:10.800><c> D1</c>
+
+00:07:11.189 --> 00:07:11.199 align:start position:0%
+the IP address of this particular D1
+ 
+
+00:07:11.199 --> 00:07:13.350 align:start position:0%
+the IP address of this particular D1
+mini<00:07:11.840><c> so</c><00:07:12.120><c> as</c><00:07:12.240><c> we</c><00:07:12.360><c> know</c><00:07:12.639><c> that</c><00:07:12.759><c> we</c><00:07:12.879><c> can</c><00:07:13.039><c> access</c>
+
+00:07:13.350 --> 00:07:13.360 align:start position:0%
+mini so as we know that we can access
+ 
+
+00:07:13.360 --> 00:07:16.070 align:start position:0%
+mini so as we know that we can access
+wed<00:07:14.039><c> using</c><00:07:14.360><c> this</c><00:07:14.560><c> IP</c><00:07:14.879><c> address</c><00:07:15.560><c> I'm</c><00:07:15.680><c> going</c><00:07:15.840><c> to</c>
+
+00:07:16.070 --> 00:07:16.080 align:start position:0%
+wed using this IP address I'm going to
+ 
+
+00:07:16.080 --> 00:07:18.869 align:start position:0%
+wed using this IP address I'm going to
+specify<00:07:16.800><c> this</c><00:07:17.000><c> IP</c><00:07:17.319><c> address</c><00:07:17.680><c> here</c><00:07:18.360><c> it's</c><00:07:18.520><c> only</c>
+
+00:07:18.869 --> 00:07:18.879 align:start position:0%
+specify this IP address here it's only
+ 
+
+00:07:18.879 --> 00:07:21.070 align:start position:0%
+specify this IP address here it's only
+the<00:07:19.080><c> IP</c><00:07:19.400><c> address</c><00:07:19.680><c> that</c><00:07:19.800><c> I</c><00:07:19.879><c> need</c><00:07:20.039><c> to</c><00:07:20.479><c> specify</c>
+
+00:07:21.070 --> 00:07:21.080 align:start position:0%
+the IP address that I need to specify
+ 
+
+00:07:21.080 --> 00:07:23.950 align:start position:0%
+the IP address that I need to specify
+here<00:07:21.840><c> and</c><00:07:22.039><c> I'm</c><00:07:22.160><c> going</c><00:07:22.280><c> to</c><00:07:22.440><c> click</c><00:07:22.599><c> on</c><00:07:22.840><c> submit</c><00:07:23.720><c> so</c>
+
+00:07:23.950 --> 00:07:23.960 align:start position:0%
+here and I'm going to click on submit so
+ 
+
+00:07:23.960 --> 00:07:26.469 align:start position:0%
+here and I'm going to click on submit so
+now<00:07:24.400><c> this</c><00:07:24.599><c> has</c><00:07:24.840><c> actually</c><00:07:25.319><c> configured</c><00:07:25.919><c> your</c><00:07:26.160><c> W</c>
+
+00:07:26.469 --> 00:07:26.479 align:start position:0%
+now this has actually configured your W
+ 
+
+00:07:26.479 --> 00:07:29.710 align:start position:0%
+now this has actually configured your W
+LED<00:07:27.000><c> strip</c><00:07:27.840><c> using</c><00:07:28.120><c> the</c><00:07:28.280><c> D1</c><00:07:28.639><c> mini</c><00:07:28.960><c> into</c><00:07:29.400><c> home</c>
+
+00:07:29.710 --> 00:07:29.720 align:start position:0%
+LED strip using the D1 mini into home
+ 
+
+00:07:29.720 --> 00:07:32.390 align:start position:0%
+LED strip using the D1 mini into home
+assistant<00:07:30.720><c> perfect</c><00:07:31.599><c> so</c><00:07:31.840><c> now</c><00:07:32.080><c> what</c><00:07:32.199><c> we're</c>
+
+00:07:32.390 --> 00:07:32.400 align:start position:0%
+assistant perfect so now what we're
+ 
+
+00:07:32.400 --> 00:07:34.350 align:start position:0%
+assistant perfect so now what we're
+going<00:07:32.520><c> to</c><00:07:32.720><c> do</c><00:07:33.039><c> is</c><00:07:33.440><c> we</c><00:07:33.520><c> are</c><00:07:33.680><c> going</c><00:07:33.800><c> to</c><00:07:34.039><c> actually</c>
+
+00:07:34.350 --> 00:07:34.360 align:start position:0%
+going to do is we are going to actually
+ 
+
+00:07:34.360 --> 00:07:37.869 align:start position:0%
+going to do is we are going to actually
+go<00:07:34.520><c> to</c><00:07:34.800><c> w</c><00:07:35.080><c> LED</c><00:07:35.560><c> here</c><00:07:36.560><c> and</c><00:07:36.759><c> as</c><00:07:36.879><c> you</c><00:07:37.039><c> can</c><00:07:37.160><c> see</c><00:07:37.639><c> you</c>
+
+00:07:37.869 --> 00:07:37.879 align:start position:0%
+go to w LED here and as you can see you
+ 
+
+00:07:37.879 --> 00:07:40.469 align:start position:0%
+go to w LED here and as you can see you
+find<00:07:38.160><c> this</c><00:07:38.360><c> particular</c><00:07:38.720><c> one</c><00:07:38.960><c> device</c><00:07:39.440><c> with</c><00:07:39.879><c> 24</c>
+
+00:07:40.469 --> 00:07:40.479 align:start position:0%
+find this particular one device with 24
+ 
+
+00:07:40.479 --> 00:07:42.230 align:start position:0%
+find this particular one device with 24
+entities<00:07:41.240><c> yeah</c><00:07:41.560><c> there</c><00:07:41.639><c> are</c><00:07:41.840><c> quite</c><00:07:42.039><c> some</c>
+
+00:07:42.230 --> 00:07:42.240 align:start position:0%
+entities yeah there are quite some
+ 
+
+00:07:42.240 --> 00:07:44.350 align:start position:0%
+entities yeah there are quite some
+entities<00:07:42.639><c> involved</c><00:07:43.080><c> here</c><00:07:43.639><c> let</c><00:07:43.800><c> me</c><00:07:43.919><c> go</c><00:07:44.039><c> to</c><00:07:44.159><c> the</c>
+
+00:07:44.350 --> 00:07:44.360 align:start position:0%
+entities involved here let me go to the
+ 
+
+00:07:44.360 --> 00:07:47.309 align:start position:0%
+entities involved here let me go to the
+device<00:07:44.759><c> here</c><00:07:45.159><c> and</c><00:07:45.599><c> let</c><00:07:45.759><c> me</c><00:07:46.280><c> turn</c><00:07:46.560><c> off</c><00:07:46.840><c> this</c><00:07:47.000><c> so</c>
+
+00:07:47.309 --> 00:07:47.319 align:start position:0%
+device here and let me turn off this so
+ 
+
+00:07:47.319 --> 00:07:49.629 align:start position:0%
+device here and let me turn off this so
+when<00:07:47.440><c> I</c><00:07:47.599><c> turn</c><00:07:47.879><c> this</c><00:07:48.039><c> thing</c><00:07:48.280><c> off</c><00:07:48.840><c> you</c><00:07:48.960><c> can</c><00:07:49.159><c> see</c>
+
+00:07:49.629 --> 00:07:49.639 align:start position:0%
+when I turn this thing off you can see
+ 
+
+00:07:49.639 --> 00:07:51.950 align:start position:0%
+when I turn this thing off you can see
+that<00:07:49.800><c> the</c><00:07:49.960><c> light</c><00:07:50.360><c> is</c><00:07:50.560><c> now</c><00:07:50.759><c> turned</c><00:07:51.080><c> off</c><00:07:51.680><c> you</c><00:07:51.800><c> can</c>
+
+00:07:51.950 --> 00:07:51.960 align:start position:0%
+that the light is now turned off you can
+ 
+
+00:07:51.960 --> 00:07:54.309 align:start position:0%
+that the light is now turned off you can
+turn<00:07:52.240><c> this</c><00:07:52.479><c> back</c><00:07:52.680><c> on</c><00:07:53.039><c> here</c><00:07:53.720><c> now</c><00:07:53.960><c> that's</c><00:07:54.159><c> how</c>
+
+00:07:54.309 --> 00:07:54.319 align:start position:0%
+turn this back on here now that's how
+ 
+
+00:07:54.319 --> 00:07:57.029 align:start position:0%
+turn this back on here now that's how
+you<00:07:54.440><c> are</c><00:07:54.639><c> able</c><00:07:54.879><c> to</c><00:07:55.080><c> actually</c><00:07:55.360><c> control</c><00:07:55.800><c> W</c><00:07:56.199><c> LED</c>
+
+00:07:57.029 --> 00:07:57.039 align:start position:0%
+you are able to actually control W LED
+ 
+
+00:07:57.039 --> 00:08:00.149 align:start position:0%
+you are able to actually control W LED
+strip<00:07:58.039><c> now</c><00:07:58.680><c> let's</c><00:07:58.960><c> actually</c><00:07:59.440><c> go</c><00:07:59.599><c> and</c><00:07:59.800><c> look</c><00:07:59.960><c> at</c>
+
+00:08:00.149 --> 00:08:00.159 align:start position:0%
+strip now let's actually go and look at
+ 
+
+00:08:00.159 --> 00:08:02.510 align:start position:0%
+strip now let's actually go and look at
+our<00:08:00.360><c> entity</c><00:08:00.840><c> so</c><00:08:01.039><c> I'm</c><00:08:01.199><c> going</c><00:08:01.319><c> to</c><00:08:01.479><c> click</c><00:08:01.800><c> here</c>
+
+00:08:02.510 --> 00:08:02.520 align:start position:0%
+our entity so I'm going to click here
+ 
+
+00:08:02.520 --> 00:08:05.070 align:start position:0%
+our entity so I'm going to click here
+and<00:08:02.720><c> then</c><00:08:02.879><c> I'm</c><00:08:03.039><c> going</c><00:08:03.159><c> to</c><00:08:03.400><c> go</c><00:08:03.800><c> to</c><00:08:04.080><c> this</c><00:08:04.400><c> light.</c>
+
+00:08:05.070 --> 00:08:05.080 align:start position:0%
+and then I'm going to go to this light.
+ 
+
+00:08:05.080 --> 00:08:08.670 align:start position:0%
+and then I'm going to go to this light.
+wed<00:08:06.080><c> entity</c><00:08:06.919><c> so</c><00:08:07.199><c> when</c><00:08:07.360><c> I</c><00:08:07.520><c> click</c><00:08:07.720><c> on</c><00:08:07.960><c> this</c><00:08:08.440><c> in</c>
+
+00:08:08.670 --> 00:08:08.680 align:start position:0%
+wed entity so when I click on this in
+ 
+
+00:08:08.680 --> 00:08:10.710 align:start position:0%
+wed entity so when I click on this in
+this<00:08:08.879><c> you</c><00:08:09.000><c> can</c><00:08:09.240><c> actually</c><00:08:09.560><c> change</c><00:08:09.919><c> your</c><00:08:10.159><c> colors</c>
+
+00:08:10.710 --> 00:08:10.720 align:start position:0%
+this you can actually change your colors
+ 
+
+00:08:10.720 --> 00:08:12.110 align:start position:0%
+this you can actually change your colors
+so<00:08:10.919><c> you</c><00:08:11.039><c> can</c><00:08:11.240><c> actually</c><00:08:11.520><c> increase</c><00:08:11.960><c> the</c>
+
+00:08:12.110 --> 00:08:12.120 align:start position:0%
+so you can actually increase the
+ 
+
+00:08:12.120 --> 00:08:14.430 align:start position:0%
+so you can actually increase the
+intensity<00:08:12.720><c> that</c><00:08:12.840><c> is</c><00:08:12.960><c> you</c><00:08:13.080><c> can</c><00:08:13.319><c> increase</c><00:08:13.879><c> the</c>
+
+00:08:14.430 --> 00:08:14.440 align:start position:0%
+intensity that is you can increase the
+ 
+
+00:08:14.440 --> 00:08:16.270 align:start position:0%
+intensity that is you can increase the
+brightness<00:08:14.960><c> of</c><00:08:15.159><c> this</c><00:08:15.479><c> strip</c><00:08:15.879><c> or</c><00:08:16.039><c> you</c><00:08:16.120><c> can</c>
+
+00:08:16.270 --> 00:08:16.280 align:start position:0%
+brightness of this strip or you can
+ 
+
+00:08:16.280 --> 00:08:19.230 align:start position:0%
+brightness of this strip or you can
+lower<00:08:16.639><c> it</c><00:08:16.840><c> also</c><00:08:17.400><c> so</c><00:08:17.599><c> this</c><00:08:17.680><c> is</c><00:08:17.800><c> a</c><00:08:18.039><c> classic</c><00:08:18.639><c> light</c>
+
+00:08:19.230 --> 00:08:19.240 align:start position:0%
+lower it also so this is a classic light
+ 
+
+00:08:19.240 --> 00:08:21.070 align:start position:0%
+lower it also so this is a classic light
+entity<00:08:19.800><c> with</c><00:08:20.000><c> which</c><00:08:20.120><c> you</c><00:08:20.240><c> can</c><00:08:20.440><c> control</c><00:08:20.840><c> the</c>
+
+00:08:21.070 --> 00:08:21.080 align:start position:0%
+entity with which you can control the
+ 
+
+00:08:21.080 --> 00:08:23.070 align:start position:0%
+entity with which you can control the
+intensity<00:08:22.080><c> as</c><00:08:22.240><c> well</c><00:08:22.400><c> as</c><00:08:22.560><c> you</c><00:08:22.639><c> can</c><00:08:22.800><c> change</c>
+
+00:08:23.070 --> 00:08:23.080 align:start position:0%
+intensity as well as you can change
+ 
+
+00:08:23.080 --> 00:08:24.670 align:start position:0%
+intensity as well as you can change
+colors<00:08:23.440><c> so</c><00:08:23.560><c> let's</c><00:08:23.800><c> actually</c><00:08:24.080><c> try</c><00:08:24.319><c> changing</c>
+
+00:08:24.670 --> 00:08:24.680 align:start position:0%
+colors so let's actually try changing
+ 
+
+00:08:24.680 --> 00:08:27.350 align:start position:0%
+colors so let's actually try changing
+the<00:08:24.800><c> colors</c><00:08:25.240><c> let</c><00:08:25.360><c> me</c><00:08:25.520><c> change</c><00:08:25.720><c> it</c><00:08:25.879><c> to</c><00:08:26.080><c> green</c><00:08:27.039><c> and</c>
+
+00:08:27.350 --> 00:08:27.360 align:start position:0%
+the colors let me change it to green and
+ 
+
+00:08:27.360 --> 00:08:30.110 align:start position:0%
+the colors let me change it to green and
+you<00:08:27.520><c> can</c><00:08:27.680><c> see</c><00:08:27.960><c> the</c><00:08:28.120><c> green</c><00:08:28.400><c> color</c><00:08:28.720><c> is</c><00:08:28.919><c> now</c><00:08:29.400><c> on</c>
+
+00:08:30.110 --> 00:08:30.120 align:start position:0%
+you can see the green color is now on
+ 
+
+00:08:30.120 --> 00:08:32.029 align:start position:0%
+you can see the green color is now on
+you<00:08:30.240><c> can</c><00:08:30.400><c> change</c><00:08:30.599><c> it</c><00:08:30.759><c> to</c><00:08:30.960><c> Blue</c><00:08:31.560><c> you</c><00:08:31.680><c> can</c><00:08:31.840><c> change</c>
+
+00:08:32.029 --> 00:08:32.039 align:start position:0%
+you can change it to Blue you can change
+ 
+
+00:08:32.039 --> 00:08:34.469 align:start position:0%
+you can change it to Blue you can change
+it<00:08:32.159><c> to</c><00:08:32.360><c> Red</c><00:08:33.120><c> whatever</c><00:08:33.479><c> you</c><00:08:33.599><c> want</c><00:08:34.120><c> now</c><00:08:34.320><c> the</c>
+
+00:08:34.469 --> 00:08:34.479 align:start position:0%
+it to Red whatever you want now the
+ 
+
+00:08:34.479 --> 00:08:36.870 align:start position:0%
+it to Red whatever you want now the
+different<00:08:34.800><c> effects</c><00:08:35.240><c> that</c><00:08:35.519><c> we</c><00:08:35.680><c> had</c><00:08:35.839><c> SE</c><00:08:36.120><c> before</c>
+
+00:08:36.870 --> 00:08:36.880 align:start position:0%
+different effects that we had SE before
+ 
+
+00:08:36.880 --> 00:08:38.990 align:start position:0%
+different effects that we had SE before
+we<00:08:37.039><c> can</c><00:08:37.279><c> actually</c><00:08:37.519><c> see</c><00:08:37.760><c> them</c><00:08:38.000><c> here</c><00:08:38.200><c> so</c><00:08:38.399><c> if</c><00:08:38.519><c> I</c><00:08:38.680><c> go</c>
+
+00:08:38.990 --> 00:08:39.000 align:start position:0%
+we can actually see them here so if I go
+ 
+
+00:08:39.000 --> 00:08:41.550 align:start position:0%
+we can actually see them here so if I go
+here<00:08:39.360><c> and</c><00:08:39.519><c> I</c><00:08:39.680><c> can</c><00:08:39.880><c> now</c><00:08:40.519><c> scroll</c><00:08:41.000><c> to</c><00:08:41.320><c> that</c>
+
+00:08:41.550 --> 00:08:41.560 align:start position:0%
+here and I can now scroll to that
+ 
+
+00:08:41.560 --> 00:08:43.949 align:start position:0%
+here and I can now scroll to that
+Android<00:08:41.959><c> mode</c><00:08:42.200><c> which</c><00:08:42.360><c> I</c><00:08:42.479><c> like</c><00:08:42.760><c> actually</c><00:08:43.200><c> a</c><00:08:43.320><c> lot</c>
+
+00:08:43.949 --> 00:08:43.959 align:start position:0%
+Android mode which I like actually a lot
+ 
+
+00:08:43.959 --> 00:08:45.590 align:start position:0%
+Android mode which I like actually a lot
+so<00:08:44.200><c> I'm</c><00:08:44.320><c> going</c><00:08:44.440><c> to</c><00:08:44.640><c> click</c><00:08:44.839><c> on</c><00:08:45.040><c> the</c><00:08:45.240><c> Android</c>
+
+00:08:45.590 --> 00:08:45.600 align:start position:0%
+so I'm going to click on the Android
+ 
+
+00:08:45.600 --> 00:08:48.389 align:start position:0%
+so I'm going to click on the Android
+mode<00:08:46.120><c> and</c><00:08:47.080><c> it's</c><00:08:47.320><c> gone</c><00:08:47.560><c> into</c><00:08:47.839><c> this</c><00:08:48.000><c> Android</c>
+
+00:08:48.389 --> 00:08:48.399 align:start position:0%
+mode and it's gone into this Android
+ 
+
+00:08:48.399 --> 00:08:50.430 align:start position:0%
+mode and it's gone into this Android
+mode<00:08:48.760><c> you</c><00:08:48.880><c> can</c><00:08:49.040><c> change</c><00:08:49.279><c> a</c><00:08:49.480><c> particular</c><00:08:50.080><c> color</c>
+
+00:08:50.430 --> 00:08:50.440 align:start position:0%
+mode you can change a particular color
+ 
+
+00:08:50.440 --> 00:08:53.350 align:start position:0%
+mode you can change a particular color
+Now<00:08:50.880><c> by</c><00:08:51.080><c> clicking</c><00:08:51.480><c> on</c><00:08:51.720><c> this</c><00:08:51.959><c> particular</c><00:08:52.399><c> thing</c>
+
+00:08:53.350 --> 00:08:53.360 align:start position:0%
+Now by clicking on this particular thing
+ 
+
+00:08:53.360 --> 00:08:55.230 align:start position:0%
+Now by clicking on this particular thing
+now<00:08:53.519><c> there</c><00:08:53.640><c> are</c><00:08:53.839><c> some</c><00:08:54.160><c> customizations</c><00:08:55.040><c> that</c>
+
+00:08:55.230 --> 00:08:55.240 align:start position:0%
+now there are some customizations that
+ 
+
+00:08:55.240 --> 00:08:58.750 align:start position:0%
+now there are some customizations that
+you<00:08:55.480><c> can</c><00:08:55.760><c> do</c><00:08:56.279><c> using</c><00:08:56.800><c> the</c><00:08:57.160><c> UI</c><00:08:57.600><c> directly</c><00:08:58.600><c> which</c>
+
+00:08:58.750 --> 00:08:58.760 align:start position:0%
+you can do using the UI directly which
+ 
+
+00:08:58.760 --> 00:09:01.190 align:start position:0%
+you can do using the UI directly which
+is<00:08:58.920><c> not</c><00:08:59.360><c> may</c><00:08:59.480><c> be</c><00:08:59.680><c> available</c><00:09:00.279><c> using</c><00:09:00.800><c> the</c><00:09:00.959><c> home</c>
+
+00:09:01.190 --> 00:09:01.200 align:start position:0%
+is not may be available using the home
+ 
+
+00:09:01.200 --> 00:09:03.069 align:start position:0%
+is not may be available using the home
+assistant<00:09:01.600><c> UI</c><00:09:02.279><c> you</c><00:09:02.360><c> can</c><00:09:02.560><c> go</c><00:09:02.680><c> to</c><00:09:02.880><c> this</c>
+
+00:09:03.069 --> 00:09:03.079 align:start position:0%
+assistant UI you can go to this
+ 
+
+00:09:03.079 --> 00:09:04.910 align:start position:0%
+assistant UI you can go to this
+particular<00:09:03.440><c> link</c><00:09:03.760><c> and</c><00:09:03.920><c> if</c><00:09:04.040><c> you</c><00:09:04.160><c> see</c><00:09:04.600><c> in</c><00:09:04.720><c> the</c>
+
+00:09:04.910 --> 00:09:04.920 align:start position:0%
+particular link and if you see in the
+ 
+
+00:09:04.920 --> 00:09:08.150 align:start position:0%
+particular link and if you see in the
+Android<00:09:05.360><c> mode</c><00:09:06.040><c> you</c><00:09:06.279><c> have</c><00:09:06.640><c> a</c><00:09:06.839><c> lot</c><00:09:07.120><c> of</c><00:09:07.680><c> options</c>
+
+00:09:08.150 --> 00:09:08.160 align:start position:0%
+Android mode you have a lot of options
+ 
+
+00:09:08.160 --> 00:09:10.310 align:start position:0%
+Android mode you have a lot of options
+here<00:09:08.800><c> so</c><00:09:08.959><c> like</c><00:09:09.160><c> for</c><00:09:09.320><c> example</c><00:09:09.720><c> you</c><00:09:09.800><c> can</c><00:09:10.000><c> set</c>
+
+00:09:10.310 --> 00:09:10.320 align:start position:0%
+here so like for example you can set
+ 
+
+00:09:10.320 --> 00:09:13.470 align:start position:0%
+here so like for example you can set
+this<00:09:10.560><c> particular</c><00:09:11.440><c> April</c><00:09:11.880><c> night</c><00:09:12.320><c> mode</c><00:09:13.079><c> and</c><00:09:13.240><c> in</c>
+
+00:09:13.470 --> 00:09:13.480 align:start position:0%
+this particular April night mode and in
+ 
+
+00:09:13.480 --> 00:09:16.190 align:start position:0%
+this particular April night mode and in
+this<00:09:13.800><c> you</c><00:09:13.920><c> can</c><00:09:14.200><c> change</c><00:09:14.760><c> the</c><00:09:15.440><c> different</c><00:09:15.760><c> modes</c>
+
+00:09:16.190 --> 00:09:16.200 align:start position:0%
+this you can change the different modes
+ 
+
+00:09:16.200 --> 00:09:18.389 align:start position:0%
+this you can change the different modes
+you<00:09:16.519><c> that</c><00:09:16.640><c> you</c><00:09:16.800><c> have</c><00:09:17.399><c> there</c><00:09:17.519><c> are</c><00:09:17.800><c> so</c><00:09:18.079><c> many</c>
+
+00:09:18.389 --> 00:09:18.399 align:start position:0%
+you that you have there are so many
+ 
+
+00:09:18.399 --> 00:09:20.870 align:start position:0%
+you that you have there are so many
+modes<00:09:18.920><c> here</c><00:09:19.279><c> like</c><00:09:19.760><c> explaining</c><00:09:20.440><c> and</c><00:09:20.600><c> going</c>
+
+00:09:20.870 --> 00:09:20.880 align:start position:0%
+modes here like explaining and going
+ 
+
+00:09:20.880 --> 00:09:22.509 align:start position:0%
+modes here like explaining and going
+through<00:09:21.120><c> all</c><00:09:21.279><c> of</c><00:09:21.440><c> this</c><00:09:21.600><c> will</c><00:09:21.800><c> take</c><00:09:21.959><c> a</c><00:09:22.120><c> lot</c><00:09:22.279><c> of</c>
+
+00:09:22.509 --> 00:09:22.519 align:start position:0%
+through all of this will take a lot of
+ 
+
+00:09:22.519 --> 00:09:24.750 align:start position:0%
+through all of this will take a lot of
+time<00:09:23.040><c> it</c><00:09:23.240><c> is</c><00:09:23.360><c> on</c><00:09:23.600><c> you</c><00:09:23.839><c> now</c><00:09:24.040><c> to</c><00:09:24.320><c> actually</c>
+
+00:09:24.750 --> 00:09:24.760 align:start position:0%
+time it is on you now to actually
+ 
+
+00:09:24.760 --> 00:09:26.670 align:start position:0%
+time it is on you now to actually
+explore<00:09:25.200><c> this</c><00:09:25.399><c> particular</c><00:09:26.040><c> different</c><00:09:26.320><c> modes</c>
+
+00:09:26.670 --> 00:09:26.680 align:start position:0%
+explore this particular different modes
+ 
+
+00:09:26.680 --> 00:09:29.190 align:start position:0%
+explore this particular different modes
+that<00:09:26.800><c> you</c><00:09:26.959><c> have</c><00:09:27.800><c> so</c><00:09:28.079><c> now</c><00:09:28.399><c> this</c><00:09:28.519><c> is</c><00:09:28.640><c> only</c><00:09:28.920><c> like</c>
+
+00:09:29.190 --> 00:09:29.200 align:start position:0%
+that you have so now this is only like
+ 
+
+00:09:29.200 --> 00:09:32.310 align:start position:0%
+that you have so now this is only like
+the<00:09:29.360><c> color</c><00:09:29.640><c> only</c><00:09:29.959><c> mode</c><00:09:30.920><c> then</c><00:09:31.320><c> this</c><00:09:31.480><c> is</c><00:09:31.880><c> like</c>
+
+00:09:32.310 --> 00:09:32.320 align:start position:0%
+the color only mode then this is like
+ 
+
+00:09:32.320 --> 00:09:34.230 align:start position:0%
+the color only mode then this is like
+the<00:09:32.480><c> April</c><00:09:32.839><c> night</c><00:09:33.079><c> mode</c><00:09:33.399><c> this</c><00:09:33.519><c> is</c><00:09:33.640><c> the</c><00:09:33.760><c> default</c>
+
+00:09:34.230 --> 00:09:34.240 align:start position:0%
+the April night mode this is the default
+ 
+
+00:09:34.240 --> 00:09:37.030 align:start position:0%
+the April night mode this is the default
+mode<00:09:35.040><c> a</c><00:09:35.200><c> lot</c><00:09:35.360><c> of</c><00:09:35.519><c> these</c><00:09:35.680><c> modes</c><00:09:35.959><c> are</c><00:09:36.200><c> there</c><00:09:36.839><c> now</c>
+
+00:09:37.030 --> 00:09:37.040 align:start position:0%
+mode a lot of these modes are there now
+ 
+
+00:09:37.040 --> 00:09:39.190 align:start position:0%
+mode a lot of these modes are there now
+this<00:09:37.240><c> is</c><00:09:37.399><c> how</c><00:09:37.560><c> you</c><00:09:37.640><c> can</c><00:09:37.839><c> actually</c><00:09:38.200><c> control</c>
+
+00:09:39.190 --> 00:09:39.200 align:start position:0%
+this is how you can actually control
+ 
+
+00:09:39.200 --> 00:09:41.870 align:start position:0%
+this is how you can actually control
+your<00:09:39.680><c> individual</c><00:09:40.240><c> addressable</c><00:09:40.839><c> LED</c><00:09:41.240><c> strip</c>
+
+00:09:41.870 --> 00:09:41.880 align:start position:0%
+your individual addressable LED strip
+ 
+
+00:09:41.880 --> 00:09:44.790 align:start position:0%
+your individual addressable LED strip
+like<00:09:42.120><c> this</c><00:09:42.519><c> using</c><00:09:42.959><c> W</c><00:09:43.279><c> led</c><00:09:44.079><c> into</c><00:09:44.360><c> your</c><00:09:44.560><c> home</c>
+
+00:09:44.790 --> 00:09:44.800 align:start position:0%
+like this using W led into your home
+ 
+
+00:09:44.800 --> 00:09:47.269 align:start position:0%
+like this using W led into your home
+assistant<00:09:45.680><c> now</c><00:09:45.839><c> you</c><00:09:46.000><c> can</c><00:09:46.200><c> do</c><00:09:46.680><c> some</c><00:09:46.959><c> kind</c><00:09:47.120><c> of</c>
+
+00:09:47.269 --> 00:09:47.279 align:start position:0%
+assistant now you can do some kind of
+ 
+
+00:09:47.279 --> 00:09:49.990 align:start position:0%
+assistant now you can do some kind of
+automations<00:09:48.079><c> behind</c><00:09:48.480><c> this</c><00:09:49.120><c> so</c><00:09:49.399><c> that</c><00:09:49.680><c> you</c><00:09:49.839><c> can</c>
+
+00:09:49.990 --> 00:09:50.000 align:start position:0%
+automations behind this so that you can
+ 
+
+00:09:50.000 --> 00:09:52.870 align:start position:0%
+automations behind this so that you can
+do<00:09:50.279><c> a</c><00:09:50.519><c> lot</c><00:09:50.800><c> of</c><00:09:50.959><c> these</c><00:09:51.240><c> particular</c><00:09:51.880><c> patterns</c>
+
+00:09:52.870 --> 00:09:52.880 align:start position:0%
+do a lot of these particular patterns
+ 
+
+00:09:52.880 --> 00:09:54.590 align:start position:0%
+do a lot of these particular patterns
+now<00:09:53.279><c> what</c><00:09:53.399><c> I'm</c><00:09:53.519><c> going</c><00:09:53.640><c> to</c><00:09:53.800><c> show</c><00:09:54.000><c> you</c><00:09:54.200><c> is</c><00:09:54.399><c> how</c>
+
+00:09:54.590 --> 00:09:54.600 align:start position:0%
+now what I'm going to show you is how
+ 
+
+00:09:54.600 --> 00:09:57.269 align:start position:0%
+now what I'm going to show you is how
+you<00:09:54.720><c> can</c><00:09:54.959><c> actually</c><00:09:55.800><c> configure</c><00:09:56.399><c> this</c><00:09:56.600><c> for</c><00:09:56.880><c> 60</c>
+
+00:09:57.269 --> 00:09:57.279 align:start position:0%
+you can actually configure this for 60
+ 
+
+00:09:57.279 --> 00:09:59.790 align:start position:0%
+you can actually configure this for 60
+LEDs<00:09:58.279><c> so</c><00:09:58.600><c> let's</c><00:09:58.800><c> go</c><00:09:58.959><c> to</c><00:09:59.120><c> to</c><00:09:59.240><c> this</c><00:09:59.399><c> particular</c>
+
+00:09:59.790 --> 00:09:59.800 align:start position:0%
+LEDs so let's go to to this particular
+ 
+
+00:09:59.800 --> 00:10:01.870 align:start position:0%
+LEDs so let's go to to this particular
+UI<00:10:00.240><c> here</c><00:10:00.720><c> and</c><00:10:00.880><c> I'm</c><00:10:01.079><c> going</c><00:10:01.200><c> to</c><00:10:01.399><c> go</c><00:10:01.519><c> to</c><00:10:01.680><c> the</c>
+
+00:10:01.870 --> 00:10:01.880 align:start position:0%
+UI here and I'm going to go to the
+ 
+
+00:10:01.880 --> 00:10:04.550 align:start position:0%
+UI here and I'm going to go to the
+config<00:10:02.880><c> and</c><00:10:03.040><c> in</c><00:10:03.160><c> the</c><00:10:03.360><c> configuration</c><00:10:04.360><c> I'm</c>
+
+00:10:04.550 --> 00:10:04.560 align:start position:0%
+config and in the configuration I'm
+ 
+
+00:10:04.560 --> 00:10:07.430 align:start position:0%
+config and in the configuration I'm
+going<00:10:04.720><c> to</c><00:10:04.959><c> specify</c><00:10:05.839><c> the</c><00:10:06.000><c> LED</c><00:10:06.440><c> configuration</c>
+
+00:10:07.430 --> 00:10:07.440 align:start position:0%
+going to specify the LED configuration
+ 
+
+00:10:07.440 --> 00:10:10.910 align:start position:0%
+going to specify the LED configuration
+so<00:10:07.680><c> by</c><00:10:07.880><c> default</c><00:10:08.480><c> here</c><00:10:08.839><c> it</c><00:10:09.000><c> is</c><00:10:09.200><c> set</c><00:10:09.480><c> to</c><00:10:09.959><c> 30</c><00:10:10.760><c> so</c>
+
+00:10:10.910 --> 00:10:10.920 align:start position:0%
+so by default here it is set to 30 so
+ 
+
+00:10:10.920 --> 00:10:13.269 align:start position:0%
+so by default here it is set to 30 so
+I'm<00:10:11.079><c> going</c><00:10:11.240><c> to</c><00:10:11.399><c> change</c><00:10:11.760><c> now</c><00:10:12.000><c> this</c><00:10:12.200><c> to</c><00:10:12.440><c> 60</c><00:10:13.160><c> you</c>
+
+00:10:13.269 --> 00:10:13.279 align:start position:0%
+I'm going to change now this to 60 you
+ 
+
+00:10:13.279 --> 00:10:15.630 align:start position:0%
+I'm going to change now this to 60 you
+can<00:10:13.519><c> see</c><00:10:13.880><c> the</c><00:10:14.040><c> 60</c><00:10:14.440><c> is</c><00:10:14.600><c> been</c><00:10:14.800><c> set</c><00:10:15.120><c> I'll</c><00:10:15.320><c> have</c><00:10:15.440><c> to</c>
+
+00:10:15.630 --> 00:10:15.640 align:start position:0%
+can see the 60 is been set I'll have to
+ 
+
+00:10:15.640 --> 00:10:18.590 align:start position:0%
+can see the 60 is been set I'll have to
+click<00:10:15.839><c> on</c><00:10:16.079><c> Save</c><00:10:16.480><c> here</c><00:10:17.480><c> and</c><00:10:17.640><c> then</c><00:10:17.839><c> afterwards</c>
+
+00:10:18.590 --> 00:10:18.600 align:start position:0%
+click on Save here and then afterwards
+ 
+
+00:10:18.600 --> 00:10:20.910 align:start position:0%
+click on Save here and then afterwards
+this<00:10:18.800><c> will</c><00:10:19.000><c> be</c><00:10:19.200><c> now</c><00:10:19.440><c> set</c><00:10:19.720><c> into</c><00:10:20.000><c> the</c><00:10:20.160><c> 60</c><00:10:20.519><c> LED</c>
+
+00:10:20.910 --> 00:10:20.920 align:start position:0%
+this will be now set into the 60 LED
+ 
+
+00:10:20.920 --> 00:10:25.710 align:start position:0%
+this will be now set into the 60 LED
+mode<00:10:21.839><c> now</c><00:10:22.440><c> this</c><00:10:22.560><c> is</c><00:10:22.720><c> a</c><00:10:22.880><c> strip</c><00:10:23.320><c> of</c><00:10:23.680><c> 1</c><00:10:24.000><c> m</c><00:10:24.720><c> 30</c><00:10:25.079><c> LEDs</c>
+
+00:10:25.710 --> 00:10:25.720 align:start position:0%
+mode now this is a strip of 1 m 30 LEDs
+ 
+
+00:10:25.720 --> 00:10:29.110 align:start position:0%
+mode now this is a strip of 1 m 30 LEDs
+that<00:10:25.839><c> I</c><00:10:26.040><c> have</c><00:10:26.800><c> now</c><00:10:27.160><c> to</c><00:10:27.680><c> connect</c><00:10:28.120><c> another</c><00:10:28.519><c> 30</c>
+
+00:10:29.110 --> 00:10:29.120 align:start position:0%
+that I have now to connect another 30
+ 
+
+00:10:29.120 --> 00:10:30.710 align:start position:0%
+that I have now to connect another 30
+I'm<00:10:29.360><c> going</c><00:10:29.519><c> to</c><00:10:29.720><c> connect</c><00:10:30.079><c> this</c><00:10:30.279><c> particular</c>
+
+00:10:30.710 --> 00:10:30.720 align:start position:0%
+I'm going to connect this particular
+ 
+
+00:10:30.720 --> 00:10:33.870 align:start position:0%
+I'm going to connect this particular
+extra<00:10:31.360><c> once</c><00:10:31.800><c> here</c><00:10:32.240><c> so</c><00:10:32.440><c> I'm</c><00:10:32.600><c> going</c><00:10:32.720><c> to</c><00:10:33.360><c> select</c>
+
+00:10:33.870 --> 00:10:33.880 align:start position:0%
+extra once here so I'm going to select
+ 
+
+00:10:33.880 --> 00:10:37.190 align:start position:0%
+extra once here so I'm going to select
+this<00:10:34.120><c> here</c><00:10:34.760><c> and</c><00:10:34.959><c> I'm</c><00:10:35.160><c> going</c><00:10:35.279><c> to</c><00:10:35.680><c> now</c><00:10:36.680><c> connect</c>
+
+00:10:37.190 --> 00:10:37.200 align:start position:0%
+this here and I'm going to now connect
+ 
+
+00:10:37.200 --> 00:10:42.269 align:start position:0%
+this here and I'm going to now connect
+this<00:10:38.120><c> here</c><00:10:39.120><c> so</c><00:10:39.440><c> as</c><00:10:39.519><c> you</c><00:10:39.680><c> can</c><00:10:39.920><c> see</c><00:10:40.800><c> this</c><00:10:40.959><c> is</c><00:10:41.320><c> now</c>
+
+00:10:42.269 --> 00:10:42.279 align:start position:0%
+this here so as you can see this is now
+ 
+
+00:10:42.279 --> 00:10:44.790 align:start position:0%
+this here so as you can see this is now
+now<00:10:42.519><c> the</c><00:10:42.720><c> Android</c><00:10:43.279><c> light</c><00:10:43.680><c> that</c><00:10:43.839><c> we</c><00:10:44.040><c> have</c><00:10:44.560><c> it's</c>
+
+00:10:44.790 --> 00:10:44.800 align:start position:0%
+now the Android light that we have it's
+ 
+
+00:10:44.800 --> 00:10:47.910 align:start position:0%
+now the Android light that we have it's
+going<00:10:45.240><c> from</c><00:10:45.639><c> this</c><00:10:45.839><c> strip</c><00:10:46.519><c> to</c><00:10:46.800><c> this</c><00:10:46.959><c> strip</c><00:10:47.720><c> so</c>
+
+00:10:47.910 --> 00:10:47.920 align:start position:0%
+going from this strip to this strip so
+ 
+
+00:10:47.920 --> 00:10:52.190 align:start position:0%
+going from this strip to this strip so
+now<00:10:48.200><c> this</c><00:10:48.360><c> we</c><00:10:48.600><c> have</c><00:10:48.880><c> as</c><00:10:49.160><c> a</c><00:10:49.639><c> 60</c><00:10:50.079><c> LED</c><00:10:50.519><c> strip</c><00:10:51.519><c> so</c>
+
+00:10:52.190 --> 00:10:52.200 align:start position:0%
+now this we have as a 60 LED strip so
+ 
+
+00:10:52.200 --> 00:10:54.030 align:start position:0%
+now this we have as a 60 LED strip so
+this<00:10:52.320><c> is</c><00:10:52.519><c> how</c><00:10:52.680><c> you</c><00:10:52.800><c> can</c><00:10:52.959><c> actually</c><00:10:53.360><c> configure</c>
+
+00:10:54.030 --> 00:10:54.040 align:start position:0%
+this is how you can actually configure
+ 
+
+00:10:54.040 --> 00:10:57.030 align:start position:0%
+this is how you can actually configure
+your<00:10:54.240><c> 30</c><00:10:54.519><c> LEDs</c><00:10:55.079><c> and</c><00:10:55.240><c> your</c><00:10:55.440><c> 60</c><00:10:55.720><c> LEDs</c><00:10:56.320><c> so</c><00:10:56.560><c> now</c>
+
+00:10:57.030 --> 00:10:57.040 align:start position:0%
+your 30 LEDs and your 60 LEDs so now
+ 
+
+00:10:57.040 --> 00:10:58.790 align:start position:0%
+your 30 LEDs and your 60 LEDs so now
+this<00:10:57.160><c> is</c><00:10:57.440><c> the</c><00:10:57.760><c> integration</c><00:10:58.360><c> that</c><00:10:58.480><c> you</c><00:10:58.639><c> have</c>
+
+00:10:58.790 --> 00:10:58.800 align:start position:0%
+this is the integration that you have
+ 
+
+00:10:58.800 --> 00:11:02.069 align:start position:0%
+this is the integration that you have
+done<00:10:59.360><c> using</c><00:10:59.800><c> home</c><00:11:00.120><c> assistant</c><00:11:00.800><c> and</c><00:11:01.040><c> W</c><00:11:01.320><c> LEDs</c><00:11:01.839><c> and</c>
+
+00:11:02.069 --> 00:11:02.079 align:start position:0%
+done using home assistant and W LEDs and
+ 
+
+00:11:02.079 --> 00:11:04.269 align:start position:0%
+done using home assistant and W LEDs and
+with<00:11:02.279><c> this</c><00:11:02.600><c> you</c><00:11:02.720><c> can</c><00:11:02.880><c> control</c><00:11:03.200><c> your</c><00:11:03.320><c> LED</c><00:11:03.680><c> strip</c>
+
+00:11:04.269 --> 00:11:04.279 align:start position:0%
+with this you can control your LED strip
+ 
+
+00:11:04.279 --> 00:11:06.670 align:start position:0%
+with this you can control your LED strip
+using<00:11:04.600><c> home</c><00:11:05.000><c> assistant</c><00:11:06.000><c> now</c><00:11:06.240><c> I</c><00:11:06.360><c> have</c><00:11:06.480><c> been</c>
+
+00:11:06.670 --> 00:11:06.680 align:start position:0%
+using home assistant now I have been
+ 
+
+00:11:06.680 --> 00:11:08.389 align:start position:0%
+using home assistant now I have been
+working<00:11:07.079><c> on</c><00:11:07.200><c> a</c><00:11:07.360><c> particular</c><00:11:07.760><c> project</c><00:11:08.160><c> that</c><00:11:08.279><c> I</c>
+
+00:11:08.389 --> 00:11:08.399 align:start position:0%
+working on a particular project that I
+ 
+
+00:11:08.399 --> 00:11:11.150 align:start position:0%
+working on a particular project that I
+would<00:11:08.560><c> like</c><00:11:08.760><c> to</c><00:11:09.040><c> show</c><00:11:09.399><c> it</c><00:11:09.560><c> to</c><00:11:09.720><c> you</c><00:11:10.279><c> wherein</c><00:11:11.000><c> I</c>
+
+00:11:11.150 --> 00:11:11.160 align:start position:0%
+would like to show it to you wherein I
+ 
+
+00:11:11.160 --> 00:11:13.590 align:start position:0%
+would like to show it to you wherein I
+use<00:11:11.519><c> this</c><00:11:11.959><c> addressable</c><00:11:12.639><c> way</c><00:11:12.920><c> to</c><00:11:13.079><c> control</c><00:11:13.440><c> it</c>
+
+00:11:13.590 --> 00:11:13.600 align:start position:0%
+use this addressable way to control it
+ 
+
+00:11:13.600 --> 00:11:15.629 align:start position:0%
+use this addressable way to control it
+using<00:11:13.920><c> home</c><00:11:14.200><c> assistant</c><00:11:14.680><c> and</c><00:11:14.800><c> I</c><00:11:15.079><c> have</c><00:11:15.360><c> this</c>
+
+00:11:15.629 --> 00:11:15.639 align:start position:0%
+using home assistant and I have this
+ 
+
+00:11:15.639 --> 00:11:18.430 align:start position:0%
+using home assistant and I have this
+particular<00:11:16.399><c> project</c><00:11:17.200><c> so</c><00:11:17.480><c> let's</c><00:11:17.760><c> look</c><00:11:17.959><c> at</c><00:11:18.120><c> it</c>
+
+00:11:18.430 --> 00:11:18.440 align:start position:0%
+particular project so let's look at it
+ 
+
+00:11:18.440 --> 00:11:20.910 align:start position:0%
+particular project so let's look at it
+now<00:11:19.440><c> so</c><00:11:19.639><c> as</c><00:11:19.720><c> you</c><00:11:19.839><c> can</c><00:11:20.000><c> see</c><00:11:20.279><c> I</c><00:11:20.399><c> have</c><00:11:20.600><c> attached</c>
+
+00:11:20.910 --> 00:11:20.920 align:start position:0%
+now so as you can see I have attached
+ 
+
+00:11:20.920 --> 00:11:23.470 align:start position:0%
+now so as you can see I have attached
+this<00:11:21.040><c> LED</c><00:11:21.399><c> strip</c><00:11:21.720><c> onto</c><00:11:21.959><c> an</c><00:11:22.160><c> aluminium</c><00:11:22.720><c> casing</c>
+
+00:11:23.470 --> 00:11:23.480 align:start position:0%
+this LED strip onto an aluminium casing
+ 
+
+00:11:23.480 --> 00:11:26.110 align:start position:0%
+this LED strip onto an aluminium casing
+which<00:11:23.600><c> is</c><00:11:23.720><c> meant</c><00:11:23.959><c> for</c><00:11:24.200><c> Led</c><00:11:24.600><c> strips</c><00:11:25.519><c> now</c><00:11:25.800><c> I</c><00:11:25.920><c> have</c>
+
+00:11:26.110 --> 00:11:26.120 align:start position:0%
+which is meant for Led strips now I have
+ 
+
+00:11:26.120 --> 00:11:28.069 align:start position:0%
+which is meant for Led strips now I have
+created<00:11:26.480><c> a</c><00:11:26.680><c> vertical</c><00:11:27.079><c> stand</c><00:11:27.440><c> for</c><00:11:27.680><c> this</c>
+
+00:11:28.069 --> 00:11:28.079 align:start position:0%
+created a vertical stand for this
+ 
+
+00:11:28.079 --> 00:11:29.910 align:start position:0%
+created a vertical stand for this
+because<00:11:28.399><c> I</c><00:11:28.519><c> like</c><00:11:28.720><c> this</c><00:11:29.040><c> vertical</c><00:11:29.480><c> look</c><00:11:29.720><c> of</c>
+
+00:11:29.910 --> 00:11:29.920 align:start position:0%
+because I like this vertical look of
+ 
+
+00:11:29.920 --> 00:11:32.190 align:start position:0%
+because I like this vertical look of
+this<00:11:30.040><c> LED</c><00:11:30.440><c> strip</c><00:11:31.399><c> and</c><00:11:31.639><c> if</c><00:11:31.720><c> you</c><00:11:31.880><c> have</c><00:11:32.000><c> been</c>
+
+00:11:32.190 --> 00:11:32.200 align:start position:0%
+this LED strip and if you have been
+ 
+
+00:11:32.200 --> 00:11:34.389 align:start position:0%
+this LED strip and if you have been
+following<00:11:32.519><c> me</c><00:11:32.680><c> on</c><00:11:32.839><c> Twitter</c><00:11:33.360><c> as</c><00:11:33.519><c> well</c><00:11:33.760><c> as</c><00:11:34.160><c> you</c>
+
+00:11:34.389 --> 00:11:34.399 align:start position:0%
+following me on Twitter as well as you
+ 
+
+00:11:34.399 --> 00:11:36.750 align:start position:0%
+following me on Twitter as well as you
+have<00:11:34.600><c> seen</c><00:11:35.000><c> the</c><00:11:35.120><c> shorts</c><00:11:36.120><c> this</c><00:11:36.240><c> is</c><00:11:36.440><c> how</c><00:11:36.600><c> it</c>
+
+00:11:36.750 --> 00:11:36.760 align:start position:0%
+have seen the shorts this is how it
+ 
+
+00:11:36.760 --> 00:11:38.829 align:start position:0%
+have seen the shorts this is how it
+actually<00:11:37.160><c> looks</c><00:11:37.519><c> like</c><00:11:38.120><c> and</c><00:11:38.320><c> as</c><00:11:38.399><c> you</c><00:11:38.519><c> can</c><00:11:38.639><c> see</c>
+
+00:11:38.829 --> 00:11:38.839 align:start position:0%
+actually looks like and as you can see
+ 
+
+00:11:38.839 --> 00:11:41.150 align:start position:0%
+actually looks like and as you can see
+on<00:11:38.959><c> the</c><00:11:39.120><c> screen</c><00:11:39.519><c> now</c><00:11:40.040><c> I</c><00:11:40.160><c> am</c><00:11:40.360><c> changing</c><00:11:40.920><c> the</c>
+
+00:11:41.150 --> 00:11:41.160 align:start position:0%
+on the screen now I am changing the
+ 
+
+00:11:41.160 --> 00:11:44.829 align:start position:0%
+on the screen now I am changing the
+various<00:11:41.519><c> modes</c><00:11:42.200><c> from</c><00:11:42.399><c> the</c><00:11:42.560><c> wed</c><00:11:43.360><c> UI</c><00:11:44.279><c> and</c><00:11:44.480><c> then</c><00:11:44.720><c> I</c>
+
+00:11:44.829 --> 00:11:44.839 align:start position:0%
+various modes from the wed UI and then I
+ 
+
+00:11:44.839 --> 00:11:47.150 align:start position:0%
+various modes from the wed UI and then I
+can<00:11:45.200><c> have</c><00:11:45.600><c> various</c><00:11:46.120><c> colors</c><00:11:46.519><c> and</c><00:11:46.760><c> various</c>
+
+00:11:47.150 --> 00:11:47.160 align:start position:0%
+can have various colors and various
+ 
+
+00:11:47.160 --> 00:11:49.389 align:start position:0%
+can have various colors and various
+options<00:11:47.959><c> so</c><00:11:48.160><c> this</c><00:11:48.279><c> was</c><00:11:48.399><c> a</c><00:11:48.600><c> project</c><00:11:48.920><c> that</c><00:11:49.040><c> I</c><00:11:49.160><c> was</c>
+
+00:11:49.389 --> 00:11:49.399 align:start position:0%
+options so this was a project that I was
+ 
+
+00:11:49.399 --> 00:11:51.430 align:start position:0%
+options so this was a project that I was
+working<00:11:49.760><c> on</c>
+
+00:11:51.430 --> 00:11:51.440 align:start position:0%
+working on
+ 
+
+00:11:51.440 --> 00:11:54.069 align:start position:0%
+working on
+actually<00:11:52.440><c> so</c><00:11:53.120><c> we</c><00:11:53.279><c> just</c><00:11:53.440><c> saw</c><00:11:53.680><c> how</c><00:11:53.800><c> we</c><00:11:53.920><c> can</c>
+
+00:11:54.069 --> 00:11:54.079 align:start position:0%
+actually so we just saw how we can
+ 
+
+00:11:54.079 --> 00:11:56.310 align:start position:0%
+actually so we just saw how we can
+actually<00:11:54.399><c> control</c><00:11:54.839><c> this</c><00:11:55.000><c> LED</c><00:11:55.399><c> strip</c><00:11:55.920><c> using</c>
+
+00:11:56.310 --> 00:11:56.320 align:start position:0%
+actually control this LED strip using
+ 
+
+00:11:56.320 --> 00:11:59.230 align:start position:0%
+actually control this LED strip using
+home<00:11:56.560><c> assistant</c><00:11:57.160><c> with</c><00:11:57.399><c> W</c><00:11:57.720><c> LED</c><00:11:58.639><c> now</c><00:11:59.000><c> if</c><00:11:59.120><c> you</c>
+
+00:11:59.230 --> 00:11:59.240 align:start position:0%
+home assistant with W LED now if you
+ 
+
+00:11:59.240 --> 00:12:01.069 align:start position:0%
+home assistant with W LED now if you
+like<00:11:59.440><c> this</c><00:11:59.600><c> particular</c><00:12:00.000><c> video</c><00:12:00.399><c> make</c><00:12:00.560><c> sure</c><00:12:00.880><c> to</c>
+
+00:12:01.069 --> 00:12:01.079 align:start position:0%
+like this particular video make sure to
+ 
+
+00:12:01.079 --> 00:12:03.389 align:start position:0%
+like this particular video make sure to
+hit<00:12:01.279><c> that</c><00:12:01.480><c> like</c><00:12:01.720><c> button</c><00:12:02.399><c> and</c><00:12:02.639><c> subscribe</c><00:12:03.160><c> for</c>
+
+00:12:03.389 --> 00:12:03.399 align:start position:0%
+hit that like button and subscribe for
+ 
+
+00:12:03.399 --> 00:12:05.949 align:start position:0%
+hit that like button and subscribe for
+more<00:12:03.639><c> such</c><00:12:03.920><c> videos</c><00:12:04.200><c> to</c><00:12:04.399><c> come</c><00:12:04.920><c> till</c><00:12:05.200><c> then</c><00:12:05.680><c> take</c>
+
+00:12:05.949 --> 00:12:05.959 align:start position:0%
+more such videos to come till then take
+ 
+
+00:12:05.959 --> 00:12:09.970 align:start position:0%
+more such videos to come till then take
+care<00:12:06.279><c> and</c><00:12:06.440><c> I</c><00:12:06.519><c> will</c><00:12:06.680><c> see</c><00:12:06.839><c> you</c><00:12:07.120><c> in</c><00:12:07.279><c> my</c><00:12:07.480><c> next</c>
+
+00:12:09.970 --> 00:12:09.980 align:start position:0%
+ 
+ 
+
+00:12:09.980 --> 00:12:12.230 align:start position:0%
+ 
+[Music]
+
+00:12:12.230 --> 00:12:12.240 align:start position:0%
+[Music]
+ 
+
+00:12:12.240 --> 00:12:15.240 align:start position:0%
+[Music]
+one
+

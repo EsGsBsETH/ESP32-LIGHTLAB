@@ -1,0 +1,642 @@
+[
+  {
+    "kind": "component",
+    "text": "cable",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 16.64,
+    "context": "you're going to need a micro USB cable"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 28.32,
+    "context": "called an esp32 development board and"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 46.28,
+    "context": "ahead and plug the esp32 into one of"
+  },
+  {
+    "kind": "component",
+    "text": "cable",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 59.15,
+    "context": "cable now pull up a web browser and type"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 74.4,
+    "context": "the esp32 a couple times since you"
+  },
+  {
+    "kind": "component",
+    "text": "cable",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 84.52,
+    "context": "either a your micro USB cable doesn't"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 95.92,
+    "context": "found and for the esp32 that I'm using"
+  },
+  {
+    "kind": "component",
+    "text": "cable",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 127.52,
+    "context": "assuming your micro USB cable does"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 138.8,
+    "context": "install wled and again install it'll"
+  },
+  {
+    "kind": "part",
+    "text": "ws2812b",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 167.56,
+    "context": "some ws2812b or sk6812 strips from BTF"
+  },
+  {
+    "kind": "part",
+    "text": "sk6812",
+    "meaning": "addressable LED IC (SK68xx/SK9822 family)",
+    "status": "PROBABLE",
+    "start": 167.56,
+    "context": "some ws2812b or sk6812 strips from BTF"
+  },
+  {
+    "kind": "component",
+    "text": "LED strips",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 185.04,
+    "context": "lead to confusion with LED strips"
+  },
+  {
+    "kind": "part",
+    "text": "sk6812",
+    "meaning": "addressable LED IC (SK68xx/SK9822 family)",
+    "status": "PROBABLE",
+    "start": 215.599,
+    "context": "right now we're on the sk6812 product"
+  },
+  {
+    "kind": "part",
+    "text": "sk6812",
+    "meaning": "addressable LED IC (SK68xx/SK9822 family)",
+    "status": "PROBABLE",
+    "start": 264.759,
+    "context": "warm White sk6812 Strip that's 5 m long"
+  },
+  {
+    "kind": "claim",
+    "text": "60 LEDs per meter",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 268.04,
+    "context": "at 60 LEDs per meter with with an ip30"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 329.68,
+    "context": "it's time to get our esp32 device that"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 333.6,
+    "context": "to our LED strip there's a lot of"
+  },
+  {
+    "kind": "component",
+    "text": "breadboard",
+    "meaning": "board/prototyping",
+    "status": "UNKNOWN",
+    "start": 339.6,
+    "context": "breadboard jumper wires these are going"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 353.759,
+    "context": "esp32 and insert the female end of the"
+  },
+  {
+    "kind": "component",
+    "text": "wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 356.0,
+    "context": "red jumper wire into the VIN pin of the"
+  },
+  {
+    "kind": "component",
+    "text": "wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 364.15,
+    "context": "I'll then take my white wire and connect"
+  },
+  {
+    "kind": "component",
+    "text": "cable",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 373.87,
+    "context": "one and finally I'll use the green cable"
+  },
+  {
+    "kind": "part",
+    "text": "ws2812b",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 380.68,
+    "context": "LEDs this is a 5 m roll of ws2812b"
+  },
+  {
+    "kind": "claim",
+    "text": "60 LEDs per meter",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 384.16,
+    "context": "lights that have 60 LEDs per meter and"
+  },
+  {
+    "kind": "component",
+    "text": "jst",
+    "meaning": "connector",
+    "status": "UNKNOWN",
+    "start": 390.96,
+    "context": "the jst connector that has the same red"
+  },
+  {
+    "kind": "component",
+    "text": "connector",
+    "meaning": "connector",
+    "status": "UNKNOWN",
+    "start": 390.96,
+    "context": "the jst connector that has the same red"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 394.24,
+    "context": "jumper cables we Ed for the esp32 and"
+  },
+  {
+    "kind": "component",
+    "text": "jst",
+    "meaning": "connector",
+    "status": "UNKNOWN",
+    "start": 400.96,
+    "context": "focus on the jst connector part now"
+  },
+  {
+    "kind": "component",
+    "text": "connector",
+    "meaning": "connector",
+    "status": "UNKNOWN",
+    "start": 400.96,
+    "context": "focus on the jst connector part now"
+  },
+  {
+    "kind": "component",
+    "text": "wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 406.199,
+    "context": "jumper wire connected to the VIN pin on"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 408.199,
+    "context": "our esp32 device will get plugged into"
+  },
+  {
+    "kind": "component",
+    "text": "jst",
+    "meaning": "connector",
+    "status": "UNKNOWN",
+    "start": 410.319,
+    "context": "the slot on the jst connector going to"
+  },
+  {
+    "kind": "component",
+    "text": "connector",
+    "meaning": "connector",
+    "status": "UNKNOWN",
+    "start": 410.319,
+    "context": "the slot on the jst connector going to"
+  },
+  {
+    "kind": "component",
+    "text": "wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 412.199,
+    "context": "the red wire on the LED strip like I'm"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 412.199,
+    "context": "the red wire on the LED strip like I'm"
+  },
+  {
+    "kind": "part",
+    "text": "esp32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": 427.44,
+    "context": "and fire up the esp32 using our micro"
+  },
+  {
+    "kind": "component",
+    "text": "cable",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 429.68,
+    "context": "USB cable and charger once plugged in"
+  },
+  {
+    "kind": "part",
+    "text": "ws2812b",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 457.72,
+    "context": "I'm using some ws2812b I can keep it at"
+  },
+  {
+    "kind": "claim",
+    "text": "60 LEDs per meter",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 469.24,
+    "context": "I have 5 m at 60 LEDs per meter so I"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 512.279,
+    "context": "the wled app at the top click the plus"
+  },
+  {
+    "kind": "claim",
+    "text": "1,000 milliamp",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 543.88,
+    "context": "the 1,000 milliamp brightness limiter I"
+  },
+  {
+    "kind": "component",
+    "text": "cable",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 547.56,
+    "context": "unplug the micro USB cable then I'm"
+  },
+  {
+    "kind": "claim",
+    "text": "5volt",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 557.04,
+    "context": "now I picked up this 5volt 10 amp power"
+  },
+  {
+    "kind": "claim",
+    "text": "10 amp",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 557.04,
+    "context": "now I picked up this 5volt 10 amp power"
+  },
+  {
+    "kind": "component",
+    "text": "wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 565.2,
+    "context": "wires I'll insert the red wire from the"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 567.44,
+    "context": "LED strip into the plus terminal and"
+  },
+  {
+    "kind": "component",
+    "text": "wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 569.2,
+    "context": "then the white wire from the LED strip"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 569.2,
+    "context": "then the white wire from the LED strip"
+  },
+  {
+    "kind": "claim",
+    "text": "5 amps",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 578.519,
+    "context": "around 5 amps so I'll change the limiter"
+  },
+  {
+    "kind": "component",
+    "text": "power supply",
+    "meaning": "power supply",
+    "status": "UNKNOWN",
+    "start": 607.35,
+    "context": "wire next take the power supply that we"
+  },
+  {
+    "kind": "component",
+    "text": "wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 607.35,
+    "context": "wire next take the power supply that we"
+  },
+  {
+    "kind": "component",
+    "text": "connector",
+    "meaning": "connector",
+    "status": "UNKNOWN",
+    "start": 608.56,
+    "context": "connector piece right around here once"
+  },
+  {
+    "kind": "component",
+    "text": "wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 610.32,
+    "context": "you strip back the outer black wire you"
+  },
+  {
+    "kind": "component",
+    "text": "wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 616.68,
+    "context": "the red voltage wire to our red"
+  },
+  {
+    "kind": "component",
+    "text": "wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": 618.079,
+    "context": "injection wire on the strip and then the"
+  },
+  {
+    "kind": "claim",
+    "text": "7,000 milliamps",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 629.48,
+    "context": "7,000 milliamps and I've never had any"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": 641.04,
+    "context": "wled pre-installed so that all you need"
+  },
+  {
+    "kind": "claim",
+    "text": "1,000 milliamps",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 656.48,
+    "context": "1,000 milliamps and keep the waggle"
+  },
+  {
+    "kind": "claim",
+    "text": "60 LEDs per meter",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 670.04,
+    "context": "use strips that have 60 LEDs per meter"
+  },
+  {
+    "kind": "claim",
+    "text": "30 LEDs per meter",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": 673.76,
+    "context": "have 30 LEDs per meter are nearly"
+  },
+  {
+    "kind": "component",
+    "text": "LED strip",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 693.04,
+    "context": "diffuse an LED strip that has 60 pixels"
+  },
+  {
+    "kind": "component",
+    "text": "pixels",
+    "meaning": "LED strip/panel",
+    "status": "UNKNOWN",
+    "start": 693.04,
+    "context": "diffuse an LED strip that has 60 pixels"
+  },
+  {
+    "kind": "part",
+    "text": "ws2812b",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": 745.279,
+    "context": "once it's up I can stick my ws2812b LEDs"
+  },
+  {
+    "kind": "part",
+    "text": "WS2812b",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "part",
+    "text": "WS2812b",
+    "meaning": "addressable LED IC (WorldSemi WS28xx family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "part",
+    "text": "SK6812",
+    "meaning": "addressable LED IC (SK68xx/SK9822 family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "part",
+    "text": "SK6812",
+    "meaning": "addressable LED IC (SK68xx/SK9822 family)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "part",
+    "text": "ESP32",
+    "meaning": "Espressif microcontroller/module",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "part",
+    "text": "wled",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "part",
+    "text": "WLED",
+    "meaning": "firmware (WLED)",
+    "status": "PROBABLE",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "component",
+    "text": "Power Supply",
+    "meaning": "power supply",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "component",
+    "text": "Power Supply",
+    "meaning": "power supply",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "component",
+    "text": "Wago",
+    "meaning": "connector",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "component",
+    "text": "Wago",
+    "meaning": "connector",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "component",
+    "text": "Wire",
+    "meaning": "wire/cable",
+    "status": "UNKNOWN",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "claim",
+    "text": "20awg",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "claim",
+    "text": "5v",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  },
+  {
+    "kind": "claim",
+    "text": "10a",
+    "meaning": "electrical value",
+    "status": "UNVERIFIED",
+    "start": -1.0,
+    "context": "■ Amazon’s Christmas 2026 BEST Deals Happening NOW 👇\n     📟 Electronics: https://link.amazon/B0hCAWFtN\n     💻 Computer/Accessories: https://link.amazon/B04i9accF\n     🎮 Gaming: https://link.amazon/B0ggpPMqj\n     📺 TV’s: https://link.amazon/B05nIJiQx\n      📾  Home Audio: https://link.amazon/B05JAlRiR\n     📱 Cell Phones & Accessories: https://link.amazon/B0bWNqIb2\n     🎧 Headphones: https://link.amazon/B00mPxIsa\n     🎲 Toys & Games: https://link.amazon/B0gQ7cbBY\n     🏠 Home DIY & Appliances: https://link.amazon/B04QZjCmx\n     👩🏻  Kitchen: https://link.amazon/B06d6BAZk\n     ⚽ Sports & Outdoors: https://link.amazon/B013fYTla\n     🛋️ Furniture: https://link.amazon/B0hraNvnN\n     🌻 Lawn & Garden: https://link.amazon/B005nq4FM\n     🛠️Tools: https://link.amazon/A0dgHJedG\n     ⚡ Lightning Deals: https://link.amazon/B0edOIzZx\n     ⤵️ Deals of the Day: https://link.amazon/B071BdBr4\n\n■ Shop By Brands👇\n💡 Govee: https://amzn.to/4oK41bW\n🍎 Apple: https://amzn.to/4xF4XSR\n🔵 Samsung: https://amzn.to/4eZahcs\n💥 Amazon Devices: https://link.amazon/B07eY6kDi\n🌊 Aqara: https://amzn.to/4eBT87h\n🚀 BTF Lighting: https://amzn.to/3QxzPnO\n🚨 Muzata: https://amzn.to/3Qhtkp5 \n💡 Gledopto wled controllers: https://link.amazon/B066a6Oze\n\n\n📟 BEST Amazon Deals on Electronics: https://amzn.to/47qjC9j (updated daily)\n☑️  Check out my sponsor to begin your FREE 14 day trial to Aura: https://aura.com/chrismaher\nNEW Plug n Play Options:\nGledopto WLED controller: https://amzn.to/4jPp4XP\nPower for Gledopto controller: https://amzn.to/3CYsh6v\nMAGWLED Controller: https://amzn.to/4dwyeUQ\nMAGWLED Controller (ships worldwide): https://magwled.com/r?id=o70fhh\nPower for MAGWLED controller: https://amzn.to/3AeDSgi\nDomestic Automation Controller NON Sound React Version: https://amzn.to/48uRgZP\nDomestic Automation Controller Sound React Version: https://amzn.to/48uRgZP\n\nPower Supply For Plug n Play Controller: https://amzn.to/3NOiG4v\nMicro USB Cord + Plug: https://amzn.to/3tJtOZw\nESP32: https://amzn.to/47gfiWY\nWS2812b LEDs Amazon: https://amzn.to/48pDZ4a\nWS2812b LEDs AliExpress: https://bit.ly/3RWjjvg\nSK6812 LEDs Amazon: https://amzn.to/484mTZX\nSK6812 LEDs AliExpress: https://bit.ly/41H0SOl\nJumper Wires 20awg: https://amzn.to/3tBiO0q or https://amzn.to/3RNJjb0 if the first link does not have any male to female wires left. \nWire Stripper: https://amzn.to/3ts2E9I \n5v 10a Power Supply: https://amzn.to/3NOiG4v\nWago Connectors In Line: https://amzn.to/3ORTbPs\nOr Wago Connectors: https://amzn.to/44rFDjo\n\n=============================\nSupport My Channel Directly:\nBecome a monthly contributor on Patreon: https://www.patreon.com/ChrisMaherDIY\nBuy me a Coffee: https://paypal.me/ChrisMaherDIY\n==============================\n\n\nDiffuser Channels:\nSpotless Diffuser Channel 1m Amazon: https://amzn.to/47aIujz \nSpotless Diffuser Channel 2m Amazon: https://amzn.to/3QoHeDb \nDiffuser Channel 1m or 2m Muzata LED Store: https://bit.ly/3NHG5Uw\nSpotless Corner Diffuser 1m Amazon: https://amzn.to/3DFhRpf\nSpotless Corner Diffuser 2m Amazon: https://amzn.to/3Krqw2q\nSpotless Corner Diffuser 1m or 2m Company Site: https://bit.ly/3D3yI4R\n\nVideos I mentioned: \nPlug n Play WLED Pre Installed Controller: https://youtu.be/QmMwrOUB_kw\nGaming Room Setup Video: https://youtu.be/KbbKAxnpCQQ\nCorner Floor Lamp Video: https://youtu.be/O4qNlGxeZeM\nWLED Favorite Settings and Animations:  https://youtu.be/D_URUFJvLOo\n\nThe best way to help support my channel is to like, comment, make sure your subscribed and share my videos with as many people as you can. The other way is to use the Amazon links above as I get a small percentage at no extra cost to you if you buy something. Thank you all for the support!"
+  }
+]

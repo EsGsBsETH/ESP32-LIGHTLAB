@@ -1,0 +1,194 @@
+# Transcript — How To Install WLED on an ESP32 Board and Connect / Control Addressable LEDs
+
+Source: https://www.youtube.com/watch?v=TOEnFKLm9Sw · Captions: auto en-orig
+
+- [00:00:01](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=1s) so the first thing you're going to do is
+- [00:00:01](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=1s) open up a web browser and type in
+- [00:00:03](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=3s) install.wled.me
+- [00:00:05](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=5s) [Music]
+- [00:00:07](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=7s) at this point you can plug your esp32
+- [00:00:09](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=9s) board into your pc but make sure the
+- [00:00:11](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=11s) micro usb cord you use does support data
+- [00:00:13](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=13s) transfer next click install and you
+- [00:00:15](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=15s) should see the module show up to select
+- [00:00:17](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=17s) for me it showed up under my com5 port
+- [00:00:21](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=21s) now if you don't see anything show up
+- [00:00:22](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=22s) when you click install you might need to
+- [00:00:24](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=24s) update your drivers or you might not be
+- [00:00:25](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=25s) using the micro usb cord that supports
+- [00:00:27](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=27s) data if you do need to install the
+- [00:00:29](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=29s) drivers they provide a link right here
+- [00:00:31](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=31s) for you to do that and as a quick
+- [00:00:32](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=32s) reminder i'll leave links in the
+- [00:00:33](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=33s) description to everything i use in this
+- [00:00:35](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=35s) video so make sure to take a look
+- [00:00:37](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=37s) alright so going back let's click
+- [00:00:39](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=39s) install again i'll select my com5 port
+- [00:00:41](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=41s) and then connect and now you can click
+- [00:00:43](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=43s) install wled now one thing i want to
+- [00:00:45](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=45s) point out is that some esp32 devices
+- [00:00:48](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=48s) will require you to hold down the boot
+- [00:00:49](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=49s) button on the module before selecting
+- [00:00:51](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=51s) the final install icon
+- [00:00:52](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=52s) [Music]
+- [00:00:56](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=56s) and at this point you can release that
+- [00:00:58](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=58s) button as it was able to connect
+- [00:01:05](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=65s) once the installation is complete it'll
+- [00:01:05](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=65s) have you entering your wi-fi information
+- [00:01:06](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=66s) so that the device can connect to your
+- [00:01:08](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=68s) home network
+- [00:01:10](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=70s) once connected i recommend going to
+- [00:01:11](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=71s) visit device configure
+- [00:01:14](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=74s) wi-fi preferences and changing the
+- [00:01:16](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=76s) address to something you can remember so
+- [00:01:18](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=78s) you can easily access this web interface
+- [00:01:20](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=80s) again
+- [00:01:22](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=82s) [Music]
+- [00:01:27](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=87s) now that we have wled installed on the
+- [00:01:29](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=89s) esp32 module it's time to connect it to
+- [00:01:31](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=91s) some led lights so these are the wires i
+- [00:01:33](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=93s) have connected to the beginning of the
+- [00:01:35](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=95s) first led strip i have everything color
+- [00:01:37](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=97s) coordinated so red will be my power
+- [00:01:39](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=99s) green data and black ground i'll show
+- [00:01:41](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=101s) you how to get things wired up using
+- [00:01:43](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=103s) what i would categorize as a big power
+- [00:01:45](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=105s) supply as well as what i would consider
+- [00:01:46](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=106s) to be a medium one
+- [00:01:52](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=112s) so here's our esp32 module you can see
+- [00:01:52](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=112s) i've already soldered three wires to the
+- [00:01:54](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=114s) board i'll leave a link in the
+- [00:01:55](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=115s) description to my soldering for
+- [00:01:56](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=116s) beginners video where i go over the easy
+- [00:01:58](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=118s) steps of getting this set up i'm first
+- [00:02:00](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=120s) going to strip and twist the ends of the
+- [00:02:02](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=122s) wires that i have connected to the board
+- [00:02:16](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=136s) next i'm going to take a red and black
+- [00:02:16](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=136s) wire and strip and twist both ends
+- [00:02:20](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=140s) [Music]
+- [00:02:33](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=153s) now you can take the red wire and insert
+- [00:02:33](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=153s) it into one of the positive terminals on
+- [00:02:35](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=155s) our big power unit
+- [00:02:38](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=158s) next take the black wire and insert it
+- [00:02:40](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=160s) into one of the negative posts
+- [00:02:43](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=163s) [Music]
+- [00:02:46](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=166s) i'll set that aside so we can prep our
+- [00:02:47](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=167s) medium power supply do the same thing
+- [00:02:49](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=169s) with the new set of red and black wires
+- [00:02:51](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=171s) that we just did the red will be
+- [00:02:53](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=173s) inserted into the plus terminal and the
+- [00:02:54](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=174s) black will go into the negative
+- [00:02:56](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=176s) [Music]
+- [00:03:11](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=191s) there's many ways you can connect
+- [00:03:11](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=191s) everything together at this point but
+- [00:03:13](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=193s) the method i found to be the easiest is
+- [00:03:14](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=194s) using these wiggle connectors
+- [00:03:17](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=197s) first insert the red wire from the power
+- [00:03:19](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=199s) supply into one of the three sections on
+- [00:03:20](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=200s) the connector and push down on the lever
+- [00:03:22](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=202s) to lock it in
+- [00:03:23](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=203s) now you can do the same with the black
+- [00:03:25](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=205s) negative wire
+- [00:03:26](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=206s) [Music]
+- [00:03:29](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=209s) i'll quickly repeat the steps for the
+- [00:03:30](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=210s) medium supply unit
+- [00:03:38](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=218s) from here it's very simple i'll put the
+- [00:03:40](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=220s) red voltage wire that goes to my led
+- [00:03:42](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=222s) strip into one of the two remaining
+- [00:03:43](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=223s) openings on the lego connector that
+- [00:03:45](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=225s) already has the red wire from my supply
+- [00:03:47](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=227s) box i'll then do the same thing with the
+- [00:03:49](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=229s) black ground wire that goes to my lights
+- [00:03:56](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=236s) the third and final spot still left on
+- [00:03:56](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=236s) the lego connectors is where the red and
+- [00:03:57](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=237s) black cables that are connected to the
+- [00:03:59](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=239s) esp32 module will go
+- [00:04:02](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=242s) [Music]
+- [00:04:10](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=250s) and finally i can use a two piece wiggle
+- [00:04:12](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=252s) to connect the green data wires together
+- [00:04:24](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=264s) now that everything is connected i'll
+- [00:04:24](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=264s) quickly swap out the big supply unit
+- [00:04:26](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=266s) with our medium one i'll start over from
+- [00:04:28](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=268s) scratch so you can see it again in case
+- [00:04:29](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=269s) i went too fast the first time
+- [00:04:33](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=273s) [Music]
+- [00:04:52](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=292s) [Applause]
+- [00:05:03](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=303s) i'll use this setup for the quick wled
+- [00:05:06](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=306s) tutorial so at this point you can plug
+- [00:05:07](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=307s) in the power supply to your wall outlet
+- [00:05:09](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=309s) now go to your phone or tablet and
+- [00:05:11](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=311s) download the wled app and once it's
+- [00:05:13](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=313s) installed open it up go ahead and click
+- [00:05:15](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=315s) the plus icon near the top right and
+- [00:05:17](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=317s) then hit discover lights and when the
+- [00:05:18](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=318s) scan is done hit the check mark at the
+- [00:05:20](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=320s) top it should find any controllers that
+- [00:05:22](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=322s) you have around your house the one that
+- [00:05:23](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=323s) we just set up is at the bottom so i'm
+- [00:05:25](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=325s) going to go ahead and delete the others
+- [00:05:26](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=326s) to make it easier to follow
+- [00:05:32](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=332s) so there's so much you can do with wled
+- [00:05:32](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=332s) but i'm just going to go over a quick
+- [00:05:33](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=333s) introduction to the basics to get you up
+- [00:05:35](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=335s) and running let's first click on the
+- [00:05:36](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=336s) configure button near the top right and
+- [00:05:38](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=338s) then go into led preferences now you can
+- [00:05:40](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=340s) certainly play around with the automatic
+- [00:05:42](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=342s) brightness limiter but i generally have
+- [00:05:43](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=343s) this feature turned on and set for 2 000
+- [00:05:45](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=345s) milliamps
+- [00:05:46](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=346s) further down is where you'll select what
+- [00:05:48](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=348s) type of led strips you have since i'm
+- [00:05:50](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=350s) using some ws2812
+- [00:05:52](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=352s) lights i'll have the
+- [00:05:54](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=354s) ws281x selected this is also where
+- [00:05:57](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=357s) you're going to input how many total
+- [00:05:58](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=358s) leds you have for my setup there's 360.
+- [00:06:01](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=361s) and if the colors aren't matching what
+- [00:06:02](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=362s) you're selecting in the app you'll have
+- [00:06:04](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=364s) to play around with the grb order until
+- [00:06:06](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=366s) it's correct
+- [00:06:12](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=372s) and if you want to change the name
+- [00:06:12](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=372s) that's displayed on the app you can go
+- [00:06:13](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=373s) into the user interface and type in what
+- [00:06:15](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=375s) you want
+- [00:06:23](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=383s) [Music]
+- [00:06:23](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=383s) now that the setup is complete let's go
+- [00:06:24](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=384s) over a few of the features right here is
+- [00:06:26](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=386s) where you can turn the lights on or off
+- [00:06:30](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=390s) the slider at the top is where you can
+- [00:06:31](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=391s) adjust the brightness
+- [00:06:37](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=397s) and you can use the color circle to
+- [00:06:37](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=397s) change all the leds to whatever you want
+- [00:06:40](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=400s) [Music]
+- [00:06:48](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=408s) now what i usually end up doing is
+- [00:06:49](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=409s) hitting the dark circle here which will
+- [00:06:50](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=410s) set all the leds to no color i'll then
+- [00:06:53](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=413s) scroll down and select from one of the
+- [00:06:54](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=414s) many palettes you can choose from i'll
+- [00:06:56](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=416s) then go to my effects tab and select an
+- [00:06:58](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=418s) animation which will then display
+- [00:06:59](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=419s) whatever color pattern i chose
+- [00:07:20](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=440s) from here you can play around with the
+- [00:07:20](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=440s) many different effects you can choose
+- [00:07:22](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=442s) from and switching from one color scheme
+- [00:07:24](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=444s) to the next
+- [00:07:26](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=446s) [Music]
+- [00:07:34](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=454s) now some of the animations do let you
+- [00:07:36](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=456s) control the speed which is adjusted by
+- [00:07:38](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=458s) using this slider
+- [00:07:41](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=461s) [Applause]
+- [00:07:42](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=462s) [Music]
+- [00:08:21](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=501s) the last thing i'll quickly go over is
+- [00:08:21](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=501s) segments this is where you can separate
+- [00:08:23](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=503s) your leds so that you can control them
+- [00:08:24](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=504s) separately i'll create two segments for
+- [00:08:26](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=506s) this example and each one will have 180
+- [00:08:29](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=509s) lights i can then control each half
+- [00:08:30](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=510s) independently of each other
+- [00:08:33](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=513s) [Music]
+- [00:09:00](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=540s) [Applause]
+- [00:09:16](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=556s) so that about does it for this basic
+- [00:09:16](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=556s) introduction to wled i hope you enjoyed
+- [00:09:18](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=558s) the video and as always let me know if
+- [00:09:20](https://www.youtube.com/watch?v=TOEnFKLm9Sw&t=560s) you have any questions

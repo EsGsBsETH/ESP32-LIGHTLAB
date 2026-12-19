@@ -1,0 +1,905 @@
+# Transcript — WLED mit 12 V & 24 V / Controller und ESP 32
+
+Source: https://www.youtube.com/watch?v=6AtTGjd1bj4 · Captions: auto de-orig
+
+- [00:00:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1s) servus Freunde und herzlich willkommen
+- [00:00:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1s) zu diesem neuen Video ja heute wird's
+- [00:00:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=3s) wieder interessant wir gehen mal oder
+- [00:00:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=5s) wir spinen mal die led-prjekte ein
+- [00:00:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=7s) bisschen weiter meine Projekte in der
+- [00:00:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=8s) Vergangenheit sind alle ausschließlich
+- [00:00:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=10s) mit 5 Volt gelaufen ist auch die
+- [00:00:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=13s) einfachste Variante für kleine Projekte
+- [00:00:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=16s) man kann auch große damit umsetzen alles
+- [00:00:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=18s) kein Problem das geht aber es gibt
+- [00:00:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=20s) natürlich auch noch was anderes wir
+- [00:00:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=21s) können LED Projekte mit 12 Volt und mit
+- [00:00:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=24s) 24 Volt umsetzen das hat viele viele
+- [00:00:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=26s) Vorteile ein gllitz ein kleiner Nachteil
+- [00:00:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=29s) aber ich zeige euch heute wie es
+- [00:00:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=31s) funktioniert in zwei Varianten das sehr
+- [00:00:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=33s) einfachen und eine die ist ein bisschen
+- [00:00:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=35s) aufwendig aber alles auch harmlos und
+- [00:00:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=37s) Wir labern einfach ein bisschen drüber
+- [00:00:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=39s) ich würde sagen wir legen direkt los
+- [00:00:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=41s) nach dem Intro bis
+- [00:00:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=49s) [Musik]
+- [00:00:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=49s) gleich ja und wenn man sich so die
+- [00:00:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=52s) meisten Videos auf youtube mal
+- [00:00:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=54s) betrachtet wo es um ledpjekte geht die
+- [00:00:57](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=57s) funktionieren halt alle oder werden alle
+- [00:00:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=59s) mit F vol gezeigt ich meine das hat auch
+- [00:01:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=61s) viele Vorteile es ist sehr einfach ne
+- [00:01:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=63s) ein ESP 32 Board z.B oder ESP 8266
+- [00:01:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=67s) können da nehmen was ihr wollt das kann
+- [00:01:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=68s) ich einfach mit 5 Volt betreiben das
+- [00:01:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=70s) läuft zwar intern der der mikrontroller
+- [00:01:12](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=72s) läuft mit 3,3 aber da ist ein
+- [00:01:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=74s) Spannungswandler drauf ich kann da ein
+- [00:01:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=76s) USB-Stecker reinstecken und es in ganz
+- [00:01:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=79s) normales Netzteil hängen und das Board
+- [00:01:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=81s) läuft so einfach ist das mit
+- [00:01:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=82s) LED-Streifen verhält sich es nicht
+- [00:01:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=84s) anders oder müssen ja keine Streifen
+- [00:01:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=86s) sein mit mit LEDs die ich damit Steuer
+- [00:01:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=89s) egal in welcher Form verhält sich nicht
+- [00:01:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=92s) anders ja die laufen mit F vololl die
+- [00:01:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=94s) meisten Projekte werden auch so
+- [00:01:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=95s) umgesetzt für Kleinigkeiten um irgendwas
+- [00:01:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=97s) zu Beleucht eine Lampe umzubauen oder
+- [00:01:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=99s) sonst irgendwas ist es auch wirklich
+- [00:01:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=101s) wunderbar und super einfach ja man kann
+- [00:01:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=103s) im Zweifel wenn es nicht zu viele LEDs
+- [00:01:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=105s) sind die ich damit betreiben möchte auch
+- [00:01:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=108s) mein Projekt mit mit einer Powerbank
+- [00:01:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=110s) betreiben oder anem ganz normalen
+- [00:01:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=111s) Standard USB Netzteil das funktioniert
+- [00:01:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=114s) alles ja lasst euch da nicht erschrecken
+- [00:01:57](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=117s) die Ströme die da immer angegeben werden
+- [00:01:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=119s) in en und auf Datenblätter die sind
+- [00:02:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=121s) nicht korrekt aber da ma ich noch ein
+- [00:02:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=123s) eigenes Video dazu das wird super
+- [00:02:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=125s) interessant ja jetzt kommen aber
+- [00:02:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=127s) Projekte die sind größer ich habe ein
+- [00:02:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=129s) ledstreifen mit 15 m ledstreifen 20 25
+- [00:02:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=133s) ich will mein Wohnzimmer einmal an der
+- [00:02:15](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=135s) Decke außen rum beleuchten das
+- [00:02:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=137s) funktioniert auch mit 5 Volt ja das hab
+- [00:02:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=140s) habe ich auch schon umgesetzt mein
+- [00:02:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=141s) Bruder hat schon umgesetzt ein paar
+- [00:02:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=143s) Leute von euch haben schon umgesetzt und
+- [00:02:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=145s) haben mir das Ergebnis dann
+- [00:02:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=146s) gezeigt das funktioniert wunderbar der
+- [00:02:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=149s) Nachteil nur ich habe einen sehr hohen
+- [00:02:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=151s) Spannungsfall ne ich habe ja eine lange
+- [00:02:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=153s) eine lange Leitungslänge oder eine lange
+- [00:02:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=155s) Länge vom ledstreifen oder von mir aus
+- [00:02:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=157s) auch vom Netzteil bis zum Streifen und
+- [00:02:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=159s) da verliere ich einfach Spannung da habe
+- [00:02:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=161s) ich ein Spannungsverlust ja und
+- [00:02:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=162s) irgendwann kommen halt keine 5 Volt mehr
+- [00:02:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=164s) an sondern weniger und dann arbeiten die
+- [00:02:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=166s) LEDs nicht mehr richtig und es sieht man
+- [00:02:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=168s) meistens als allererstes wenn die Farben
+- [00:02:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=170s) nicht mehr Stimmen ne da habe ich ein
+- [00:02:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=171s) ein 10 m Streifen 2weimal 5 m
+- [00:02:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=174s) hintereinander gesteckt und und die
+- [00:02:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=176s) ersten 5 m sind noch weiß und dann
+- [00:02:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=178s) fängt's an so ins Gelbliche zu gehen das
+- [00:03:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=180s) ist so so ein Symptom ne deswegen sage
+- [00:03:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=182s) ich auch immer dazu Freunde wenn ihr ein
+- [00:03:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=184s) led-pjekt macht baut's erst auf dem
+- [00:03:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=186s) Boden auf hängt alles zusammen schaut ob
+- [00:03:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=189s) es funktioniert und dann hängt's an die
+- [00:03:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=190s) Decke weil nachher an der Decke
+- [00:03:12](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=192s) korrigieren ist schwierig aber auch das
+- [00:03:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=194s) Problem kann man beheben dass man mit 5
+- [00:03:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=196s) Volt einfach nicht so weit kommt ne ich
+- [00:03:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=198s) gehe einfach wieder vom Netzteil mit
+- [00:03:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=199s) einer Strippe und und und Speis
+- [00:03:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=202s) mittendrin noch mal ein am Streifen und
+- [00:03:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=204s) dann von mir aus noch mal am Ende und so
+- [00:03:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=206s) kann ich das kompensieren aber ich muss
+- [00:03:27](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=207s) halt viele viele Stellen anfahren und es
+- [00:03:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=210s) macht's einfach von der Installation an
+- [00:03:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=213s) sich ein bisschen aufwendiger ja und
+- [00:03:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=215s) jetzt kann man sich aber Abhilfe
+- [00:03:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=216s) schaffen ne ich kann ja einfach die
+- [00:03:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=217s) Spannung erhöhen wenn ich die Spannung
+- [00:03:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=219s) erhöhe kann ich natürlich
+- [00:03:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=221s) viel weitere Längen damit versorgen ohne
+- [00:03:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=224s) dass der Spannungsfall so ins Gewicht
+- [00:03:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=225s) fällt ne
+- [00:03:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=227s) da fällt im ersten Moment 12 vol ein das
+- [00:03:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=229s) ist so so mit das gängigste würde ich
+- [00:03:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=231s) jetzt fast sagen da kann man natürlich
+- [00:03:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=233s) mit 12 Volt betreiben oder auch mit 24
+- [00:03:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=235s) vol es gibt LED-Streifen oder LEDs die
+- [00:03:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=239s) die sowohl als auch mitmachen das spielt
+- [00:04:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=242s) im Prinzip keine Rolle das muss dann
+- [00:04:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=244s) muss man sich dann einfach entscheiden
+- [00:04:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=246s) was möchte ich gern ja und da gibt's
+- [00:04:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=249s) aber ein Problem möchte ich selber
+- [00:04:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=251s) aufbauen mit dem ESP 32 der funktioniert
+- [00:04:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=253s) nicht mit 12 Volt ja wenn ich da 12 Volt
+- [00:04:15](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=255s) dranhängen kaputt also brauche ich ja
+- [00:04:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=259s) irgendwie Spannung für mein led-stifen
+- [00:04:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=261s) 12/ 24 Volt ich brauche die 5 Volt für
+- [00:04:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=265s) mein ESP und das muss ja irgendwie
+- [00:04:27](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=267s) vertraten und vermachen dass das auch
+- [00:04:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=269s) nachher funktioniert und genau das
+- [00:04:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=271s) möchten wir möchte ich heute mit Euch
+- [00:04:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=272s) tun ja da würde ich sagen ich laber gar
+- [00:04:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=275s) nicht mehr lang rum ich gehe hier an
+- [00:04:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=276s) meine Werkbank und wir schauen uns jetzt
+- [00:04:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=278s) einfach zwei Möglichkeiten an wie man
+- [00:04:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=281s) das umsetzen kann dass man längere
+- [00:04:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=283s) ledpjekte realisieren kann so dann legen
+- [00:04:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=286s) wir direkt los und als erstes zeige ich
+- [00:04:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=288s) euch die ledstreifen wie ich habe das
+- [00:04:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=290s) sind jetzt in dem Fall zwei identische
+- [00:04:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=291s) wir haben zwei ws28 11 ledstifen einmal
+- [00:04:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=296s) eine Version mit 12 Volt und einmal eben
+- [00:04:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=299s) eine Version mit 24 Volt das sind auch
+- [00:05:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=301s) ganz besondere LED-Streifen das zeige
+- [00:05:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=304s) ich euch mal alles in einem in einem
+- [00:05:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=305s) separaten Video weil das sind Cob
+- [00:05:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=308s) Streifen ne das sieht man hier die sind
+- [00:05:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=311s) sehr dünn die
+- [00:05:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=314s) zumindest das Teil wo das LED vergossen
+- [00:05:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=316s) ist und die sind sehr homogen im im im
+- [00:05:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=319s) Leuchten Cob heißt nichts anderes wie
+- [00:05:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=321s) dass der LED Chip direkt hier auf dieser
+- [00:05:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=324s) auf diesem Streifen oder auf dieser
+- [00:05:27](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=327s) flexiblen Leiterplatte angelötet sind
+- [00:05:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=329s) und eben nicht so wie bei den Standard
+- [00:05:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=331s) LEDs wie man es kennt noch mal gesockelt
+- [00:05:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=333s) sind und dadurch kann man die LEDs
+- [00:05:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=335s) natürlich viel viel viel näher
+- [00:05:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=337s) aneinander positionieren und äh bekommen
+- [00:05:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=341s) dadurch ein sehr homogenes Bild drüber
+- [00:05:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=343s) also wir brauchen LED-Streifen und wir
+- [00:05:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=345s) fangen natürlich direkt mit der
+- [00:05:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=347s) einfachsten Variante an ein 12 oder ein
+- [00:05:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=349s) 24 Volt Projekt umzusetzen das ist die
+- [00:05:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=352s) Variante mit dem ledcroller so hier habe
+- [00:05:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=354s) ich mein ledroller das ist wie immer ein
+- [00:05:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=356s) atomcontroller ich setze die sehr gerne
+- [00:05:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=358s) ein es gibt natürlich viele viele andere
+- [00:06:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=360s) da können ihr mal im wled Projekt auf
+- [00:06:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=363s) der Webseite schauen da kann man sich in
+- [00:06:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=365s) einer schönen Tabelle alle kompatiblen
+- [00:06:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=368s) Streifen und alle kompatiblen Controller
+- [00:06:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=370s) ansehen und ich habe mich eben für Atom
+- [00:06:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=373s) entschieden ich find es Preis
+- [00:06:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=374s) Leistungsverhältnis einfach gut sie
+- [00:06:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=376s) funktionieren toll ich habe hier Sound
+- [00:06:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=378s) reactive schon drin also ein Mikrofon
+- [00:06:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=380s) verbaut ich habe Infarot drin
+- [00:06:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=383s) funktioniert alles ne kann den mit und
+- [00:06:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=385s) das ist jetzt wichtig mit 5 bis 24 Volt
+- [00:06:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=388s) betreiben und der kann 16 Ampere ne also
+- [00:06:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=391s) ein fix und fertiges Ding und 16 Ampere
+- [00:06:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=393s) ist viel wenn ich 24 oder 12 Volt nehme
+- [00:06:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=396s) da komme ich mit 16 Ampere schon sehr
+- [00:06:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=398s) sehr weit ja und die atomcontroller ich
+- [00:06:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=402s) habe mal einen aufgeschraubt die haben
+- [00:06:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=404s) halt alles schon verbaut was ihr sonst
+- [00:06:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=406s) eben was wir auch nachher machen alles
+- [00:06:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=408s) einzeln hättet noch mal
+- [00:06:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=410s) verbauen müssen ne da haben wir die
+- [00:06:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=412s) Spannungsversorgung drin die euch
+- [00:06:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=414s) automatisch die 12 bis vi 5 bis 24 Volt
+- [00:06:57](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=417s) für mit C runter regelt die haben sogar
+- [00:07:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=420s) ein Rally drin was den LED-Streifen auch
+- [00:07:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=423s) komplett abschaltet hier ist im Prinzip
+- [00:07:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=425s) alles verbaut was man sich sonst
+- [00:07:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=428s) mühevoll wie gesagt einzeln
+- [00:07:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=430s) zusammenbauen muss ist auch sehr
+- [00:07:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=431s) hochwertig und funktioniert tadellos ja
+- [00:07:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=434s) und damit haben wir ja fast schon alles
+- [00:07:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=436s) ich leg den mal wieder weg das einzigste
+- [00:07:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=438s) was noch fehlt logischerweise ihr
+- [00:07:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=440s) braucht eine Spannungsquelle in dem Fall
+- [00:07:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=443s) Netzteil ich habe jetzt für den
+- [00:07:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=446s) Controller hier netzil noch gefunden was
+- [00:07:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=448s) was ich zwischen 12 und 24 Volt
+- [00:07:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=450s) umschalten kann also auch in feineren
+- [00:07:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=452s) abstufen hab da hinten einfach ein
+- [00:07:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=454s) kleinen kleinen Schalter da kann ich das
+- [00:07:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=457s) machen und wir beginnen mal mit 12 Volt
+- [00:07:40](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=460s) und das war's eigentlich schon ne später
+- [00:07:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=461s) werde ich noch Labornetzteil nehmen dass
+- [00:07:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=464s) ihr auch mal seht was da eigentlich an
+- [00:07:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=465s) Strom fließt jetzt z.B bei so ein Cob
+- [00:07:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=468s) Streifen es ist nämlich gar nicht so
+- [00:07:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=470s) wild wie man immer denkt ja würde ich
+- [00:07:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=473s) sagen legen wir einfach mal los ich
+- [00:07:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=474s) fange an mit dem leg den erstmal hier
+- [00:07:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=476s) auf die Seite ich fange an mit dem äh 12
+- [00:08:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=480s) Volt Streifen den habe ich hier liegen
+- [00:08:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=483s) und äh ich habe genau ich habe beim
+- [00:08:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=487s) atomcontroller das Adapterkabel für den
+- [00:08:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=490s) Streifen schon dran also
+- [00:08:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=493s) BTF Lightning die liefern die Dinger
+- [00:08:15](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=495s) immer mit also da ist im in der Tüte
+- [00:08:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=497s) pack's gerade mal aus ne da ist ein
+- [00:08:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=499s) bisschen Zeug dabei da ist ein bisschen
+- [00:08:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=502s) Befestigungsmaterial dabei da ist ein
+- [00:08:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=504s) Ersatzkabel dabei zum irgendwo anlöten
+- [00:08:27](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=507s) und ich habe natürlich hier genau diesen
+- [00:08:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=508s) Adapter dann das ist natürlich sehr
+- [00:08:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=511s) praktisch wenn ich halt gerade so ein
+- [00:08:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=513s) Controller habe kann ich das Kabel hier
+- [00:08:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=515s) hier am Ende einfach anschließen und
+- [00:08:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=519s) kann dann den Streifen direkt dranhängen
+- [00:08:40](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=520s) ne hauen wir aber jetzt auch erstmal auf
+- [00:08:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=522s) die Seite so und im Prinzip ist ja gar
+- [00:08:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=525s) nicht viel ihr habt den Controller den
+- [00:08:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=527s) müsst ihr irgendwie mit eurem Netzteil
+- [00:08:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=529s) verbinden ich steck mal das eine Stück
+- [00:08:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=531s) in die Steckdose und das andere Stück
+- [00:08:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=534s) das klemme ich hier hinten rein in die
+- [00:08:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=536s) Buchse also den kann man auf mehreren
+- [00:08:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=538s) mit mehrer arte betreibe ich habe hier
+- [00:09:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=540s) eine ganz normale Buchse für Netzteil
+- [00:09:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=543s) und ich habe noch Klemmen da kann ich
+- [00:09:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=546s) direkt zwei Litzen drunter anschließen
+- [00:09:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=548s) ist sch hier alles schön beschriftet ne
+- [00:09:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=550s) aber atomcontroller habe ich in einigen
+- [00:09:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=553s) Videos schon gezeigt wie man die
+- [00:09:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=554s) einrichtet auch da gibt's noch ein extra
+- [00:09:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=556s) Video dazu ich bin gerade irgendwie am
+- [00:09:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=558s) versuchen mit denen was auf die Beine zu
+- [00:09:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=560s) stellen damit man da mal was schönes
+- [00:09:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=562s) machen können also wie gesagt kein
+- [00:09:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=564s) Problem Netzteil eine Seite steckt schon
+- [00:09:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=566s) bei mir in der Steckdose die andere
+- [00:09:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=568s) Seite hänge ich jetzt einfach mal hier
+- [00:09:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=570s) dran es kann sein dass der manchmal
+- [00:09:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=572s) ausgeht der Streifen weil ich hier einen
+- [00:09:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=574s) kleinen Wackler im Stecker habe spielt
+- [00:09:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=576s) aber keine Rolle ihr habt das nicht so
+- [00:09:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=578s) ja der atomcontroller ist schon fertig
+- [00:09:40](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=580s) ich habe den auf dem auf dem Smartphone
+- [00:09:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=583s) auch schon schon
+- [00:09:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=585s) eingerichtet das ist überhaupt kein
+- [00:09:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=587s) Problem wie gesagt habe ich in einem
+- [00:09:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=588s) anderen Video schon beschrieben und die
+- [00:09:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=590s) sind ja auch
+- [00:09:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=591s) voreingestellt gar kein Problem die
+- [00:09:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=593s) Anleitung hilft na ich habe ich habe den
+- [00:09:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=596s) auch hier ich leg das mal nebendran dann
+- [00:09:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=599s) können wir uns das gleich anschauen das
+- [00:10:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=601s) einzigste was ich jetzt noch machen muss
+- [00:10:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=603s) ich muss mein ledstreifen nehmen und da
+- [00:10:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=605s) wickel ich jetzt auch mal ein bisschen
+- [00:10:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=606s) ab dass man auch was sieht ich muss mein
+- [00:10:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=609s) ledstreifen nehmen und verbinde den
+- [00:10:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=611s) einfach hier mit dem anderen Ende des
+- [00:10:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=614s) Controllers ich sag euch auch gleich wie
+- [00:10:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=616s) das angeschlossen wurde ja wenn ich es
+- [00:10:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=618s) jetzt richtig rum ma dann sollte das
+- [00:10:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=621s) auch funktionieren so und das war's auch
+- [00:10:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=623s) schon da haben wir ein Streifen
+- [00:10:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=626s) liegen und ihr seht im Prinzip ip ist
+- [00:10:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=629s) das ganze Thema schon erledigt ne ich
+- [00:10:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=632s) kann jetzt hier wie was gewohnt ist die
+- [00:10:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=634s) Farben ändern überhaupt gar kein Problem
+- [00:10:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=637s) und ich kann auch von mir aus Effekte
+- [00:10:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=639s) laufen lassen egal was für welche das
+- [00:10:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=643s) ist jetzt ein Soundeffekt also nicht
+- [00:10:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=644s) wundern wenn der da hinten manchmal ein
+- [00:10:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=646s) bisschen flackert oder irgendwo wenn ich
+- [00:10:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=647s) was zeige das ist kein Fehler im System
+- [00:10:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=649s) sondern der hat der Sound reactive und
+- [00:10:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=651s) da ist auch die Sound reactive firmwer
+- [00:10:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=653s) drauf und ihr seht ja der reagiert jetzt
+- [00:10:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=656s) auf meine Stimme ne machen wir mal was
+- [00:10:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=659s) ohne Sound wenn wir da gerade was finden
+- [00:11:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=662s) ja gut das ist
+- [00:11:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=664s) fast alles mit na hier hier sind sie die
+- [00:11:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=666s) Effekte ohne und ja ihr seht
+- [00:11:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=670s) funktioniert genauso und das war's
+- [00:11:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=671s) eigentlich schon und schon habt ihr ein
+- [00:11:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=674s) 12 vol LED strreifen mit dem mit dem
+- [00:11:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=677s) Controller der bis zu 16 Ampere packt
+- [00:11:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=680s) und das ist eine ganze Menge das Sehen
+- [00:11:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=681s) sehen wir nachher wenn wir am am
+- [00:11:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=683s) Labornetzteil drüben dran sind da zeige
+- [00:11:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=686s) ich euch das noch mal wie wenig Strom so
+- [00:11:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=688s) ein Streif
+- [00:11:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=689s) braucht dann sage ich euch wie viel auch
+- [00:11:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=691s) euch wie viel LEDs der hat ne das ist
+- [00:11:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=694s) die erste Variante damit halten wir uns
+- [00:11:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=696s) gar nicht länger auf im Prinzip war's
+- [00:11:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=697s) das schon ne da fix und fertig wie ihr
+- [00:11:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=701s) das ganze anschließt ich steck das
+- [00:11:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=702s) gerade noch mal aus dass es in der
+- [00:11:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=704s) Kamera nicht so blöd rumläuchet der
+- [00:11:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=706s) atomcontroller jetzt in dem Fall ist
+- [00:11:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=708s) natürlich von Controller zu Controller
+- [00:11:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=709s) anders der kann jetzt zwei Streifen
+- [00:11:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=712s) parallel betreiben da schließt du halt
+- [00:11:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=714s) an VCC dann den roten an vom
+- [00:11:57](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=717s) LED-Streifen ne das steht auch immer bei
+- [00:11:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=719s) den Streifen drauf ne hier der rote ist
+- [00:12:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=722s) jetzt hier in dem Fall + 12 Volt ich
+- [00:12:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=725s) hoffe ich hoffe er stellt schid scharf
+- [00:12:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=728s) genau und
+- [00:12:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=729s) der grüne ist der D für die für die
+- [00:12:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=733s) Daten ne der digitale und der weiße
+- [00:12:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=736s) steht auch das seht wahrscheinlich jetzt
+- [00:12:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=737s) ganz sch aber steht auf dem Streifen
+- [00:12:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=739s) drauf was wohin muss und genauso muss es
+- [00:12:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=742s) dann auch am atomkontroller
+- [00:12:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=743s) angeschlossen werden einmal VCC der rote
+- [00:12:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=745s) für die Spannungsversorgung einmal GND
+- [00:12:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=748s) der weiße und einmal
+- [00:12:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=751s) dat 1 jetzt in meinem Fall der grüne
+- [00:12:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=754s) damit er auch weiß was er tun muss und
+- [00:12:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=756s) hätte ich jetzt ein zweiten Streifen
+- [00:12:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=758s) würde ich zweite VCC anschließen das
+- [00:12:40](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=760s) zweite GND und eben auch den dat 2 ne
+- [00:12:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=763s) ich kann mit dem atomcroller auch noch
+- [00:12:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=765s) andere Streifen
+- [00:12:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=767s) anschließen die anders angesteuert
+- [00:12:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=769s) werden aber das lass wir jetzt erstmal
+- [00:12:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=771s) so stehen
+- [00:12:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=772s) wenn das irgendwann mal relevant wird
+- [00:12:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=773s) mache ich da auch ein Video drüber so
+- [00:12:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=776s) und die erste Variante ich möchte euch
+- [00:12:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=778s) nur zeigen die funktioniert auch mit 24
+- [00:13:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=780s) Volt also ich packe jetzt mal den den 12
+- [00:13:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=782s) vol ledstifen weg und schnapp mir
+- [00:13:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=785s) einfach hier die 24 vol Version und das
+- [00:13:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=789s) macht überhaupt keinen Unterschied ich
+- [00:13:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=791s) schließ wieder mein Netzteil an aber ich
+- [00:13:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=793s) stell es erstmal um auf 24 Volt also man
+- [00:13:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=796s) sieht es auch an der LED die hier die
+- [00:13:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=798s) hier leuchtet ich gehe jetzt hoch auf 24
+- [00:13:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=801s) Volt
+- [00:13:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=802s) komm und haut es hier wieder an
+- [00:13:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=806s) Controller dran das macht für den gar
+- [00:13:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=808s) kein Unterschied und jetzt habe ich hier
+- [00:13:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=810s) ein 24 vol ledstifen schließ den an und
+- [00:13:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=814s) muss dann
+- [00:13:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=816s) natürlich den LED-Streifen an
+- [00:13:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=819s) sich na jetzt habe ich hier natürlich
+- [00:13:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=822s) ein Wackler drin wie gesagt ich muss da
+- [00:13:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=824s) aufpassen weil da hinten beim mein
+- [00:13:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=827s) Anschuss me me Wackler hat spielt do
+- [00:13:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=828s) keine Rolle
+- [00:13:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=830s) falsch ach wo sind wir dann LED 12 24
+- [00:13:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=836s) vol hier und haben im Prinzip genau das
+- [00:13:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=839s) gleiche Ergebnis macht absolut keinen
+- [00:14:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=842s) Unterschied ist schon noch nicht die
+- [00:14:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=843s) volle Helligkeit das ist jetzt die volle
+- [00:14:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=845s) ich mache's aber absichtlich na schon
+- [00:14:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=847s) wieder mein Wackler ein bisschen dunkler
+- [00:14:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=850s) damit sie der Kamera nicht so so extrem
+- [00:14:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=854s) überblendet ja und das war's ja ganz
+- [00:14:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=857s) einfach ganz simpel so schnell kann man
+- [00:14:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=860s) im Prinzip in 12 Volt oder ein 24
+- [00:14:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=863s) Projekt voltprjekt umsetzen indem man
+- [00:14:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=866s) einfach ein fix und fertiges System
+- [00:14:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=869s) bestehend aus Netzteil und Controller
+- [00:14:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=872s) und seine LEDs da dran hängt so und dann
+- [00:14:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=874s) legen wir ohne Umschweife direkt los
+- [00:14:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=877s) hier ist schon mal der
+- [00:14:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=878s) Stabel da ist alles drauf was wir jetzt
+- [00:14:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=881s) brauchen wenn man nämlich die zweite
+- [00:14:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=882s) Variante macht wenn man es einfach
+- [00:14:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=884s) selber baut und da gehen wir Schritt für
+- [00:14:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=886s) Schritt mal durch was man braucht und
+- [00:14:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=888s) dann schließen wir an ich zeige euch
+- [00:14:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=890s) auch überall wo was wie dran muss ganz
+- [00:14:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=892s) genau wir machen das mit nicht ohne
+- [00:14:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=895s) Grund auch mit vaglemmen da habe ich
+- [00:14:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=899s) ganzen Stall voll dann ist einfach
+- [00:15:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=901s) besser nachvollziehbar ihr könnt es
+- [00:15:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=903s) nachher auch mit vagoklemmen machen oder
+- [00:15:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=904s) löten oder wie auch immer gibt's ja
+- [00:15:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=907s) tausende Möglichkeiten als erstes
+- [00:15:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=909s) brauchen wir ein Netzteil das ist hier
+- [00:15:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=911s) das ist mein Labornetzteil bei euch wird
+- [00:15:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=914s) es natürlich oder für für kein Projekt
+- [00:15:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=916s) nutzt man hier so ein so ein
+- [00:15:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=917s) Labornetzteil dann nutzt man normales
+- [00:15:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=920s) Netzteil ich verlinke euch alles unten
+- [00:15:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=922s) in der Videobeschreibung was man so
+- [00:15:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=924s) braucht oder was man als Beispiel nehmen
+- [00:15:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=926s) kann und da müsst ihr mal schauen worauf
+- [00:15:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=929s) achten müsst wenn ihr mit 12 Volt
+- [00:15:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=930s) arbeitet schaut halt dass er Netzteil
+- [00:15:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=932s) findet das 12 Volt Ausgangsspannung
+- [00:15:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=934s) bringt und schaut beim Strom drauf dass
+- [00:15:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=936s) es halt den Strom bringt den eure LEDs
+- [00:15:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=941s) brauchen schaut ins Datenblatt bevor ihr
+- [00:15:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=944s) zumindest mein Video gesehen habt danach
+- [00:15:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=946s) werdet das anders machen schaut ins
+- [00:15:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=948s) Datenblatt schlagt beim netzbteil noch
+- [00:15:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=950s) mal 20% drauf und kauft es so und dann
+- [00:15:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=953s) könnt ihr euer Projekt betreiben ne bei
+- [00:15:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=955s) mir ist das ganze einfach so dass ich
+- [00:15:57](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=957s) hier das Netzteil habe das Ents im
+- [00:15:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=959s) Prinzip eurem Netzteil oder anderen
+- [00:16:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=961s) Netzteil das ich im Projekt verwend und
+- [00:16:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=963s) hier ist quasi Plus und Minus das
+- [00:16:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=965s) schließt kommt ja aus dem Netzteil dann
+- [00:16:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=967s) so raus da habe ich meine 12 Volt ich
+- [00:16:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=970s) hätte auch das Netzteil verwenden können
+- [00:16:12](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=972s) was ich bei dem Atom Beispiel hier
+- [00:16:15](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=975s) gezeigt habe aber ich will mir den
+- [00:16:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=978s) Stecker nicht abschneiden ne ich hätte
+- [00:16:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=980s) einfach am ausgangsei Stecker
+- [00:16:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=981s) abschneiden können hätte dann auch
+- [00:16:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=983s) wieder zwei drätchen plus minus und der
+- [00:16:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=986s) Drops wäre gelutscht als nächstes
+- [00:16:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=989s) brauchen wir einen dcdc Wandler der ist
+- [00:16:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=992s) ganz wichtig weil wie gesagt unser
+- [00:16:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=995s) Microcontroller hier der arbeitet ja mit
+- [00:16:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=997s) 5 oder 3,3 Volt ne
+- [00:16:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1001s) und am besten betreibt man den in dem
+- [00:16:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1004s) Fall mit 5 und dann braucht man
+- [00:16:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1005s) dcdcwandler wie den hier und der macht
+- [00:16:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1008s) eben aus 12 ich zeig's gerade mal der
+- [00:16:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1011s) Macht aus 12 und 24 Volt macht der eben
+- [00:16:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1014s) 5 Volt jetzt wundert euch bitte nicht
+- [00:16:57](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1017s) dass das so eine Riesenteil ist weil der
+- [00:17:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1020s) ist echt groß wie man auf meiner Hand
+- [00:17:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1022s) sieht ich habe ein falschen bestellt ne
+- [00:17:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1025s) weil der
+- [00:17:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1026s) hier der schafft tatsächlich bis zu 5
+- [00:17:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1029s) Ampere und das brauchen wir bei weitem
+- [00:17:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1031s) nicht weil wir im Prinzip nur unseren
+- [00:17:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1033s) Glitzer kleinen Controller und diesen
+- [00:17:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1037s) diesen na spannungsbooster hier z haben
+- [00:17:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1041s) gerade nicht ein betreiben genau das ist
+- [00:17:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1044s) riesengroß ich wollte nicht jetzt noch
+- [00:17:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1046s) mal extra ein anderen bestellen um um
+- [00:17:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1048s) das hier zu ze
+- [00:17:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1049s) ich verlinke euch aber wie immer unten
+- [00:17:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1051s) ein in der Videobeschreibung der kleiner
+- [00:17:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1053s) ist der passt den könnt ihr dann
+- [00:17:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1056s) verwenden ich verlinke euch natürlich
+- [00:17:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1058s) alles unten in der Videobeschreibung
+- [00:17:40](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1060s) also alles was ihr hier seht werdet da
+- [00:17:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1062s) finden sind natürlich Amazon Reflinks
+- [00:17:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1065s) oder manchmal auch Aliexpress oder sonst
+- [00:17:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1067s) was wenn ihr über die Links bestellt ich
+- [00:17:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1069s) meine das Prinzip kennt ihr ja dann ist
+- [00:17:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1071s) für euch nicht teurer ich kriege einen
+- [00:17:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1073s) kleinen kleinen obelus und kann dann
+- [00:17:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1075s) wieder Zeug kaufen um Videos zu machen
+- [00:17:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1078s) weil das ganze Zeug kostet auch ein
+- [00:17:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1079s) bisschen was na ja ihr kennt das Spiel
+- [00:18:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1081s) also wir brauchen ein Netzteil hatten
+- [00:18:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1084s) wir schon wir brauchen dcdcwandler oben
+- [00:18:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1086s) eben die Spannung vom Netzteil in dem
+- [00:18:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1088s) Fall 12 Volt in eine schmackhafte 5 Volt
+- [00:18:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1091s) Spannung für unseren Microcontroller zu
+- [00:18:12](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1092s) machen ja hier und das ist jetzt in dem
+- [00:18:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1096s) Fall ein ESP 8266 ich musste leider auf
+- [00:18:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1099s) den ausweichen weil mein letzter ESP 32
+- [00:18:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1102s) kaputt war aber spielt keine Rolle
+- [00:18:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1104s) funktioniert genauso macht der Spiel der
+- [00:18:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1106s) standerolle wenn man ganz ganz viele LED
+- [00:18:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1108s) möchte mit anschließen und da ist der
+- [00:18:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1111s) halt nicht ganz so leistungsfähig aber
+- [00:18:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1113s) wir haben jetzt auch gleich 2160 legds
+- [00:18:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1116s) dran zum zum Zeigen geht es mal ist aber
+- [00:18:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1119s) genau das gleiche ob ihr ESP 32 nimmt
+- [00:18:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1122s) 8266 schaut bitte mein Anleitungsvideo
+- [00:18:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1126s) an da ich alles h genau und H klein
+- [00:18:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1129s) erklärt das macht vom Anschluss her
+- [00:18:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1132s) überhaupt kein Unterschied so und das
+- [00:18:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1133s) nächste Thema wäre dann noch der
+- [00:18:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1135s) levelschifter das ist so ein kleines
+- [00:18:57](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1137s) Teil hier das ist jetzt einer mit
+- [00:18:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1138s) mehreren ein und mehreren ausgäng
+- [00:19:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1141s) ich zeig's mal hier rein
+- [00:19:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1144s) den braucht man unbedingt ja also vor
+- [00:19:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1146s) allem wenn man mit 12 24 Volt arbeitet
+- [00:19:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1148s) längere Projekte macht macht es auf
+- [00:19:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1150s) jeden Fall Sinn kann man auch mit
+- [00:19:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1153s) mit 5 Volt benutzen schadet auf jeden
+- [00:19:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1156s) Fall nie ich habe das in meinem in
+- [00:19:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1158s) meiner Anleitung damals auch auch gesagt
+- [00:19:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1161s) oder gezeigt dass die Möglichkeit gibt
+- [00:19:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1163s) ich benutze es bei meinen 5 Volt
+- [00:19:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1165s) Projekten nirgends aber wenn man
+- [00:19:27](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1167s) Probleme hat kann es oftmals daran
+- [00:19:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1169s) liegen dass einfach die 3,3 Volt auf
+- [00:19:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1171s) eine gewisse Länge nicht mehr ausreichen
+- [00:19:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1174s) ja und zu guter l brauchen wir noch ein
+- [00:19:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1177s) Anschlusskabel für unseren LED-Streifen
+- [00:19:40](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1180s) das habt jetzt auch schon 1us mal
+- [00:19:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1181s) gesehen und wir brauchen natürlich ein
+- [00:19:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1183s) LED-Streifen in dem Fall hier ist es die
+- [00:19:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1186s) 12 Volt Variante genau so ich schieb das
+- [00:19:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1190s) mal alles hier wieder auf Seite und ich
+- [00:19:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1192s) fang einfach an alles hier nach und nach
+- [00:19:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1196s) zu verdraten und ich hoffe dass aufgrund
+- [00:20:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1200s) dass wir ja hier diese vagoklemmen
+- [00:20:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1202s) benutzen das so hinkriegt dass ihr es
+- [00:20:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1204s) nachvollziehen könnt ich versuche aber
+- [00:20:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1206s) den noch auf jeden Fall auch ein ein
+- [00:20:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1208s) Schaltplan mit einzublenden wenn ich das
+- [00:20:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1210s) hinkriege dann könnt ihr das dann auch
+- [00:20:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1211s) noch mal auf dem Bild hier
+- [00:20:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1213s) nachvollziehen ja wie fangen wir an wir
+- [00:20:15](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1215s) haben levelchifter das ist ja schon mal
+- [00:20:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1217s) das erste und man sieht ja ist ja hier
+- [00:20:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1220s) auch toll beschriftet hier ist der
+- [00:20:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1221s) Eingang plus minus hier ist der Ausgang
+- [00:20:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1223s) plus minus also Eingang 12/ 24 vol
+- [00:20:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1226s) Ausgang 5 Volt
+- [00:20:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1229s) und damit fangen wir einfach an legen
+- [00:20:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1231s) uns den hin und müssen natürlich unsere
+- [00:20:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1234s) 12 Volt vom Netzteil hier auf den
+- [00:20:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1236s) Eingang geben wir möchten ja
+- [00:20:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1238s) daraus später 5 Volt machen ne also
+- [00:20:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1242s) legen wir nehmen wir die 12 vol V
+- [00:20:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1244s) Netzteil und den 12 vol Eingang in dem
+- [00:20:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1248s) Fall von unserem Level Shifter legen wir
+- [00:20:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1250s) zusammen dann holen wir aus unserer
+- [00:20:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1253s) wagokiste noch eine Klemme für den minus
+- [00:20:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1256s) weil dafür gilt natürlich das giche wir
+- [00:20:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1259s) müssen irgendwie die ganzen
+- [00:21:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1262s) minusstrippen zusammen kriegen und das
+- [00:21:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1265s) machen wir jetzt auch W nehmen den
+- [00:21:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1266s) ersten minus vom Level
+- [00:21:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1268s) Shifter ich leg die zusammen ja ich
+- [00:21:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1271s) mache die unter eine Klemme das macht
+- [00:21:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1273s) ihr bitte nicht aber ich habe keine
+- [00:21:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1274s) größeren Klemmen als als die hier da und
+- [00:21:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1277s) da möchte ich nicht dass jetzt zwei
+- [00:21:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1280s) nehmen und dann wieder ein extra Kabel
+- [00:21:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1282s) zum Verbinden ich häng die zwei Minusse
+- [00:21:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1285s) hier ja das sollte gehen auf eine Klemme
+- [00:21:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1288s) drauf also haben wir hier schon mal
+- [00:21:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1290s) unsere zwei vakoklemmen einmal vom
+- [00:21:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1294s) Netzteil + 12 Volt rein in levelshifter
+- [00:21:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1297s) auf den 12 24 Volt Anschluss und einmal
+- [00:21:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1301s) vom Netzteil minus den habe ich hier
+- [00:21:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1303s) noch in der Hand in die nächste Klemme
+- [00:21:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1306s) rein und raus auf de Minus von unserem
+- [00:21:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1310s) levelshifter ich hoffe das kann man so
+- [00:21:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1312s) nachvollziehen äh das wä es im großen
+- [00:21:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1315s) und ganzen auch schon mit jetzt habe ich
+- [00:21:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1318s) die ganze Zeit levelchifter gesagt mit
+- [00:21:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1319s) unserem dcdc Wandler dann schnappen wir
+- [00:22:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1322s) uns ein Mikrocontroller weil der bekommt
+- [00:22:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1325s) er jetzt von unserem dcdc Wandler hier
+- [00:22:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1327s) bekommt er jetzt schon aus den 12 vol
+- [00:22:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1329s) die hier reingehen hier aus dem gelben 5
+- [00:22:12](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1332s) vol raus ne und den Mikrocontroller wie
+- [00:22:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1336s) den anschließt das seht ihr dann auch in
+- [00:22:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1338s) dem Video ich verlink's unten ich habe
+- [00:22:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1339s) das ja alles schon erklärt ne da haben
+- [00:22:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1341s) wir ja mal VCC da kommt die 5 Volt
+- [00:22:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1343s) Strippe dran dann haben wir g in dem
+- [00:22:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1345s) Fall steht auch manchmal GND dran da
+- [00:22:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1348s) kommt die minusstrippe dran und dann
+- [00:22:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1350s) haben wir einmal ich habe jetzt hier ein
+- [00:22:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1351s) D4 genommen als irgendeinen digitalen
+- [00:22:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1354s) Ausgang vom mikrontroller da habe ich
+- [00:22:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1357s) den Grünen dran und der grün ister das
+- [00:22:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1358s) Datensignal für die
+- [00:22:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1361s) für den LED-Streifen was jetzt hier noch
+- [00:22:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1364s) besonders ist ich habe hier noch ein
+- [00:22:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1366s) rotes Kabel dran weil die
+- [00:22:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1368s) microcontrollerbards egal was für einz
+- [00:22:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1370s) nemen die auch immer 3,3 Volt Anschlüsse
+- [00:22:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1372s) das brauchen wir also hier steht 3v3 da
+- [00:22:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1375s) kommen 3,3 vol raus oder liegen 3, 3
+- [00:22:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1378s) Volt an und das brauchen wir jetzt eben
+- [00:23:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1380s) in dem Fall bei diesem Aufbau auch jetzt
+- [00:23:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1383s) nehmen wir unseren Microcontroller der
+- [00:23:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1384s) muss ja zuerst mit 5 Volt versorgt
+- [00:23:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1386s) werden wo kriegen wir die 5 Volt her
+- [00:23:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1389s) natürlich aus unserem dcdcwandler also
+- [00:23:12](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1392s) gehen wir hin gehen wir den 5 Volt da
+- [00:23:15](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1395s) hat er hier aus 12 in dem Fall 5 gemacht
+- [00:23:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1399s) schließen wir das Kabel vom
+- [00:23:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1401s) Mikrokontroller an was am
+- [00:23:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1403s) Mikrocontroller auf 5 Volt geht dann
+- [00:23:27](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1407s) haben wir wieder ein Minus ne g GND was
+- [00:23:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1410s) auch immer drauf steht der muss
+- [00:23:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1411s) natürlich wieder auf unsere minusleiste
+- [00:23:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1413s) also die Minus von dem ganzen von der
+- [00:23:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1416s) ganzen verdatung könnt alle alle
+- [00:23:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1418s) zusammenlegen ne alle auf eine Leiste so
+- [00:23:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1422s) und das wäre schon der zweite Schritt
+- [00:23:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1424s) das heißt im Prinzip wenn ich jetzt mein
+- [00:23:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1427s) Netzteil einschalt dann
+- [00:23:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1434s) habe ich schon ein Microcontroller der
+- [00:23:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1434s) funktioniert aber der kann natürlich nch
+- [00:23:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1435s) nichts tun weil es hängt ja noch kein
+- [00:23:57](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1437s) ledstreifen und nichts dran ja die
+- [00:24:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1440s) dritte Komponente die wir brauchen ist
+- [00:24:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1441s) unser Level Shifter ja jetzt haben wir
+- [00:24:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1443s) es auch richtig gesagt das ist der
+- [00:24:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1445s) levelshifter und wie gesagt das ist
+- [00:24:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1447s) jetzt ein vierfach Level Shifter also
+- [00:24:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1449s) der kann kann man z.B für vier Streifen
+- [00:24:12](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1452s) verwenden oder man kann halt vier
+- [00:24:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1453s) verschiedene Spannung hochleveln wie man
+- [00:24:15](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1455s) möchte und die sind ganz einfach
+- [00:24:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1457s) anzuschließen das seht ihr jetzt hier
+- [00:24:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1459s) wahrscheinlich in der Kamera schlecht
+- [00:24:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1460s) weil es ultra klein drauf steht aber ich
+- [00:24:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1463s) blende ein schallplan mit ein ne im
+- [00:24:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1465s) Prinzip ist ganz einfach ich habe einmal
+- [00:24:27](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1467s) eine Seite wo die niedrige Spannung dran
+- [00:24:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1469s) kommt und oben jetzt in dem Fall die
+- [00:24:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1472s) Seite wo die hohe Spannung drank kommmt
+- [00:24:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1474s) und ich brauche einmal ein Minus für die
+- [00:24:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1477s) Seite der niedrige Spannung das ist hier
+- [00:24:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1479s) der blaue einmal Minus für die Seite der
+- [00:24:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1482s) hohen Spannung das ist auch der blaue
+- [00:24:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1484s) und dann brauche ich einmal die niedrige
+- [00:24:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1486s) Spannung die ich nachher auf die hohe
+- [00:24:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1489s) umwandeln will nennen wir mal so das ist
+- [00:24:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1493s) hier der rote und hier ist dann die
+- [00:24:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1495s) Spannung auf die ich wandeln will ne
+- [00:24:57](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1497s) also wenn hier 3,3 Volt anschließ und
+- [00:25:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1500s) ich möchte 5 Volt raus machen muss ich
+- [00:25:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1502s) oben 5 Volt anschließen und der grün ist
+- [00:25:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1505s) das Datensignal das kommt dann einmal
+- [00:25:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1506s) von 3,3 Volt vom Myc raus oder hier rein
+- [00:25:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1511s) in den Level Shifter und kommt oben dann
+- [00:25:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1513s) wieder mit 5 Volt wir durch diese 5 vol
+- [00:25:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1517s) Leitung dann gespeist wieder raus es ist
+- [00:25:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1520s) wirklich simpel es hört sich vielleicht
+- [00:25:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1522s) ein bisschen kompliziert anders mein
+- [00:25:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1524s) Mund weil ich bin auch so ein toller
+- [00:25:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1525s) Erklärbär aber es kann jeder schallplan
+- [00:25:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1529s) ist eingeblendet so wie schließen wir
+- [00:25:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1532s) das Teil jetzt an ganz ganz ganz einfach
+- [00:25:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1535s) wir wissen ja alle minus kann man
+- [00:25:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1537s) zusammenlegen also schnaabbe ich mir von
+- [00:25:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1539s) meinem Level Shifter die zwei
+- [00:25:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1542s) groundanschlüsse minusanschlüsse und hau
+- [00:25:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1545s) die mir wieder auf eine Klemme ich lege
+- [00:25:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1547s) jetzt die zwei hier wieder zusammen also
+- [00:25:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1550s) ich
+- [00:25:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1551s) hau beide Litzen hier unter ein
+- [00:25:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1555s) klemmchen weil ich brauche nämlich die
+- [00:25:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1556s) letz jetzt dann gleich noch dann haben
+- [00:25:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1559s) wir einmal den Eingang in dem Fall jetzt
+- [00:26:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1561s) bei mir hier hier unten ne das ist der
+- [00:26:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1563s) Eingang also hier muss ich die Spannung
+- [00:26:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1566s) anlegen die ich hoch Schiften will
+- [00:26:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1568s) hochtransformieren will das sind in
+- [00:26:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1571s) unserem Fall die 3,3 Volt und jetzt wird
+- [00:26:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1573s) klar warum wir den Anschluss vom
+- [00:26:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1576s) micontroller brauchen wo 3,3 Volt dran
+- [00:26:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1579s) steht ne weil der Level Shifter der
+- [00:26:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1581s) braucht jetzt diese 3,3 Volt weil die
+- [00:26:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1583s) will ja dann nachher hochleveln auf 5
+- [00:26:27](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1587s) vol also nehmen wir das drätchen das am
+- [00:26:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1590s) levelchifter unten angeschlossen wird
+- [00:26:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1592s) mit den 3,3 Volt auf eine Klemme und
+- [00:26:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1596s) verbinden mit seiner Spannungsversorgung
+- [00:26:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1598s) für 3,3 Volt was in dem Fall hier der
+- [00:26:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1601s) 3,3 Volt vom Mikrokontroller ist ne der
+- [00:26:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1603s) Anschluss steht dran 3 V3 so die haben
+- [00:26:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1607s) wir auch miteinander verbunden dann
+- [00:26:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1610s) haben wir den Eingang den Grün von
+- [00:26:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1612s) unserem levelshifter das
+- [00:26:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1614s) datensignaleingang nennen wir es mal so
+- [00:26:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1618s) den müssen wir logischerweise weil das
+- [00:27:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1620s) Datensignal wollen wir hochschiften auf
+- [00:27:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1622s) eine andere Spannung mit dem Datenport
+- [00:27:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1625s) wo wir am Microcontroller angeschlossen
+- [00:27:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1627s) haben in meinem Fall D4
+- [00:27:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1630s) verbinden weil ganz logisch ne
+- [00:27:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1633s) Datensignal hier raus hier rein wird von
+- [00:27:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1636s) 3,3 Volt auf 5 Volt hochgeschiftet und
+- [00:27:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1639s) raus an
+- [00:27:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1641s) LED-Streifen jetzt wird's ja schon ein
+- [00:27:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1643s) bisschen unübersichtlich aber wir haben
+- [00:27:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1644s) es ja Schritt für Schritt gemacht es
+- [00:27:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1646s) sollte eigentlich alles soweit äh soweit
+- [00:27:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1650s) klar sein so was bleibt uns noch jetzt
+- [00:27:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1653s) haben wir hier noch zwei drätchen
+- [00:27:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1655s) rumliegen wir wollen ja unser 3,3 Volt
+- [00:27:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1658s) Signal auf 5 Volt hochschiften also muss
+- [00:27:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1661s) an den High hier ne vom levelshifter
+- [00:27:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1665s) haben wir ein die Spannungsversorgung
+- [00:27:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1667s) für die High Seite für die Seite wo die
+- [00:27:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1669s) hohe Spannung liegt die müssen wir
+- [00:27:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1670s) natürlich mit 5 Volt verbinden und wo
+- [00:27:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1672s) haben wir die die haben wir ja hier
+- [00:27:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1673s) schon für unseren Mikrocontroller geholt
+- [00:27:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1675s) ne von unserem dcdc Wandler das Geld be
+- [00:27:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1678s) Kabel hier ins rote für Mikrocontroller
+- [00:28:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1681s) auf VCC da wo 5 Volt anliegen sollen das
+- [00:28:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1683s) heißt hier an dieser Klemme wissen wir
+- [00:28:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1685s) liegt 5 Volt an die brauchen wir Klemmen
+- [00:28:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1688s) wir hier an ja und dann haben wir hier
+- [00:28:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1690s) fast zu guter letzt noch das Daten die
+- [00:28:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1694s) Datenleitung und hier würden jetzt quasi
+- [00:28:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1696s) die Daten mit 5 Volt Spannung rausgehen
+- [00:28:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1700s) also Datensignal ist halt in dem Fall
+- [00:28:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1702s) Rechteck was da abläuft mit 5 vol
+- [00:28:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1705s) rausgehen und wir haben den ledstreifen
+- [00:28:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1708s) jetzt müssen wir ja nur dafür sorgen
+- [00:28:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1709s) dass unser LED-Streifen ne dann nehme
+- [00:28:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1712s) ich jetzt diesen Adapterstecker das der
+- [00:28:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1714s) grüne der nachher beim ledstreifen auf
+- [00:28:36](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1716s) Grün geht auch verbunden ist mit den mit
+- [00:28:40](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1720s) der 5 Volt Geschichte von unserem
+- [00:28:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1723s) levelshifter das ha ich jetzt
+- [00:28:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1725s) zusammen und wenn wir das jetzt zurück
+- [00:28:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1728s) verfolgen geht's quasi hier kommt der
+- [00:28:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1729s) unser LED-Streifen dran geht zwar quasi
+- [00:28:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1732s) vom
+- [00:28:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1733s) ledstreifen über den
+- [00:28:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1736s) levelshifter R
+- [00:28:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1739s) zum Mikrocontroller ja Mikrocontroller
+- [00:29:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1743s) raus in den Level shiftler auf der
+- [00:29:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1746s) niedrigen spannungsseite 3,3 Volt rein
+- [00:29:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1750s) und oben mit 5 Volt wieder raus auf den
+- [00:29:15](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1755s) LED-Streifen so was braucht unser
+- [00:29:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1757s) LED-Streifen noch ganz klar der wird mit
+- [00:29:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1758s) 12 Volt betrieben der braucht einmal +
+- [00:29:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1761s) 12 Volt und ein ground ground haben wir
+- [00:29:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1763s) hier das ist die Klemme die sehr voll
+- [00:29:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1765s) ist deswegen habe ich einen übrig
+- [00:29:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1766s) gelassen für ein ledstreifen und der
+- [00:29:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1768s) braucht 12 Volt 12 Volt haben wir direkt
+- [00:29:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1771s) vom Netzteil ne vom Netzteil sind wir
+- [00:29:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1773s) gekommen und in unseren dcdc Wandler
+- [00:29:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1775s) rein und das kommt einfach hier mit
+- [00:29:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1778s) runter und das sieht zwar jetzt hier
+- [00:29:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1781s) ziemlich wüscht aus aber das war's schon
+- [00:29:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1785s) jetzt brauchen wir eigentlich nichts
+- [00:29:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1786s) weiter tun wie unseren ledstreifen
+- [00:29:48](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1788s) anzuschließen mal hier hinzuschieben wo
+- [00:29:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1791s) man dann später auch was sieht und dann
+- [00:29:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1794s) kann man eigentlich schon hingehen und
+- [00:29:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1796s) das Netzteil auch auch aktivieren ne ich
+- [00:29:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1799s) mache das jetzt mal schnell ich schalt
+- [00:30:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1801s) es mal ein und ziehe da der ledstreifen
+- [00:30:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1806s) leuchtet momentan sieht man ja ich habe
+- [00:30:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1809s) es mit 12 vol Betrieben es fließt jetzt
+- [00:30:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1811s) gerade
+- [00:30:12](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1812s) 0,096 Milliampere Strom tja jetzt
+- [00:30:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1816s) wechseln wir mal auf die WLD App aber
+- [00:30:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1818s) nein ganz kurz jetzt habe ich einen
+- [00:30:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1820s) kleinen Fehler gemacht und ihr seht's
+- [00:30:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1821s) auch schon ja kann auch mir passieren
+- [00:30:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1823s) den schneiden wir jetzt nicht raus den
+- [00:30:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1824s) nehmen wir mit und zwar habe ich mich
+- [00:30:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1826s) gerade gewundert warum der LED-Streifen
+- [00:30:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1828s) so dunkel ist ja obwohl ich volle Möhre
+- [00:30:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1830s) aufgedreht habe ganz klar was haben wir
+- [00:30:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1832s) falsch gemacht wir haben den 24 Volt
+- [00:30:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1835s) ledstifen das nämlich der schwarze hier
+- [00:30:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1837s) mit 12 Volt vom netzbal teilbetrieben
+- [00:30:40](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1840s) ist nicht schlimm kann nichts passieren
+- [00:30:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1842s) andersrum wär es schlimmer aber
+- [00:30:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1845s) habe ich natürlich verbockt hier sch
+- [00:30:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1847s) unser 12 Volt Streifen der weiße und
+- [00:30:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1849s) damit machen wir jetzt im Prinzip genau
+- [00:30:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1851s) das gleiche wir schließen ihn hier an
+- [00:30:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1854s) Zack und jetzt sieht das Ganze auch
+- [00:30:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1856s) schon ein klein wenig heller aus und wir
+- [00:30:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1859s) machen weiter wo wir aufgehört haben wir
+- [00:31:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1861s) schnappen uns die wled App
+- [00:31:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1864s) und das ganze Ding läuft ne ich kann
+- [00:31:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1867s) jetzt hier die Farben ändern ich kann h
+- [00:31:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1870s) ich kann irgendwelche Effekte einstellen
+- [00:31:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1874s) ich kann eigentlich alles alles damit
+- [00:31:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1876s) machen das
+- [00:31:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1878s) war's so einfach geht das ja der ganze
+- [00:31:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1883s) wusch den wir jetzt hieren am Kabel das
+- [00:31:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1886s) wird natürlich später irgendwie
+- [00:31:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1888s) feinsäuberlich verlödet in in Gehäuse
+- [00:31:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1890s) gepackt oder von mir aus auch mit
+- [00:31:31](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1891s) vakulemme in Gehäuse überhaupt kein
+- [00:31:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1894s) Problem aber so kann man so ein Projekt
+- [00:31:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1897s) einfach von A bis Z selber aufbauen
+- [00:31:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1899s) jetzt ganz kurz bevor wir weitermen
+- [00:31:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1901s) lasse ich das mal laufen und wir rüsten
+- [00:31:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1903s) das Teil jetzt einfach mal auf 24 Volt
+- [00:31:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1906s) um weil da müsst ihr überhaupt nichts
+- [00:31:50](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1910s) anderes machen ja ich schalte mein
+- [00:31:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1912s) Netzteil wieder aus steck den 12 Volt
+- [00:31:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1915s) ledstreifen ab schnappen diesmal den
+- [00:31:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1918s) richtigen den 24 Volt Streifen auch für
+- [00:32:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1921s) 24 Volt ich steck den wieder dran dann
+- [00:32:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1924s) gehe ich auf mein an mein Netzteil und
+- [00:32:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1928s) sag hey liebes Netzteil ich hätte jetzt
+- [00:32:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1930s) gern 24
+- [00:32:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1933s) Volt das haben wir gemacht und wenn ich
+- [00:32:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1937s) das dann aktiviere mit 24 Volt zack seh
+- [00:32:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1941s) ihr schon dann läuft der Streifen auch
+- [00:32:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1944s) genauso wie mit 12 vol nur dass dieses
+- [00:32:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1948s) Teilchen hier jetzt aus 24 Volt eben
+- [00:32:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1950s) diese 5 Volt macht für unseren myze und
+- [00:32:33](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1953s) nicht mehr aus
+- [00:32:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1955s) 12 nicht jeder kann 12 also nicht jeder
+- [00:32:38](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1958s) dccwandler kann aus 12 und 24 Volt 5
+- [00:32:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1961s) Volt machen es gibt auch die können nur
+- [00:32:43](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1963s) aus 12 Volt und nur aus 24 vol 5 machen
+- [00:32:45](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1965s) müsst ihr mal gucken ich verlinke euch
+- [00:32:47](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1967s) unten auf jeden Fall ein paar Beispiele
+- [00:32:51](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1971s) unter dem Video genau und das ist jetzt
+- [00:32:54](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1974s) genau das gleiche brauchen wir
+- [00:32:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1975s) eigentlich nicht mehr durchspielen das
+- [00:32:56](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1976s) läuft ganz normal weiter und das war's
+- [00:32:59](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1979s) ne ich hau mal wieder einen kleinen
+- [00:33:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1981s) Effekt rein mach's vor allem mal dunkler
+- [00:33:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1983s) D die Kamera nicht so stört
+- [00:33:05](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1985s) und es spielt absolut keine Rolle zum
+- [00:33:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1988s) Schluss noch eine kleine Sache ihr könnt
+- [00:33:11](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1991s) natürlich genauso wie gewohnt und wie
+- [00:33:14](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1994s) meinem Hardware Video auch erklärt auch
+- [00:33:15](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1995s) bei eurem Selbstbau Projekt dann wieder
+- [00:33:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=1998s) ein Elko verbauen ne wir haben das ja
+- [00:33:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2000s) gemacht ist ein bisschen zur
+- [00:33:22](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2002s) Spannungsstabilisierung und und und ich
+- [00:33:24](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2004s) Verbau das in keine meiner Projekte kann
+- [00:33:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2006s) man aber machen worauf ihr dann nur
+- [00:33:28](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2008s) achten müsst ist ihr neimmt natürlich
+- [00:33:30](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2010s) kein 10 vol Elco wie bei euren 5V
+- [00:33:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2012s) Projekten dann nimmt dann ein 50 vol
+- [00:33:34](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2014s) Elco ne schaut euch die Videos an die
+- [00:33:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2017s) ich unten verlinkt habe ne die drei
+- [00:33:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2019s) Teile wie man mit WLD umgeht und die
+- [00:33:40](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2020s) Hardware und so weiter da zeige ich das
+- [00:33:42](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2022s) und sagt das was der macht was der kann
+- [00:33:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2024s) für was der ist da achtet da nur drauf
+- [00:33:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2026s) alles über 5 Volt also 12 Volt 24 vol
+- [00:33:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2029s) nimmt ein 50 Volt Elco ihr könnt auch
+- [00:33:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2032s) ein rel anschließen ne das was im
+- [00:33:53](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2033s) atomcroller schon drin ist zeige ich
+- [00:33:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2035s) auch in dem Video in dem Hardware video
+- [00:33:57](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2037s) zu wled müsst nur darauf achten dass das
+- [00:34:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2040s) Rally dann halt auch 12 oder 24 Volt
+- [00:34:02](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2042s) kann ne das ist jetzt eins das kann bis
+- [00:34:04](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2044s) zu 30 vol also mit dem kann ich äh das
+- [00:34:07](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2047s) wunderbar schalten das ist übrigens das
+- [00:34:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2048s) gleiche wie aus meinem Hardware Video
+- [00:34:10](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2050s) das kann das auch Vorwiderstand auch
+- [00:34:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2053s) Sicherung es ist alles exakt das gleiche
+- [00:34:16](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2056s) wie in den zwei Videos oder drei Videos
+- [00:34:18](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2058s) die ich unten verlink die Installation
+- [00:34:20](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2060s) ist die gleiche ähäh die Hardware ist
+- [00:34:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2063s) die gleiche es ist alles exakt gleich
+- [00:34:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2066s) nur dass jetzt ein LED-Streifen dazu
+- [00:34:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2069s) kommt mit 12 oder 24 Volt ein
+- [00:34:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2072s) dcdcwandler dazu kommt der euch aus 12
+- [00:34:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2075s) oder 24 Volt eben wieder eure 5 vol
+- [00:34:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2077s) macht und ein levelshifter im besten
+- [00:34:41](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2081s) Fall dazu kommt und das war's ja und so
+- [00:34:44](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2084s) einfach ist das Ganze ne entweder ihr
+- [00:34:46](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2086s) nehmt einen fertigen Controller oder ihr
+- [00:34:49](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2089s) baut's einfach selber egal wie beide
+- [00:34:52](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2092s) Wege führen zum Ziel und beide Wege sind
+- [00:34:55](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2095s) super absolut machbar und ich da glaube
+- [00:34:58](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2098s) das für euch da draußen überhaupt kein
+- [00:35:00](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2100s) Problem das Video ist mal wieder sehr
+- [00:35:01](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2101s) lang geworden aber ich mach's halt
+- [00:35:03](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2103s) lieber genauer und ihr merkt ja auch ich
+- [00:35:06](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2106s) habe nicht so viel Zeit zum Videos
+- [00:35:08](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2108s) machen schon seit einiger Zeit ne ihr
+- [00:35:09](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2109s) seht ja auch wie oft Videos erscheinen
+- [00:35:12](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2112s) und deswegen ziehe ich das lieber in
+- [00:35:13](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2113s) einem Rutsch durch und ja könnt euch das
+- [00:35:17](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2117s) maximale rausholen ne ihr könnt ja
+- [00:35:19](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2119s) vorspulen zurückspulen kapitelmarker
+- [00:35:21](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2121s) nutzen und so weiter und so fort ja im
+- [00:35:23](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2123s) nächsten Video schauen wir uns
+- [00:35:25](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2125s) höchstwahrscheinlich dann mal die Arten
+- [00:35:26](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2126s) von LEDs es gibt an ne ich habe es am
+- [00:35:29](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2129s) Anfang schon kurz erwähnt LED
+- [00:35:32](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2132s) Kugeln ledstreifen LED Ketten was auch
+- [00:35:35](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2135s) immer es gibt ich habe ich habe ein
+- [00:35:37](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2137s) Stall voll und ja mir bleibt nichts
+- [00:35:39](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2139s) weiter ich wünsche euch noch ein schönes
+- [00:35:40](https://www.youtube.com/watch?v=6AtTGjd1bj4&t=2140s) Wochenende bis zum nächsten Mal bis dann

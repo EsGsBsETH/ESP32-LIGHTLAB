@@ -1,0 +1,71 @@
+{
+  "id": "ulNlJqxUN0s",
+  "title": "ESP32 Projekt: Schöne LED-Streifen Lichteffekte, ganz einfach mit WLED erstellen",
+  "channel": "Prilchen",
+  "channel_url": "https://www.youtube.com/channel/UCgz1IqbPACa2TZMb1eeDQLw",
+  "uploader": "Prilchen",
+  "upload_date": "2022-04-02",
+  "duration": 990,
+  "language": "de-DE",
+  "description": "Mit der Web Server Lösung WLED, wurde eine einfach zu installierende Konfigurationssoftware für ESP - Microcontroller erschaffen, das bei einzeln ansprechbaren Neopixel (WS2812b, WS2811, SK6812 und weitere) eine Vielzahl an unterschiedlichsten Farben und Effekte zaubern kann. \n\nGezeigt wird die Installation des WLED-Webservers auf einen ESP32 Microcontroller an dem ein WS2812b Led-Streifen angeschlossen ist. Die Installation erfolgt per WEB-Installer, sowie die anschließende einfache Konfiguration zur Inbetriebnahme. Danach können die über 100 Lichteffekte per Browser oder App verwendet werden.\n\n00:00 Intro und Einführung\n01:00 Vorstellung der Bauteile\n03:41 Benötigte Software\n05:16 Installation \n08:15 Verdrahtung \n10:40 Konfiguration\n13:00 Inbetriebnahme\n14:11 Vorführung\n\nWeitere Details unter\nhttps://prilchen.de/schoene-lichteffekte-mit-wled/\n\nEin weiteres Projekt, das ich mit WLED erstellt habe, kann hier angeschaut werden:\nhttps://www.youtube.com/shorts/js_wlZxpUPA",
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Intro und Einführung",
+      "end_time": 60
+    },
+    {
+      "start_time": 60,
+      "title": "Vorstellung der Bauteile",
+      "end_time": 221
+    },
+    {
+      "start_time": 221,
+      "title": "Benötigte Software",
+      "end_time": 316
+    },
+    {
+      "start_time": 316,
+      "title": "Installation",
+      "end_time": 495
+    },
+    {
+      "start_time": 495,
+      "title": "Verdrahtung",
+      "end_time": 640
+    },
+    {
+      "start_time": 640,
+      "title": "Konfiguration",
+      "end_time": 780
+    },
+    {
+      "start_time": 780,
+      "title": "Inbetriebnahme",
+      "end_time": 851
+    },
+    {
+      "start_time": 851,
+      "title": "Vorführung",
+      "end_time": 990
+    }
+  ],
+  "tags": [
+    "WS2812b",
+    "Neopixel",
+    "WLED"
+  ],
+  "url": "https://www.youtube.com/watch?v=ulNlJqxUN0s",
+  "source_url_as_given": "https://youtu.be/ulNlJqxUN0s",
+  "retrieved": "2026-12-19",
+  "manual_caption_langs": [],
+  "auto_caption_available": true,
+  "captions_used": {
+    "kind": "auto",
+    "lang": "de-orig"
+  },
+  "frames": {
+    "count": 19,
+    "error": null
+  }
+}
